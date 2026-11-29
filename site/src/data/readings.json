@@ -1,6 +1,718 @@
 {
-  "exported_on": "2026-11-22",
+  "exported_on": "2026-11-28",
   "readings": [
+    {
+      "date": "2026-11-28",
+      "ran_at": "2026-11-29T02:10:41Z",
+      "scope": "weekly",
+      "upgrades_read": 33,
+      "searches": 99,
+      "commit_before": "6296a02",
+      "by": "scheduled",
+      "test": false,
+      "file": "2026-11-28.toml",
+      "counts": {
+        "quiet": 33,
+        "noted": 0,
+        "stage-change": 0,
+        "flagged": 0
+      },
+      "items": [
+        {
+          "upgrade": "senses-implant-restores-sight-to-a-blind-person",
+          "upgrade_name": "An implant gives a blind person back some sight",
+          "branch": "senses",
+          "branch_name": "Senses",
+          "path": "/branches/senses/senses-implant-restores-sight-to-a-blind-person/",
+          "verdict": "quiet",
+          "queries": [
+            "retinal implant blind patients trial results late November 2026",
+            "bionic eye restores vision news this week",
+            "retinal prosthesis approval (limited to fda.gov, accessdata.fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a New England Journal of Medicine report of 2025-10-20 on the PRIMA retina implant in people with dry age-related macular degeneration and older reports on the Argus II, whose 2013 United States approval the entry already holds.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "senses-gene-therapy-restores-sight-in-an-inherited-blindness",
+          "upgrade_name": "A gene therapy restores sight in an inherited blindness",
+          "branch": "senses",
+          "branch_name": "Senses",
+          "path": "/branches/senses/senses-gene-therapy-restores-sight-in-an-inherited-blindness/",
+          "verdict": "quiet",
+          "queries": [
+            "gene therapy inherited retinal disease trial results November 2026",
+            "gene therapy blindness approval news this week",
+            "retinal gene therapy approval 2026 (limited to fda.gov, ema.europa.eu)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were company filings from earlier in November 2026 on retinal gene therapies still in trials (one expecting final-stage results in early 2027) and a European Medicines Agency consultation paper of 2026-10-05; none is an approval or a trial report in the window, and the entry already holds the 2017-12-19 approval of Luxturna.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "senses-gene-therapy-restores-hearing-in-a-child-born-deaf",
+          "upgrade_name": "A gene therapy restores hearing in a child born deaf",
+          "branch": "senses",
+          "branch_name": "Senses",
+          "path": "/branches/senses/senses-gene-therapy-restores-hearing-in-a-child-born-deaf/",
+          "verdict": "quiet",
+          "queries": [
+            "OTOF gene therapy deaf child hearing report November 2026",
+            "Otarmeni lunsotogene parvec news",
+            "OTOF gene therapy hearing loss Otarmeni (limited to fda.gov, nejm.org, thelancet.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the United States approval of Otarmeni on 2026-04-23, which the entry already holds, an April 2026 report on a 42-person follow-up in China and a 2025 trial report.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "senses-implant-in-the-visual-cortex-gives-sight-without-eyes",
+          "upgrade_name": "An implant in the visual cortex gives sight with no working eyes",
+          "branch": "senses",
+          "branch_name": "Senses",
+          "path": "/branches/senses/senses-implant-in-the-visual-cortex-gives-sight-without-eyes/",
+          "verdict": "quiet",
+          "queries": [
+            "visual cortex implant blind volunteers phosphenes study November 2026",
+            "brain implant gives blind person vision news this week cortical prosthesis",
+            "cortical visual prosthesis blind phosphenes (limited to pubmed.ncbi.nlm.nih.gov, fda.gov, clinicaltrials.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Neuron paper from August 2026 on tuning a visual cortex implant in one blind volunteer with machine learning, news of a third person given a wireless cortex implant in Chicago, and a Science Advances paper of 2025-11-05; none is dated in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "senses-device-gives-a-person-a-new-sense",
+          "upgrade_name": "A device gives a person a sense no human is born with",
+          "branch": "senses",
+          "branch_name": "Senses",
+          "path": "/branches/senses/senses-device-gives-a-person-a-new-sense/",
+          "verdict": "quiet",
+          "queries": [
+            "sensory augmentation device new sense humans magnetic infrared study November 2026",
+            "wearable gives people a sixth sense experiment news this week",
+            "sensory substitution novel sense magnetoreception infrared human participants (limited to pubmed.ncbi.nlm.nih.gov, nature.com, iopscience.iop.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were older studies of a belt that buzzes towards north (2014), a sound-based compass (2017) and a magnetic-sense ear device (2022), none dated in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "movement-prosthetic-arm-moves-by-thought-and-feeds-back-touch",
+          "upgrade_name": "A prosthetic arm moves by thought and feeds back touch",
+          "branch": "movement",
+          "branch_name": "Movement and body",
+          "path": "/branches/movement/movement-prosthetic-arm-moves-by-thought-and-feeds-back-touch/",
+          "verdict": "quiet",
+          "queries": [
+            "prosthetic hand sensory feedback nerve amputee study published November 2026",
+            "bionic arm restores sense of touch amputee news this week",
+            "bidirectional prosthetic hand peripheral nerve stimulation touch amputee (limited to pubmed.ncbi.nlm.nih.gov, fda.gov, science.org, nature.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were papers from 2014 to 2021 on nerve-connected hands that give back touch, which the entry already holds, and a 2025 paper on a wireless implanted system.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
+          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "branch": "movement",
+          "branch_name": "Movement and body",
+          "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
+          "verdict": "quiet",
+          "queries": [
+            "powered exoskeleton spinal cord injury FDA clearance November 2026",
+            "exoskeleton paralysed walk home use news this week ReWalk Ekso Wandercraft",
+            "powered exoskeleton 510(k) clearance spinal cord injury (limited to fda.gov, accessdata.fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the United States clearance of Wandercraft's self-balancing home exoskeleton in August 2026 and coverage of it from 2026-11-10; the entry already holds the 2014 home-use clearance of ReWalk, so this adds no rung.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
+          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "branch": "movement",
+          "branch_name": "Movement and body",
+          "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
+          "verdict": "quiet",
+          "queries": [
+            "spinal cord stimulation paralysed walk again study November 2026",
+            "spinal implant paralysis walking Onward Medical news this week",
+            "epidural electrical stimulation spinal cord injury walking (limited to pubmed.ncbi.nlm.nih.gov, nature.com, nejm.org, fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were news of 2026-09-03 that ONWARD Medical had implanted the first patient in a new walking trial, papers from 2018 to 2023 that the entry already holds, and a registered trial with no results yet.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "movement-bone-anchored-prosthetic-limb-with-nerve-control",
+          "upgrade_name": "A prosthetic limb fixed to the bone with nerve control",
+          "branch": "movement",
+          "branch_name": "Movement and body",
+          "path": "/branches/movement/movement-bone-anchored-prosthetic-limb-with-nerve-control/",
+          "verdict": "quiet",
+          "queries": [
+            "osseointegrated prosthesis implanted electrodes amputee daily life study November 2026",
+            "bone-anchored bionic limb nerve control news this week e-OPRA",
+            "osseointegrated neuromusculoskeletal prosthesis implanted electrodes (limited to pubmed.ncbi.nlm.nih.gov, fda.gov, science.org, nejm.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a release of September 2026 on the first person in the United States fitted with a bone-anchored arm wired to nerves and muscles (a trial that runs to 2030), a July 2025 paper on a bone-anchored knee, and a 2020 paper; no regulator's approval of the combination.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "movement-gene-therapy-builds-stronger-muscle-in-a-healthy-body",
+          "upgrade_name": "A gene therapy builds stronger muscle in a healthy body",
+          "branch": "movement",
+          "branch_name": "Movement and body",
+          "path": "/branches/movement/movement-gene-therapy-builds-stronger-muscle-in-a-healthy-body/",
+          "verdict": "quiet",
+          "queries": [
+            "myostatin inhibitor gene therapy healthy volunteers muscle trial November 2026",
+            "follistatin gene therapy muscle enhancement news this week",
+            "follistatin myostatin gene therapy healthy adults muscle (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2015 follistatin gene therapy trial in people with a muscle-wasting disease, a 2012 study in monkeys and trials of muscle-building protein drugs (not gene therapies) in healthy volunteers.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mind-brain-implant-improves-memory-recall-in-a-person",
+          "upgrade_name": "A brain implant improves memory recall in a person",
+          "branch": "mind",
+          "branch_name": "Memory and thinking",
+          "path": "/branches/mind/mind-brain-implant-improves-memory-recall-in-a-person/",
+          "verdict": "quiet",
+          "queries": [
+            "brain stimulation improves memory recall implanted electrodes patients study November 2026",
+            "memory prosthesis brain implant boosts memory news this week",
+            "hippocampal stimulation memory enhancement epilepsy patients (limited to pubmed.ncbi.nlm.nih.gov, nature.com, fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were older studies of brain stimulation during learning in people with epilepsy (2018 to 2024) and a registered trial with no results yet.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mind-drug-raises-a-measured-thinking-ability-in-healthy-adults",
+          "upgrade_name": "A drug raises a measured thinking ability in healthy adults",
+          "branch": "mind",
+          "branch_name": "Memory and thinking",
+          "path": "/branches/mind/mind-drug-raises-a-measured-thinking-ability-in-healthy-adults/",
+          "verdict": "quiet",
+          "queries": [
+            "cognitive enhancer drug healthy adults placebo-controlled trial memory results November 2026",
+            "smart drug boosts intelligence healthy people study news this week",
+            "nootropic healthy volunteers randomized placebo cognition preregistered (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2023 trial finding that three common 'smart drugs' did not improve complex tasks in healthy adults, small supplement trials, and a 2024 trial with no benefit; none is a registered, repeated result in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mind-ai-assistant-used-daily-by-most-adults-in-a-country",
+          "upgrade_name": "An always-on AI assistant is used daily by most adults in a country",
+          "branch": "mind",
+          "branch_name": "Memory and thinking",
+          "path": "/branches/mind/mind-ai-assistant-used-daily-by-most-adults-in-a-country/",
+          "verdict": "quiet",
+          "queries": [
+            "survey share of adults use AI chatbot daily nationally representative November 2026",
+            "poll most adults use ChatGPT every day country new survey this week",
+            "AI chatbot use survey adults daily 2026 (limited to pewresearch.org, reutersinstitute.politics.ox.ac.uk, ons.gov.uk)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the Pew Research Center survey published 2026-06-17, which the entry already holds (about a quarter of United States adults use a chatbot daily), and other 2026 surveys with lower daily figures.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mind-electrical-stimulation-improves-learning-in-healthy-adults",
+          "upgrade_name": "Electrical stimulation improves learning in healthy adults",
+          "branch": "mind",
+          "branch_name": "Memory and thinking",
+          "path": "/branches/mind/mind-electrical-stimulation-improves-learning-in-healthy-adults/",
+          "verdict": "quiet",
+          "queries": [
+            "transcranial direct current stimulation learning healthy adults sham-controlled study November 2026",
+            "brain zapping improves learning skill news this week tDCS tACS",
+            "tDCS motor learning healthy sham-controlled (limited to pubmed.ncbi.nlm.nih.gov, nature.com, fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a February 2026 sham-controlled trial of scalp stimulation on a naming-speed task and older studies and reviews of motor learning.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mood-brain-implant-lifts-severe-depression",
+          "upgrade_name": "A brain implant lifts severe depression",
+          "branch": "mood",
+          "branch_name": "Mood and drive",
+          "path": "/branches/mood/mood-brain-implant-lifts-severe-depression/",
+          "verdict": "quiet",
+          "queries": [
+            "deep brain stimulation treatment-resistant depression study results November 2026",
+            "brain implant depression FDA approval news this week Abbott Motif vagus",
+            "deep brain stimulation depression approval (limited to fda.gov, pubmed.ncbi.nlm.nih.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were news from about April 2026 that the United States regulator allowed Motif Neurotech to start a first trial of its depression implant, a second trial clearance in 2026 and a November 2025 study of deep brain stimulation; a trial clearance is not an approval.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mood-closed-loop-implant-detects-and-corrects-a-mood-state",
+          "upgrade_name": "A closed-loop implant detects a mood state and corrects it automatically",
+          "branch": "mood",
+          "branch_name": "Mood and drive",
+          "path": "/branches/mood/mood-closed-loop-implant-detects-and-corrects-a-mood-state/",
+          "verdict": "quiet",
+          "queries": [
+            "closed-loop adaptive deep brain stimulation depression trial results 2026",
+            "responsive brain implant detects depression symptoms news this week",
+            "closed-loop neurostimulation depression biomarker (limited to pubmed.ncbi.nlm.nih.gov, nature.com, clinicaltrials.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2021 single-patient report that the entry already holds and a registered trial of responsive stimulation for depression that is still enrolling.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mood-psychedelic-therapy-approved-for-prescription",
+          "upgrade_name": "A psychedelic therapy is approved for prescription",
+          "branch": "mood",
+          "branch_name": "Mood and drive",
+          "path": "/branches/mood/mood-psychedelic-therapy-approved-for-prescription/",
+          "verdict": "quiet",
+          "queries": [
+            "psilocybin MDMA therapy regulator approval prescription November 2026",
+            "psychedelic therapy approved news this week Compass COMP360 FDA decision",
+            "psilocybin approval (limited to fda.gov, tga.gov.au, ema.europa.eu)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the maker's 2026-11-09 news that it had finished its United States application for psilocybin in treatment-resistant depression, which the reading of 2026-11-15 already noted, and the fast-review vouchers of April 2026; the entry already stands at in clinical use through Australia's 2023-07-01 rule.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "mood-treatment-removes-a-specific-fear-memory",
+          "upgrade_name": "A treatment removes a specific fear memory",
+          "branch": "mood",
+          "branch_name": "Mood and drive",
+          "path": "/branches/mood/mood-treatment-removes-a-specific-fear-memory/",
+          "verdict": "quiet",
+          "queries": [
+            "erase fear memory reconsolidation propranolol study November 2026",
+            "scientists remove specific fear memory humans news this week",
+            "reconsolidation blockade fear memory humans randomized (limited to pubmed.ncbi.nlm.nih.gov, nature.com, science.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2025 brain-stimulation pilot in people afraid of spiders and a 2024 drug trial given while a fear was being learned, not around its recall; the entry already holds the 2009 report.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "lifespan-a-drug-adds-healthy-years-to-a-life",
+          "upgrade_name": "A drug makes people live longer in good health",
+          "branch": "lifespan",
+          "branch_name": "Lifespan and repair",
+          "path": "/branches/lifespan/lifespan-a-drug-adds-healthy-years-to-a-life/",
+          "verdict": "quiet",
+          "queries": [
+            "longevity drug placebo-controlled trial people lived longer healthspan results November 2026",
+            "anti-ageing pill trial rapamycin metformin TAME news this week",
+            "rapamycin metformin aging randomized placebo trial results (limited to clinicaltrials.gov, pubmed.ncbi.nlm.nih.gov, nejm.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2025 report of a year-long rapamycin trial measuring health markers, a 2026 rapamycin and exercise trial with no benefit, a metformin frailty abstract and a 2026-09-02 study in mice; none measures longer life or longer time free of disease in people.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
+          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "branch": "lifespan",
+          "branch_name": "Lifespan and repair",
+          "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
+          "verdict": "quiet",
+          "queries": [
+            "partial epigenetic reprogramming Yamanaka factors first human trial Life Biosciences ER-100 November 2026",
+            "cellular rejuvenation reprogramming ageing reversal news this week",
+            "partial reprogramming OSK epigenetic age in vivo (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov, nature.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were Life Biosciences' first treated participant (2026-06-09) and early, unreviewed company results (2026-10-08), both already in the entry, and older animal studies.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "lifespan-a-drug-clears-aged-cells-from-a-persons-body",
+          "upgrade_name": "A drug clears aged cells from a person's body",
+          "branch": "lifespan",
+          "branch_name": "Lifespan and repair",
+          "path": "/branches/lifespan/lifespan-a-drug-clears-aged-cells-from-a-persons-body/",
+          "verdict": "quiet",
+          "queries": [
+            "senolytic dasatinib quercetin fisetin trial senescent cells reduced people published November 2026",
+            "senolytic drug clears zombie cells human trial news this week",
+            "senolytic clinical trial senescent cell burden humans (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2019 report that the entry already holds and a later trial in older women; none is dated in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive",
+          "upgrade_name": "An organ from a gene-edited pig keeps a person alive",
+          "branch": "lifespan",
+          "branch_name": "Lifespan and repair",
+          "path": "/branches/lifespan/lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive/",
+          "verdict": "quiet",
+          "queries": [
+            "pig kidney heart xenotransplant patient November 2026",
+            "gene-edited pig organ transplant news this week eGenesis United Therapeutics trial",
+            "xenotransplantation pig kidney clinical trial (limited to fda.gov, clinicaltrials.gov, nejm.org, nature.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Lancet case report of a pig kidney that worked for 271 days, published in September, and the large pig kidney trial whose first transplant was in November 2025; no approval for use outside a trial.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "lifespan-lab-grown-organ-works-in-a-person-for-a-year",
+          "upgrade_name": "A printed or lab-grown organ works in a person for a year",
+          "branch": "lifespan",
+          "branch_name": "Lifespan and repair",
+          "path": "/branches/lifespan/lifespan-lab-grown-organ-works-in-a-person-for-a-year/",
+          "verdict": "quiet",
+          "queries": [
+            "lab-grown engineered organ transplanted patient one year follow-up study November 2026",
+            "bioengineered organ windpipe bladder oesophagus patient news this week",
+            "tissue-engineered organ implanted patient long-term follow-up (limited to pubmed.ncbi.nlm.nih.gov, thelancet.com, nejm.org, fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a March 2026 study of lab-grown food-pipe grafts in pigs (not people), the lab-grown bladders of 2006 that the entry already holds, and a retracted windpipe paper.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "inheritance-child-born-from-a-gene-edited-embryo",
+          "upgrade_name": "A child is born from a gene-edited embryo",
+          "branch": "inheritance",
+          "branch_name": "Inheritance",
+          "path": "/branches/inheritance/inheritance-child-born-from-a-gene-edited-embryo/",
+          "verdict": "quiet",
+          "queries": [
+            "gene-edited baby born embryo editing heritable November 2026",
+            "heritable human genome editing news this week Manhattan Project embryo startup",
+            "human embryo genome editing birth (limited to nature.com, who.int, science.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were articles of 2026-11-04 and 2026-11-05 on startups that want to study editing embryos, and a 2026 Nature report of precise editing in embryos not used for pregnancy; no new birth was reported, and the entry already holds the 2018 births.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "inheritance-baby-born-with-donor-mitochondria",
+          "upgrade_name": "A baby is born with donor mitochondria to avoid an inherited disease",
+          "branch": "inheritance",
+          "branch_name": "Inheritance",
+          "path": "/branches/inheritance/inheritance-baby-born-with-donor-mitochondria/",
+          "verdict": "quiet",
+          "queries": [
+            "mitochondrial donation babies born licence November 2026",
+            "three-parent baby mitochondrial replacement news this week Newcastle Australia",
+            "mitochondrial donation pronuclear transfer births (limited to hfea.gov.uk, nejm.org, pubmed.ncbi.nlm.nih.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 licence.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "inheritance-embryos-chosen-by-a-genetic-score-for-traits",
+          "upgrade_name": "Embryos are chosen by a genetic score for traits, not disease",
+          "branch": "inheritance",
+          "branch_name": "Inheritance",
+          "path": "/branches/inheritance/inheritance-embryos-chosen-by-a-genetic-score-for-traits/",
+          "verdict": "quiet",
+          "queries": [
+            "embryo screening polygenic score IQ height company clinic November 2026",
+            "Orchid Nucleus Heliospect embryo selection intelligence news this week",
+            "polygenic embryo screening regulation trait selection (limited to fda.gov, hfea.gov.uk, nucleusgenomics.com, orchidhealth.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were May 2026 coverage of companies offering trait scores for embryos; the entry already stands at in clinical use, and nothing showed the offer becoming widespread.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "inheritance-mammal-carried-to-birth-in-an-artificial-womb",
+          "upgrade_name": "A mammal is carried to birth in an artificial womb",
+          "branch": "inheritance",
+          "branch_name": "Inheritance",
+          "path": "/branches/inheritance/inheritance-mammal-carried-to-birth-in-an-artificial-womb/",
+          "verdict": "quiet",
+          "queries": [
+            "artificial womb mammal fertilisation to birth ex utero study November 2026",
+            "artificial womb breakthrough news this week ectogenesis mouse embryo",
+            "ex utero embryo development mouse artificial uterus live birth (limited to nature.com, cell.com, science.org, pubmed.ncbi.nlm.nih.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a company's claims about an artificial womb for a small pouched mammal, with no paper and no date shown, older studies of mice grown to half-term (2021), and lamb studies of late-pregnancy support, which the test excludes.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-wireless-brain-implant-controls-a-computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
+          "verdict": "quiet",
+          "queries": [
+            "wireless brain implant paralysis controls computer peer-reviewed November 2026 Neuralink Paradromics",
+            "brain-computer interface patient news this week Neuralink Synchron Precision implant",
+            "fully implanted wireless brain-computer interface cursor control (limited to nejm.org, nature.com, pubmed.ncbi.nlm.nih.gov, fda.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were wired-implant papers of June and September 2026 and older reports on wireless systems; none dated in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-wired-brain-implant-controls-a-cursor",
+          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
+          "verdict": "quiet",
+          "queries": [
+            "intracortical brain-computer interface cursor control paralysis study published November 2026",
+            "BrainGate Utah array paralysed person moves cursor news this week",
+            "intracortical brain-computer interface tetraplegia cursor (limited to pubmed.ncbi.nlm.nih.gov, nature.com, nejm.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-06-15 on two years of home use of a wired implant and a March 2026 typing study; the entry already holds the 1998 report.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-brain-implant-turns-intended-speech-into-text",
+          "upgrade_name": "A brain implant turns intended speech into text at conversational speed",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-brain-implant-turns-intended-speech-into-text/",
+          "verdict": "quiet",
+          "queries": [
+            "speech neuroprosthesis words per minute vocabulary error rate paper November 2026",
+            "brain implant decodes speech into text paralysed patient news this week",
+            "speech neuroprosthesis attempted speech decoding words per minute (limited to nejm.org, nature.com, pubmed.ncbi.nlm.nih.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2023 papers the entry already holds (62 words a minute) and later papers on accuracy and typing speed; none dated in the window.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-brain-implant-gives-a-person-touch-from-a-robotic-hand",
+          "upgrade_name": "A brain implant gives a person touch from a robotic hand",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-brain-implant-gives-a-person-touch-from-a-robotic-hand/",
+          "verdict": "quiet",
+          "queries": [
+            "intracortical microstimulation somatosensory cortex robotic hand touch fingers study November 2026",
+            "brain implant restores sense of touch paralysed person robotic arm news this week",
+            "intracortical microstimulation somatosensory cortex tactile percepts human (limited to pubmed.ncbi.nlm.nih.gov, science.org, nature.com)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralysed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-uploaded-animal-brain-reproduces-what-it-learned",
+          "upgrade_name": "An uploaded animal brain reproduces something it learned",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-uploaded-animal-brain-reproduces-what-it-learned/",
+          "verdict": "quiet",
+          "queries": [
+            "whole brain emulation connectome simulation reproduces learned behavior animal November 2026",
+            "mind uploading fruit fly worm brain simulation trained task news this week",
+            "connectome-constrained simulation learned memory recovered from brain readout (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a March 2026 company model of a fruit-fly brain that drives a virtual body and a September 2026 map of the male fruit-fly brain; neither trains an animal and then rebuilds what it learned.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        },
+        {
+          "upgrade": "link-brain-link-carries-more-information-than-speech",
+          "upgrade_name": "A brain link carries more information per second than speech",
+          "branch": "link",
+          "branch_name": "The link to machines",
+          "path": "/branches/link/link-brain-link-carries-more-information-than-speech/",
+          "verdict": "quiet",
+          "queries": [
+            "brain-computer interface information transfer rate bits per second record study November 2026",
+            "fastest brain-computer interface bitrate record news this week",
+            "brain-computer interface information transfer rate bits per second (limited to nature.com, pubmed.ncbi.nlm.nih.gov, nejm.org, iopscience.iop.org)"
+          ],
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2026 review citing high rates only for signals sent into the brain (not produced by the person) and older reports below 10 bits a second.",
+          "sources": [],
+          "moved_from": null,
+          "moved_to": null,
+          "moved_from_label": null,
+          "moved_to_label": null,
+          "for_john": null,
+          "picked_up": null
+        }
+      ]
+    },
     {
       "date": "2026-11-22",
       "ran_at": "2026-11-23T02:07:32Z",
@@ -5062,6 +5774,20 @@
   "by_upgrade": {
     "senses-implant-restores-sight-to-a-blind-person": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a New England Journal of Medicine report of 2025-10-20 on the PRIMA retina implant in people with dry age-related macular degeneration and older reports on the Argus II, whose 2013 United States approval the entry already holds.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -5164,6 +5890,20 @@
     ],
     "senses-gene-therapy-restores-sight-in-an-inherited-blindness": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were company filings from earlier in November 2026 on retinal gene therapies still in trials (one expecting final-stage results in early 2027) and a European Medicines Agency consultation paper of 2026-10-05; none is an approval or a trial report in the window, and the entry already holds the 2017-12-19 approval of Luxturna.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -5265,6 +6005,20 @@
       }
     ],
     "senses-gene-therapy-restores-hearing-in-a-child-born-deaf": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the United States approval of Otarmeni on 2026-04-23, which the entry already holds, an April 2026 report on a 42-person follow-up in China and a 2025 trial report.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -5372,6 +6126,20 @@
     ],
     "senses-implant-in-the-visual-cortex-gives-sight-without-eyes": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Neuron paper from August 2026 on tuning a visual cortex implant in one blind volunteer with machine learning, news of a third person given a wireless cortex implant in Chicago, and a Science Advances paper of 2025-11-05; none is dated in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -5471,6 +6239,20 @@
       }
     ],
     "senses-device-gives-a-person-a-new-sense": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were older studies of a belt that buzzes towards north (2014), a sound-based compass (2017) and a magnetic-sense ear device (2022), none dated in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -5572,6 +6354,20 @@
     ],
     "movement-prosthetic-arm-moves-by-thought-and-feeds-back-touch": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were papers from 2014 to 2021 on nerve-connected hands that give back touch, which the entry already holds, and a 2025 paper on a wireless implanted system.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -5671,6 +6467,20 @@
       }
     ],
     "movement-powered-exoskeleton-lets-a-paralysed-person-walk": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the United States clearance of Wandercraft's self-balancing home exoskeleton in August 2026 and coverage of it from 2026-11-10; the entry already holds the 2014 home-use clearance of ReWalk, so this adds no rung.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -5777,6 +6587,20 @@
     ],
     "movement-spinal-implant-lets-a-paralysed-person-walk-again": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were news of 2026-09-03 that ONWARD Medical had implanted the first patient in a new walking trial, papers from 2018 to 2023 that the entry already holds, and a registered trial with no results yet.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -5878,6 +6702,20 @@
       }
     ],
     "movement-bone-anchored-prosthetic-limb-with-nerve-control": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a release of September 2026 on the first person in the United States fitted with a bone-anchored arm wired to nerves and muscles (a trial that runs to 2030), a July 2025 paper on a bone-anchored knee, and a 2020 paper; no regulator's approval of the combination.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -5983,6 +6821,20 @@
     ],
     "movement-gene-therapy-builds-stronger-muscle-in-a-healthy-body": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2015 follistatin gene therapy trial in people with a muscle-wasting disease, a 2012 study in monkeys and trials of muscle-building protein drugs (not gene therapies) in healthy volunteers.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6085,6 +6937,20 @@
     ],
     "mind-brain-implant-improves-memory-recall-in-a-person": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were older studies of brain stimulation during learning in people with epilepsy (2018 to 2024) and a registered trial with no results yet.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6184,6 +7050,20 @@
       }
     ],
     "mind-drug-raises-a-measured-thinking-ability-in-healthy-adults": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2023 trial finding that three common 'smart drugs' did not improve complex tasks in healthy adults, small supplement trials, and a 2024 trial with no benefit; none is a registered, repeated result in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -6285,6 +7165,20 @@
     ],
     "mind-ai-assistant-used-daily-by-most-adults-in-a-country": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the Pew Research Center survey published 2026-06-17, which the entry already holds (about a quarter of United States adults use a chatbot daily), and other 2026 surveys with lower daily figures.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6384,6 +7278,20 @@
       }
     ],
     "mind-electrical-stimulation-improves-learning-in-healthy-adults": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a February 2026 sham-controlled trial of scalp stimulation on a naming-speed task and older studies and reviews of motor learning.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -6485,6 +7393,20 @@
     ],
     "mood-brain-implant-lifts-severe-depression": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were news from about April 2026 that the United States regulator allowed Motif Neurotech to start a first trial of its depression implant, a second trial clearance in 2026 and a November 2025 study of deep brain stimulation; a trial clearance is not an approval.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6585,6 +7507,20 @@
     ],
     "mood-closed-loop-implant-detects-and-corrects-a-mood-state": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2021 single-patient report that the entry already holds and a registered trial of responsive stimulation for depression that is still enrolling.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6684,6 +7620,20 @@
       }
     ],
     "mood-psychedelic-therapy-approved-for-prescription": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the maker's 2026-11-09 news that it had finished its United States application for psilocybin in treatment-resistant depression, which the reading of 2026-11-15 already noted, and the fast-review vouchers of April 2026; the entry already stands at in clinical use through Australia's 2023-07-01 rule.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -6794,6 +7744,20 @@
     ],
     "mood-treatment-removes-a-specific-fear-memory": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2025 brain-stimulation pilot in people afraid of spiders and a 2024 drug trial given while a fear was being learned, not around its recall; the entry already holds the 2009 report.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -6893,6 +7857,20 @@
       }
     ],
     "lifespan-a-drug-adds-healthy-years-to-a-life": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2025 report of a year-long rapamycin trial measuring health markers, a 2026 rapamycin and exercise trial with no benefit, a metformin frailty abstract and a 2026-09-02 study in mice; none measures longer life or longer time free of disease in people.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -6995,6 +7973,20 @@
       }
     ],
     "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were Life Biosciences' first treated participant (2026-06-09) and early, unreviewed company results (2026-10-08), both already in the entry, and older animal studies.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -7101,6 +8093,20 @@
     ],
     "lifespan-a-drug-clears-aged-cells-from-a-persons-body": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2019 report that the entry already holds and a later trial in older women; none is dated in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -7200,6 +8206,20 @@
       }
     ],
     "lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Lancet case report of a pig kidney that worked for 271 days, published in September, and the large pig kidney trial whose first transplant was in November 2025; no approval for use outside a trial.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -7301,6 +8321,20 @@
     ],
     "lifespan-lab-grown-organ-works-in-a-person-for-a-year": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a March 2026 study of lab-grown food-pipe grafts in pigs (not people), the lab-grown bladders of 2006 that the entry already holds, and a retracted windpipe paper.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -7400,6 +8434,20 @@
       }
     ],
     "inheritance-child-born-from-a-gene-edited-embryo": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were articles of 2026-11-04 and 2026-11-05 on startups that want to study editing embryos, and a 2026 Nature report of precise editing in embryos not used for pregnancy; no new birth was reported, and the entry already holds the 2018 births.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -7501,6 +8549,20 @@
     ],
     "inheritance-baby-born-with-donor-mitochondria": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 licence.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -7600,6 +8662,20 @@
       }
     ],
     "inheritance-embryos-chosen-by-a-genetic-score-for-traits": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were May 2026 coverage of companies offering trait scores for embryos; the entry already stands at in clinical use, and nothing showed the offer becoming widespread.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -7701,6 +8777,20 @@
     ],
     "inheritance-mammal-carried-to-birth-in-an-artificial-womb": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a company's claims about an artificial womb for a small pouched mammal, with no paper and no date shown, older studies of mice grown to half-term (2021), and lamb studies of late-pregnancy support, which the test excludes.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -7800,6 +8890,20 @@
       }
     ],
     "link-wireless-brain-implant-controls-a-computer": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were wired-implant papers of June and September 2026 and older reports on wireless systems; none dated in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -7901,6 +9005,20 @@
     ],
     "link-wired-brain-implant-controls-a-cursor": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-06-15 on two years of home use of a wired implant and a March 2026 typing study; the entry already holds the 1998 report.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -8000,6 +9118,20 @@
       }
     ],
     "link-brain-implant-turns-intended-speech-into-text": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the 2023 papers the entry already holds (62 words a minute) and later papers on accuracy and typing speed; none dated in the window.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -8104,6 +9236,20 @@
     ],
     "link-brain-implant-gives-a-person-touch-from-a-robotic-hand": [
       {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralysed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
+      {
         "date": "2026-11-22",
         "scope": "weekly",
         "by": "scheduled",
@@ -8203,6 +9349,20 @@
       }
     ],
     "link-uploaded-animal-brain-reproduces-what-it-learned": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a March 2026 company model of a fruit-fly brain that drives a virtual body and a September 2026 map of the male fruit-fly brain; neither trains an animal and then rebuilds what it learned.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -8306,6 +9466,20 @@
       }
     ],
     "link-brain-link-carries-more-information-than-speech": [
+      {
+        "date": "2026-11-28",
+        "scope": "weekly",
+        "by": "scheduled",
+        "test": false,
+        "file": "2026-11-28.toml",
+        "verdict": "quiet",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a 2026 review citing high rates only for signals sent into the brain (not produced by the person) and older reports below 10 bits a second.",
+        "sources": [],
+        "moved_from_label": null,
+        "moved_to_label": null,
+        "for_john": null,
+        "picked_up": null
+      },
       {
         "date": "2026-11-22",
         "scope": "weekly",
@@ -8470,10 +9644,10 @@
     ]
   },
   "counts": {
-    "readings": 7,
-    "real_readings": 7,
+    "readings": 8,
+    "real_readings": 8,
     "test_readings": 0,
-    "items": 235,
+    "items": 268,
     "waiting_on_john": 0
   }
 }

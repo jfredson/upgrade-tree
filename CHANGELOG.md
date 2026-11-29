@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.
 
+## 2026-11-28
+
+- **Weekly reading (scheduled task, 2026-11-28): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-28.toml.** Weekly reading, window 2026-11-22 to 2026-11-28; all 33 came back quiet (nothing dated in the window turned up in the search results; no stage moves), and the five shared entries agree with Outrunning Ageing.
+
 ## 2026-11-22
 
 - **Weekly reading (scheduled task, 2026-11-22): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-22.toml.** Weekly reading, window 2026-11-15 to 2026-11-22; 31 came back quiet and 2 were noted (a 2026-11-19 opinion column on the PRIMA retina implant, and results posted on 2026-11-18 for a rapamycin trial on ovarian ageing that does not test longer life; no stage moves), and the five shared entries agree with Outrunning Ageing.

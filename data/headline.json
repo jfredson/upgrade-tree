@@ -1,7 +1,7 @@
 {
-  "computed_on": "2026-11-22",
-  "commit": "0ea8071",
-  "last_reading": "2026-11-22",
+  "computed_on": "2026-11-28",
+  "commit": "6296a02",
+  "last_reading": "2026-11-28",
   "method": {
     "document": "docs/upgrade-schema.md",
     "headline_stage": "first-human",
@@ -81,7 +81,7 @@
     "upgrades": 35,
     "long_shots": 2,
     "claims": 30,
-    "readings": 7,
+    "readings": 8,
     "waiting_on_john": 0,
     "siblings": 5
   },
