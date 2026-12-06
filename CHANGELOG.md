@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.
 
+## 2026-12-05
+
+- **Monthly reading (scheduled task, 2026-12-05): 35 upgrades read, 0 moved, 1 left for a decision; record at data/readings/2026-12-05.toml.** Monthly reading of every tracked upgrade, window 2026-10-31 to 2026-12-05; 28 came back quiet and 6 were noted (a European application for a gene therapy for one inherited blindness, a touch-feeling bionic arm taken home in a Utah trial, the finished United States application for psilocybin in hard-to-treat depression, a pig kidney that has kept a woman off dialysis for over a year and the first transplant in a new pig kidney trial, a twenty-year look at wired brain implants, and a digital fruit fly brain driving a virtual body; no stage moves). One question is left open: whether China's approval in March 2026 of a wireless implant that lets paralysed people work a grasping glove by thought counts as the next stage for "A fully implanted wireless brain chip lets a paralysed person control a computer". The five shared entries agree with Outrunning Ageing.
+
 ## 2026-11-28
 
 - **Weekly reading (scheduled task, 2026-11-28): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-28.toml.** Weekly reading, window 2026-11-22 to 2026-11-28; all 33 came back quiet (nothing dated in the window turned up in the search results; no stage moves), and the five shared entries agree with Outrunning Ageing.
