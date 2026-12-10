@@ -1,6 +1,6 @@
 {
-  "exported_on": "2026-11-14",
-  "commit": "ffe6fa9",
+  "exported_on": "2026-12-05",
+  "commit": "025c1d2",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -3345,15 +3345,15 @@
     "siblings": 5
   },
   "last_checked": {
-    "date": "2026-11-08",
-    "scope": "weekly",
+    "date": "2026-12-05",
+    "scope": "monthly",
     "by": "scheduled",
     "test": false,
-    "upgrades_read": 33,
+    "upgrades_read": 35,
     "moved": 0,
-    "flagged": 0,
-    "noted": 1,
-    "flagged_waiting": 0,
+    "flagged": 1,
+    "noted": 6,
+    "flagged_waiting": 1,
     "movers": []
   }
 }

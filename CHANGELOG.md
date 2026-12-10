@@ -6,6 +6,23 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 - **A look back at 2026 and ahead to 2027, in the news.** The post sets out what happened this year to the changes the site follows, what the site found after it opened in October, and dated events in 2027 that could move a stage or the count. It needed a new kind of news post, "the year in review": one a year, and every upgrade or claim it names must show a dated change in that year, so it cannot announce what the record does not show. No stage, count or record changed.
 
+## 2026-12-05
+
+- **Monthly reading (scheduled task, 2026-12-05): 35 upgrades read, 0 moved, 1 left for a decision; record at data/readings/2026-12-05.toml.** Monthly reading of every tracked upgrade, window 2026-10-31 to 2026-12-05; 28 came back quiet and 6 were noted (a European application for a gene therapy for one inherited blindness, a touch-feeling bionic arm taken home in a Utah trial, the finished United States application for psilocybin in hard-to-treat depression, a pig kidney that has kept a woman off dialysis for over a year and the first transplant in a new pig kidney trial, a twenty-year look at wired brain implants, and a digital fruit fly brain driving a virtual body; no stage moves). One question is left open: whether China's approval in March 2026 of a wireless implant that lets paralysed people work a grasping glove by thought counts as the next stage for "A fully implanted wireless brain chip lets a paralysed person control a computer". The five shared entries agree with Outrunning Ageing.
+
+## 2026-11-28
+
+- **Weekly reading (scheduled task, 2026-11-28): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-28.toml.** Weekly reading, window 2026-11-22 to 2026-11-28; all 33 came back quiet (nothing dated in the window turned up in the search results; no stage moves), and the five shared entries agree with Outrunning Ageing.
+
+## 2026-11-22
+
+- **Weekly reading (scheduled task, 2026-11-22): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-22.toml.** Weekly reading, window 2026-11-15 to 2026-11-22; 31 came back quiet and 2 were noted (a 2026-11-19 opinion column on the PRIMA retina implant, and results posted on 2026-11-18 for a rapamycin trial on ovarian ageing that does not test longer life; no stage moves), and the five shared entries agree with Outrunning Ageing.
+
+## 2026-11-15
+
+- **Weekly reading (scheduled task, 2026-11-15): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-11-15.toml.** Weekly reading, window 2026-11-08 to 2026-11-15; 30 came back quiet and 3 were noted (Compass Pathways finished its United States psilocybin application on 2026-11-09, a company results release from Opus Genetics on 2026-11-10, and a news item on a walking exoskeleton on 2026-11-10; no stage moves), and the five shared entries agree with Outrunning Ageing.
+- **The check that runs before every deploy now also stops notes that talk about the author in the third person** (`scripts/check_site.py`, with tests in `scripts/test_check_site.py`, which the deploy now runs; decided 2026-11-15). Since 2026-11-14 it has stopped working notes addressed to me. Five phrase patterns are added for notes that name me in the third person or describe how a page was opened, the same five The Quiet Galaxy added the same day. A name followed by a surname still passes. The built site passed the wider check as it stood, so no wording changes. No record, stage or count changes.
+
 ## 2026-11-14
 
 - **Every deploy now checks the built site for notes addressed to John** (`scripts/check_site.py`, decided 2026-11-14), the same check The Belt Equation runs. It stops the deploy if a page carries a working note written to me, such as what was waiting for my decision or who ruled, and the rule it enforces is written in `CLAUDE.md`.
