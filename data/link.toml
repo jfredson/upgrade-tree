@@ -25,16 +25,35 @@ source = "Peer-reviewed reports; the trial sponsor's own report of a named patie
 horizon = "leaf"
 status = "tracked"
 depends_on = ["link-wired-brain-implant-controls-a-cursor"]
-stage = "first-human"
-stage_reached_on = 2016-11-12
-stage_record = "https://doi.org/10.1056/NEJMoa1608085"
+stage = "in-clinical-use"
+stage_reached_on = 2026-03-13
+stage_record = "https://en.people.cn/n3/2026/0314/c90000-20436044.html"
+earlier_stages = [
+  { stage = "first-human", reached_on = 2016-11-12, record = "https://doi.org/10.1056/NEJMoa1608085" },
+]
+watch = ["Neuracle", "NEO brain-computer interface", "Neuralink Telepathy", "Paradromics Connexus", "Synchron Stentrode"]
 notes = """
-The record is the 2016 Utrecht report of a locked-in woman using a fully implanted system (two
-electrode strips over the brain, a transmitter in the chest) to type at home. The earlier example
-entry on this leaf rested on Neuralink's first implant of 28 January 2024; that remains the first
-fully implanted wireless chip with electrodes in the brain tissue itself and a thousand channels,
-and is noted here as a later point on the same ladder rather than the first. The next rung, in
-clinical use, needs a regulator's approval; several makers were in trials in 2025 and none had one."""
+The in-clinical-use record is China's approval for sale of NEO, made by Neuracle Technology of
+Shanghai, announced on 13 March 2026 by the maker and reported by Xinhua the same day (the report
+says the National Medical Products Administration approved it "recently", so the announcement date
+is used). NEO is a coin-sized implant that sits on the outer covering of the brain, under the skull,
+and is powered and read by radio, so nothing passes through the skin. It is approved for adults aged
+18 to 60 paralysed by a neck injury who cannot grasp with their fingers: they open and close a glove
+driven by air pressure by thought, to pick things up and drink, and can use it at home about a month
+after surgery. It was used in 36 procedures in trials before approval, by the same Xinhua report.
+What it controls is a glove rather than a cursor or a screen of letters. It counts here because the
+glove is a machine worked by commands decoded from the brain, which is what this upgrade follows.
+It is the first approval of a brain implant of this kind anywhere; in the United States the makers
+are still in trials.
+
+The first-human record is the 2016 Utrecht report of a locked-in woman using a fully implanted
+system (two electrode strips over the brain, a transmitter in the chest) to type at home.
+Neuralink's first implant of 28 January 2024 is the first fully implanted wireless chip with
+electrodes in the brain tissue itself and a thousand channels, a later point on the same ladder
+rather than the first."""
+revisions = [
+  { date = 2026-12-10, field = "stage", old = "first-human", new = "in-clinical-use", why = "The reading of 2026-12-05 found China's approval for sale of Neuracle's NEO, announced on 2026-03-13, and left open whether a glove worked by thought counts as control of a computer by commands. Decided on 2026-12-10 that it does: the glove is a machine driven by commands decoded from the brain, the implant is wireless with nothing through the skin, and the approval lets a doctor give it to a patient outside a trial." },
+]
 
 [[upgrade]]
 id = "link-wired-brain-implant-controls-a-cursor"

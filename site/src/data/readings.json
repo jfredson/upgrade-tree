@@ -1,5 +1,5 @@
 {
-  "exported_on": "2026-12-05",
+  "exported_on": "2026-12-10",
   "readings": [
     {
       "date": "2026-12-05",
@@ -644,7 +644,10 @@
           "moved_from_label": null,
           "moved_to_label": null,
           "for_john": "Change I would have made: move the stage one rung, from first human (first-human) to in clinical use (in-clinical-use), on the record of China's National Medical Products Administration (NMPA) registration of Neuracle Technology (Shanghai)'s NEO, an implantable brain-computer interface for hand motor function, announced by the maker on 2026-03-13 (Xinhua/People's Daily 2026-03-14, CGTN 2026-03-13). The implant sits epidurally, with wireless power and communication, so there is no wire through the skin. Why I stopped: (1) the record is older than the window, so the entry missed it; (2) the approved use is control of a pneumatic glove for grasping, not a computer cursor or letters, and the test says 'controls a computer cursor or selects letters or commands', so it is a judgment whether glove commands count; (3) I opened only press pages (Xinhua via People's Daily, CGTN), not the NMPA register itself; (4) the electrodes are epidural, not inside the brain tissue, which may matter to how the entry reads 'brain implant'. If the glove counts, the move is one rung, dated 2026-03-13, record the NMPA registration (ideally the NMPA register entry). If not, consider a note on the entry or a separate upgrade for an approved wireless implant that drives an assistive device.",
-          "picked_up": null
+          "picked_up": {
+            "on": "2026-12-10",
+            "how": "a ruling recorded on the entry"
+          }
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
@@ -6548,36 +6551,7 @@
       ]
     }
   ],
-  "waiting_on_john": [
-    {
-      "reading_date": "2026-12-05",
-      "reading_file": "2026-12-05.toml",
-      "test": false,
-      "upgrade": "link-wireless-brain-implant-controls-a-computer",
-      "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
-      "branch": "link",
-      "branch_name": "The link to machines",
-      "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
-      "verdict": "flagged",
-      "queries": [
-        "fully implanted wireless brain-computer interface paralysis November 2026",
-        "Neuralink Synchron Paradromics FDA approval brain implant December 2026",
-        "brain-computer interface implant approval paralysis (limited to fda.gov, accessdata.fda.gov)",
-        "China NMPA approves implanted brain-computer interface registration 2026"
-      ],
-      "found": "Nothing dated 2026-10-31 to 2026-12-05 moved this upgrade; no regulator in the United States has approved a wireless brain implant of this kind, and reporting from 2026-11-21 still describes those approvals as pending. Older than this reading, China's medicines regulator approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant over the brain, powered and read wirelessly, that lets people paralysed by a neck injury open and close a pneumatic glove by thought. Whether controlling a glove counts as controlling a computer under this upgrade's test is still to be settled, so the stage has not been moved.",
-      "sources": [
-        "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
-        "https://news.cgtn.com/news/2026-03-13/China-approves-world-s-first-invasive-BCI-medical-device-1LtPFyBn4Zi/share_amp.html"
-      ],
-      "moved_from": null,
-      "moved_to": null,
-      "moved_from_label": null,
-      "moved_to_label": null,
-      "for_john": "Change I would have made: move the stage one rung, from first human (first-human) to in clinical use (in-clinical-use), on the record of China's National Medical Products Administration (NMPA) registration of Neuracle Technology (Shanghai)'s NEO, an implantable brain-computer interface for hand motor function, announced by the maker on 2026-03-13 (Xinhua/People's Daily 2026-03-14, CGTN 2026-03-13). The implant sits epidurally, with wireless power and communication, so there is no wire through the skin. Why I stopped: (1) the record is older than the window, so the entry missed it; (2) the approved use is control of a pneumatic glove for grasping, not a computer cursor or letters, and the test says 'controls a computer cursor or selects letters or commands', so it is a judgment whether glove commands count; (3) I opened only press pages (Xinhua via People's Daily, CGTN), not the NMPA register itself; (4) the electrodes are epidural, not inside the brain tissue, which may matter to how the entry reads 'brain implant'. If the glove counts, the move is one rung, dated 2026-03-13, record the NMPA registration (ideally the NMPA register entry). If not, consider a note on the entry or a separate upgrade for an approved wireless implant that drives an assistive device.",
-      "picked_up": null
-    }
-  ],
+  "waiting_on_john": [],
   "by_upgrade": {
     "senses-implant-restores-sight-to-a-blind-person": [
       {
@@ -10143,7 +10117,10 @@
         "moved_from_label": null,
         "moved_to_label": null,
         "for_john": "Change I would have made: move the stage one rung, from first human (first-human) to in clinical use (in-clinical-use), on the record of China's National Medical Products Administration (NMPA) registration of Neuracle Technology (Shanghai)'s NEO, an implantable brain-computer interface for hand motor function, announced by the maker on 2026-03-13 (Xinhua/People's Daily 2026-03-14, CGTN 2026-03-13). The implant sits epidurally, with wireless power and communication, so there is no wire through the skin. Why I stopped: (1) the record is older than the window, so the entry missed it; (2) the approved use is control of a pneumatic glove for grasping, not a computer cursor or letters, and the test says 'controls a computer cursor or selects letters or commands', so it is a judgment whether glove commands count; (3) I opened only press pages (Xinhua via People's Daily, CGTN), not the NMPA register itself; (4) the electrodes are epidural, not inside the brain tissue, which may matter to how the entry reads 'brain implant'. If the glove counts, the move is one rung, dated 2026-03-13, record the NMPA registration (ideally the NMPA register entry). If not, consider a note on the entry or a separate upgrade for an approved wireless implant that drives an assistive device.",
-        "picked_up": null
+        "picked_up": {
+          "on": "2026-12-10",
+          "how": "a ruling recorded on the entry"
+        }
       },
       {
         "date": "2026-11-28",
@@ -10961,6 +10938,6 @@
     "real_readings": 9,
     "test_readings": 0,
     "items": 303,
-    "waiting_on_john": 1
+    "waiting_on_john": 0
   }
 }

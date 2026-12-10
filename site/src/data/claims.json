@@ -1,5 +1,5 @@
 {
-  "exported_on": "2026-12-05",
+  "exported_on": "2026-12-10",
   "claims": [
     {
       "id": "2000-02-01-warwick-wired-cyborg-essay",
@@ -1081,7 +1081,7 @@
           "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
           "branch": "link",
-          "stage_label": "First human"
+          "stage_label": "In clinical use"
         },
         {
           "kind": "upgrade",
