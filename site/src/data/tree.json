@@ -1,6 +1,6 @@
 {
-  "exported_on": "2026-12-05",
-  "commit": "025c1d2",
+  "exported_on": "2026-12-10",
+  "commit": "2aaf52d",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -391,8 +391,8 @@
       "counts_by_stage": {
         "idea-only": 2,
         "shown-in-animals": 0,
-        "first-human": 4,
-        "in-clinical-use": 0,
+        "first-human": 3,
+        "in-clinical-use": 1,
         "in-wide-use": 1
       },
       "furthest_rank": 4,
@@ -408,6 +408,13 @@
           "stage_label": "In wide use"
         },
         {
+          "id": "link-wireless-brain-implant-controls-a-computer",
+          "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
+          "stage": "in-clinical-use",
+          "stage_label": "In clinical use"
+        },
+        {
           "id": "link-brain-implant-gives-a-person-touch-from-a-robotic-hand",
           "name": "A brain implant gives a person touch from a robotic hand",
           "path": "/branches/link/link-brain-implant-gives-a-person-touch-from-a-robotic-hand/",
@@ -418,13 +425,6 @@
           "id": "link-brain-implant-turns-intended-speech-into-text",
           "name": "A brain implant turns intended speech into text at conversational speed",
           "path": "/branches/link/link-brain-implant-turns-intended-speech-into-text/",
-          "stage": "first-human",
-          "stage_label": "First human"
-        },
-        {
-          "id": "link-wireless-brain-implant-controls-a-computer",
-          "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
-          "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
           "stage": "first-human",
           "stage_label": "First human"
         },
@@ -1297,6 +1297,111 @@
       ]
     },
     {
+      "id": "link-wireless-brain-implant-controls-a-computer",
+      "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+      "branch": "link",
+      "branch_name": "The link to machines",
+      "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
+      "description": "A device under the skin and skull reads the brain's signals and sends them out by radio, with no wire through the skin: nothing to plug in, nothing to infect, usable at home. Wired implants have done this in laboratories since the 1990s. The first fully implanted wireless one was used at home by a woman with motor neurone disease in the Netherlands, reported in 2016, to select letters on a screen. The first high-channel version, with a thousand electrodes, went into a person in January 2024 and let him play chess and games by thought.",
+      "resolution": "A person with paralysis, fitted with a brain implant that has no wired connection through the skin, controls a computer cursor or selects letters or commands by thought alone, in a peer-reviewed report or the maker's own report of a named patient confirmed independently.",
+      "source": "Peer-reviewed reports; the trial sponsor's own report of a named patient, confirmed by a peer-reviewed publication or a regulator's record",
+      "horizon": "leaf",
+      "horizon_label": "Could move a stage within 1 to 5 years",
+      "status": "tracked",
+      "superseded_by": null,
+      "depends_on": [
+        "link-wired-brain-implant-controls-a-cursor"
+      ],
+      "stage": "in-clinical-use",
+      "stage_rank": 3,
+      "stage_label": "In clinical use",
+      "stage_reached_on": "2026-03-13",
+      "stage_record": "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
+      "earlier_stages": [
+        {
+          "stage": "first-human",
+          "reached_on": "2016-11-12",
+          "record": "https://doi.org/10.1056/NEJMoa1608085"
+        }
+      ],
+      "long_shot": false,
+      "mechanism": null,
+      "breaking_point": null,
+      "revisions": [
+        {
+          "date": "2026-12-10",
+          "field": "stage",
+          "old": "first-human",
+          "new": "in-clinical-use",
+          "why": "The reading of 2026-12-05 found China's approval for sale of Neuracle's NEO, announced on 2026-03-13, and left open whether a glove worked by thought counts as control of a computer by commands. Decided on 2026-12-10 that it does: the glove is a machine driven by commands decoded from the brain, the implant is wireless with nothing through the skin, and the approval lets a doctor give it to a patient outside a trial."
+        }
+      ],
+      "verify": [],
+      "watch": [
+        "Neuracle",
+        "NEO brain-computer interface",
+        "Neuralink Telepathy",
+        "Paradromics Connexus",
+        "Synchron Stentrode"
+      ],
+      "sibling": null,
+      "sibling_url": null,
+      "notes": "The in-clinical-use record is China's approval for sale of NEO, made by Neuracle Technology of Shanghai, announced on 13 March 2026 by the maker and reported by Xinhua the same day (the report says the National Medical Products Administration approved it \"recently\", so the announcement date is used). NEO is a coin-sized implant that sits on the outer covering of the brain, under the skull, and is powered and read by radio, so nothing passes through the skin. It is approved for adults aged 18 to 60 paralysed by a neck injury who cannot grasp with their fingers: they open and close a glove driven by air pressure by thought, to pick things up and drink, and can use it at home about a month after surgery. It was used in 36 procedures in trials before approval, by the same Xinhua report. What it controls is a glove rather than a cursor or a screen of letters. It counts here because the glove is a machine worked by commands decoded from the brain, which is what this upgrade follows. It is the first approval of a brain implant of this kind anywhere; in the United States the makers are still in trials. The first-human record is the 2016 Utrecht report of a locked-in woman using a fully implanted system (two electrode strips over the brain, a transmitter in the chest) to type at home. Neuralink's first implant of 28 January 2024 is the first fully implanted wireless chip with electrodes in the brain tissue itself and a thousand channels, a later point on the same ladder rather than the first.",
+      "example": false,
+      "depends_on_refs": [
+        {
+          "id": "link-wired-brain-implant-controls-a-cursor",
+          "name": "A wired brain implant lets a paralysed person control a cursor",
+          "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
+          "stage": "first-human",
+          "stage_label": "First human"
+        }
+      ],
+      "needed_by": [],
+      "ladder": [
+        {
+          "key": "idea-only",
+          "label": "Idea only",
+          "reached": true,
+          "current": false,
+          "reached_on": null,
+          "record": null
+        },
+        {
+          "key": "shown-in-animals",
+          "label": "Shown in animals",
+          "reached": true,
+          "current": false,
+          "reached_on": null,
+          "record": null
+        },
+        {
+          "key": "first-human",
+          "label": "First human",
+          "reached": true,
+          "current": false,
+          "reached_on": "2016-11-12",
+          "record": "https://doi.org/10.1056/NEJMoa1608085"
+        },
+        {
+          "key": "in-clinical-use",
+          "label": "In clinical use",
+          "reached": true,
+          "current": true,
+          "reached_on": "2026-03-13",
+          "record": "https://en.people.cn/n3/2026/0314/c90000-20436044.html"
+        },
+        {
+          "key": "in-wide-use",
+          "label": "In wide use",
+          "reached": false,
+          "current": false,
+          "reached_on": null,
+          "record": null
+        }
+      ]
+    },
+    {
       "id": "link-brain-implant-gives-a-person-touch-from-a-robotic-hand",
       "name": "A brain implant gives a person touch from a robotic hand",
       "branch": "link",
@@ -1489,91 +1594,6 @@
       ]
     },
     {
-      "id": "link-wireless-brain-implant-controls-a-computer",
-      "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
-      "branch": "link",
-      "branch_name": "The link to machines",
-      "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
-      "description": "A device under the skin and skull reads the brain's signals and sends them out by radio, with no wire through the skin: nothing to plug in, nothing to infect, usable at home. Wired implants have done this in laboratories since the 1990s. The first fully implanted wireless one was used at home by a woman with motor neurone disease in the Netherlands, reported in 2016, to select letters on a screen. The first high-channel version, with a thousand electrodes, went into a person in January 2024 and let him play chess and games by thought.",
-      "resolution": "A person with paralysis, fitted with a brain implant that has no wired connection through the skin, controls a computer cursor or selects letters or commands by thought alone, in a peer-reviewed report or the maker's own report of a named patient confirmed independently.",
-      "source": "Peer-reviewed reports; the trial sponsor's own report of a named patient, confirmed by a peer-reviewed publication or a regulator's record",
-      "horizon": "leaf",
-      "horizon_label": "Could move a stage within 1 to 5 years",
-      "status": "tracked",
-      "superseded_by": null,
-      "depends_on": [
-        "link-wired-brain-implant-controls-a-cursor"
-      ],
-      "stage": "first-human",
-      "stage_rank": 2,
-      "stage_label": "First human",
-      "stage_reached_on": "2016-11-12",
-      "stage_record": "https://doi.org/10.1056/NEJMoa1608085",
-      "earlier_stages": [],
-      "long_shot": false,
-      "mechanism": null,
-      "breaking_point": null,
-      "revisions": [],
-      "verify": [],
-      "watch": [],
-      "sibling": null,
-      "sibling_url": null,
-      "notes": "The record is the 2016 Utrecht report of a locked-in woman using a fully implanted system (two electrode strips over the brain, a transmitter in the chest) to type at home. The earlier example entry on this leaf rested on Neuralink's first implant of 28 January 2024; that remains the first fully implanted wireless chip with electrodes in the brain tissue itself and a thousand channels, and is noted here as a later point on the same ladder rather than the first. The next rung, in clinical use, needs a regulator's approval; several makers were in trials in 2025 and none had one.",
-      "example": false,
-      "depends_on_refs": [
-        {
-          "id": "link-wired-brain-implant-controls-a-cursor",
-          "name": "A wired brain implant lets a paralysed person control a cursor",
-          "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
-          "stage": "first-human",
-          "stage_label": "First human"
-        }
-      ],
-      "needed_by": [],
-      "ladder": [
-        {
-          "key": "idea-only",
-          "label": "Idea only",
-          "reached": true,
-          "current": false,
-          "reached_on": null,
-          "record": null
-        },
-        {
-          "key": "shown-in-animals",
-          "label": "Shown in animals",
-          "reached": true,
-          "current": false,
-          "reached_on": null,
-          "record": null
-        },
-        {
-          "key": "first-human",
-          "label": "First human",
-          "reached": true,
-          "current": true,
-          "reached_on": "2016-11-12",
-          "record": "https://doi.org/10.1056/NEJMoa1608085"
-        },
-        {
-          "key": "in-clinical-use",
-          "label": "In clinical use",
-          "reached": false,
-          "current": false,
-          "reached_on": null,
-          "record": null
-        },
-        {
-          "key": "in-wide-use",
-          "label": "In wide use",
-          "reached": false,
-          "current": false,
-          "reached_on": null,
-          "record": null
-        }
-      ]
-    },
-    {
       "id": "link-wired-brain-implant-controls-a-cursor",
       "name": "A wired brain implant lets a paralysed person control a cursor",
       "branch": "link",
@@ -1615,8 +1635,8 @@
           "id": "link-wireless-brain-implant-controls-a-computer",
           "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
-          "stage": "first-human",
-          "stage_label": "First human"
+          "stage": "in-clinical-use",
+          "stage_label": "In clinical use"
         },
         {
           "id": "link-brain-implant-turns-intended-speech-into-text",
@@ -3334,8 +3354,8 @@
     "by_stage": {
       "idea-only": 4,
       "shown-in-animals": 3,
-      "first-human": 18,
-      "in-clinical-use": 7,
+      "first-human": 17,
+      "in-clinical-use": 8,
       "in-wide-use": 3
     },
     "long_shots": 2,
@@ -3353,7 +3373,7 @@
     "moved": 0,
     "flagged": 1,
     "noted": 6,
-    "flagged_waiting": 1,
+    "flagged_waiting": 0,
     "movers": []
   }
 }

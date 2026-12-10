@@ -3,6 +3,12 @@
   "intro": "Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.",
   "days": [
     {
+      "date": "2026-12-10",
+      "items": [
+        "**\"A fully implanted wireless brain chip lets a paralysed person control a computer\" moves from first human to in clinical use** (decided 2026-12-10). China approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant on the outer covering of the brain, powered and read by radio with nothing through the skin, that lets adults paralysed by a neck injury open and close a grasping glove by thought, at home. The reading of 2026-12-05 found it and left open whether working a glove counts as controlling a computer by commands; it does, because the glove is a machine driven by commands decoded from the brain, and the approval lets a doctor give the implant to a patient outside a trial. It is the tree's first approved brain implant. The count stays at 28 of 35, because the upgrade had already been tried in a person; first human goes from 18 upgrades to 17, and in clinical use from 7 to 8."
+      ]
+    },
+    {
       "date": "2026-12-05",
       "items": [
         "**Monthly reading (scheduled task, 2026-12-05): 35 upgrades read, 0 moved, 1 left for a decision; record at data/readings/2026-12-05.toml.** Monthly reading of every tracked upgrade, window 2026-10-31 to 2026-12-05; 28 came back quiet and 6 were noted (a European application for a gene therapy for one inherited blindness, a touch-feeling bionic arm taken home in a Utah trial, the finished United States application for psilocybin in hard-to-treat depression, a pig kidney that has kept a woman off dialysis for over a year and the first transplant in a new pig kidney trial, a twenty-year look at wired brain implants, and a digital fruit fly brain driving a virtual body; no stage moves). One question is left open: whether China's approval in March 2026 of a wireless implant that lets paralysed people work a grasping glove by thought counts as the next stage for \"A fully implanted wireless brain chip lets a paralysed person control a computer\". The five shared entries agree with Outrunning Ageing."
