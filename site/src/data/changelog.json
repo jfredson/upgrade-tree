@@ -3,6 +3,12 @@
   "intro": "Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.",
   "days": [
     {
+      "date": "2026-12-12",
+      "items": [
+        "**Weekly reading (scheduled task, 2026-12-12): 33 upgrades read, 0 moved, 0 left for a decision; record at data/readings/2026-12-12.toml.** Weekly reading, window 2026-12-05 to 2026-12-12; 31 came back quiet and 2 were noted (a study published on 2026-12-07 in which 47 people with complete paralysis moved their legs on command with a spinal implant switched on, and two unreviewed studies reported on 2026-12-10 that grew mouse embryos outside the womb until their organs began to form; no stage moves). The five shared entries agree with Outrunning Ageing."
+      ]
+    },
+    {
       "date": "2026-12-10",
       "items": [
         "**\"A fully implanted wireless brain chip lets a paralysed person control a computer\" moves from first human to in clinical use** (decided 2026-12-10). China approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant on the outer covering of the brain, powered and read by radio with nothing through the skin, that lets adults paralysed by a neck injury open and close a grasping glove by thought, at home. The reading of 2026-12-05 found it and left open whether working a glove counts as controlling a computer by commands; it does, because the glove is a machine driven by commands decoded from the brain, and the approval lets a doctor give the implant to a patient outside a trial. It is the tree's first approved brain implant. The count stays at 28 of 35, because the upgrade had already been tried in a person; first human goes from 18 upgrades to 17, and in clinical use from 7 to 8."
