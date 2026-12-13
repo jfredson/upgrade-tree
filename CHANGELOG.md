@@ -1,8 +1,14 @@
 # Changelog
 
-Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.
+Every change to the record, the stage ladder or the site, with absolute dates. Newest first. This file is the working record for whoever works on the repository; the site does not show it (since 2026-12-13).
 
 ## 2026-12-13
+
+- **The About page no longer prints this file.** Its "story so far" is built from the records' own dated changes, one plain line per day (stage moves, revised dates, upgrades, claims and speed-chart figures added, entries brought up to date, readings), the way Outrunning Ageing has worked since 2026-10-18. Every upgrade, claim and speed-chart point now carries `added_on`, the day it was first written into the record, filled in from the repository's history; the export refuses one without it. Raised 2026-11-20, agreed by John 2026-12-13.
+- **The 14 leads headed "Noted, not yet checked" are off the claims page.** They stay in `data/claims/not-entered.toml`; the export counts them and no longer writes them to the site's data.
+- **Working words off public pages.** Claim, upgrade, speed-chart and reading pages link to "the record in the public repository" instead of printing a file name or an id. An upgrade's list of changes reads in plain words instead of a field name and raw values. The reading page no longer says "a fresh session" or "by the scheduled task". Seven claims no longer say which computer their recordings were transcribed on, and 21 notes say "upgrade" where they said "leaf". The bone-anchored limb's notes no longer end with a question to John (it went to the roadmap). The About page's method section no longer describes entries "written from memory".
+- **The deploy check stops "from memory" and "this Mac"** (`scripts/check_site.py`). "From memory" on a built page means a fact has not been checked against a source: check the fact, do not reword the line.
+- Wording and pages only: no stage, count, date of a fact, source or quoted phrase changed.
 
 - **The site now uses American spelling**: aging, paralyzed, behavior, program, percent and the like. Left as they were: web addresses, including the addresses of the upgrade pages whose names hold a British spelling; the searches the weekly readings ran, as they were typed; the words people are quoted as saying; the titles of other people's pages and the names of bodies and sites that spell it the British way (Outrunning Ageing, the Human Fertilisation and Embryology Authority, the Science Media Centre); and the old and new values in each upgrade's list of changes. Wording only: no stage, count, date or source changed.
 

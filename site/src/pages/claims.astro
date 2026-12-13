@@ -123,7 +123,7 @@ const plural = c.first_human_or_beyond === 1;
               {cl.verify.length > 0 && (
                 <p><span class="k">Still to check</span> {cl.verify.join(' ')}</p>
               )}
-              <p class="dim">This entry is <a href={`${REPO}/blob/main/${cl.file}`} rel="noopener">{cl.file}</a> in the public repository.</p>
+              <p class="dim">This entry's <a href={`${REPO}/blob/main/${cl.file}`} rel="noopener">record</a> is in the public repository.</p>
             </details>
           </li>
         ))}
@@ -172,14 +172,8 @@ const plural = c.first_human_or_beyond === 1;
       </p>
     ))}
 
-    <h2>Noted, not yet checked</h2>
-    <p class="dim" style="font-size: 15px;">Occasions that may belong on this page once the recording or text has been reached. Nothing here is a claim yet.</p>
-    <ul class="to-add">
-      {claims.not_entered.to_add.map((x) => <li>{x.lead} <span class="dim">{x.status}</span></li>)}
-    </ul>
-
     <p class="dim" style="font-size: 14px; margin-top: 24px;">
-      The record itself is one file per claim in <a href={`${REPO}/tree/main/data/claims`} rel="noopener">data/claims</a> in the public repository; the rules are in <a href="/about/#method">how the numbers are worked out</a>.
+      The record itself is one file per claim, <a href={`${REPO}/tree/main/data/claims`} rel="noopener">in the public repository</a>; the rules are in <a href="/about/#method">how the numbers are worked out</a>.
     </p>
   </section>
 </Base>

@@ -35,15 +35,15 @@ const description = latestReading
     {latestReading && <p class="reading-count-line">Latest reading, <a href="#latest">{longDate(latestReading.date)}</a>: {readingCountLine(latestReading)}</p>}
     <p class="lede">
       Each upgrade on the tree carries a test that says exactly what would count as a person having it, and a
-      line saying what kind of public record settles that. Once a week a fresh session searches for what the
-      world did against each of those tests and writes down what it found, whether or not anything moved.
+      line saying what kind of public record settles that. Once a week the news is searched for anything that bears on
+      each of those tests, and what was found is written down, whether or not anything moved.
     </p>
     <p class="dim" style="font-size: 14px;">
       The reading may move an upgrade up one stage when a record of the kind the upgrade itself names shows the
       next stage reached. It may not move a stage on press coverage alone, change a test, or clear a claim still
-      to be checked; anything like that it leaves for me and says so. Each record is a file in the repository,
-      written once and never edited; the site refuses to build if one of them does not add up. The procedure is
-      in the repository at <code>docs/weekly-reading.md</code>.
+      to be checked; anything like that it leaves for me and says so. Each reading's record is written once and never
+      edited, and the site refuses to build if one of them does not add up. The procedure the reading follows is
+      <a href="https://github.com/jfredson/upgrade-tree/blob/main/docs/weekly-reading.md" rel="noopener">in the public repository</a>.
     </p>
   </section>
 
@@ -82,8 +82,8 @@ const description = latestReading
           <p class="dim scan-meta">
             {latestReading.searches} searches across {latestReading.upgrades_read} upgrade{latestReading.upgrades_read === 1 ? '' : 's'},
             read against the record as it stood that day (<a href={`https://github.com/jfredson/upgrade-tree/tree/${latestReading.commit_before}`} rel="noopener">this version</a>),
-            {latestReading.by === 'hand' ? ' done by hand in a working session' : ' by the scheduled task'}. The run finished {ranAtLabel(latestReading)}.
-            The record is <code>data/readings/{latestReading.file}</code>.
+            and finished {ranAtLabel(latestReading)}.
+            This reading's <a href={`https://github.com/jfredson/upgrade-tree/blob/main/data/readings/${latestReading.file}`} rel="noopener">record</a> is in the public repository.
           </p>
         </div>
         <div class="verdict-counts">

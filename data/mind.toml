@@ -5,6 +5,7 @@
 
 [[upgrade]]
 id = "mind-brain-implant-improves-memory-recall-in-a-person"
+added_on = 2026-10-16
 name = "A brain implant improves memory recall in a person"
 branch = "mind"
 description = """
@@ -40,6 +41,7 @@ and timing."""
 
 [[upgrade]]
 id = "mind-drug-raises-a-measured-thinking-ability-in-healthy-adults"
+added_on = 2026-10-16
 name = "A drug raises a measured thinking ability in healthy adults"
 branch = "mind"
 description = """
@@ -69,6 +71,7 @@ use for alertness; that is a different upgrade, which this tree does not list.""
 
 [[upgrade]]
 id = "mind-ai-assistant-used-daily-by-most-adults-in-a-country"
+added_on = 2026-10-16
 name = "An always-on AI assistant is used daily by most adults in a country"
 branch = "mind"
 description = """
@@ -91,7 +94,7 @@ stage = "in-wide-use"
 stage_reached_on = 2026-06-17
 stage_record = "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/"
 notes = """
-Why it is a leaf: the charter's question is how much of a person we can change with technology, and a
+Why it is on the tree: the project's question is how much of a person we can change with technology, and a
 mind that routinely thinks with a machine is changed, even if nothing was implanted. The stage is
 in wide use because the technology is sold to the public everywhere and used by a counted
 population in the hundreds of millions, which is what the rung asks. The bar in the name, most
@@ -105,6 +108,7 @@ country will be added to the record when it appears."""
 
 [[upgrade]]
 id = "mind-electrical-stimulation-improves-learning-in-healthy-adults"
+added_on = 2026-10-16
 name = "Electrical stimulation improves learning in healthy adults"
 branch = "mind"
 description = """

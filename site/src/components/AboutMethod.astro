@@ -1,7 +1,7 @@
 ---
 // The method, moved here from pages/method.astro on 2026-10-21 when the top bar was simplified
 // (tracker pattern rule 4.21, ruled by John that day). The text is unchanged; it is the first part of /about/.
-import { tree } from '../lib/tree';
+import { tree, REPO } from '../lib/tree';
 ---
 
   <section class="hero about-part" id="method">
@@ -10,8 +10,8 @@ import { tree } from '../lib/tree';
     <p class="lede">
       Every number on this site is a count of upgrades by stage, so this page is mostly about how
       a stage is decided. Short for now: the rules below are the ones in force on 16 October 2026;
-      they grow as the list does, and every change to them is dated on
-      <a href="#story">the story so far</a>.
+      they grow as the list does, and every change to them is dated in the project's change log,
+      <a href={`${REPO}/blob/main/CHANGELOG.md`} rel="noopener">in the public repository</a>.
     </p>
   </section>
 
@@ -66,10 +66,7 @@ import { tree } from '../lib/tree';
     <h2>Who does what</h2>
     <p>
       I rule on what goes on the tree and on every stage. Claude, an AI assistant,
-      drafts entries, proposes stages and checks records, and built this site. An entry written by
-      Claude from memory carries a list of the claims not yet checked against a source, shown on the
-      entry's page under "Still to check", and the entry is not treated as settled until that list is
-      empty.
+      drafts entries, proposes stages and checks records, and built this site.
     </p>
 
     <h2>The claims and the second number</h2>
