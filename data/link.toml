@@ -8,6 +8,7 @@
 
 [[upgrade]]
 id = "link-wireless-brain-implant-controls-a-computer"
+added_on = 2026-10-16
 name = "A fully implanted wireless brain chip lets a paralyzed person control a computer"
 branch = "link"
 description = """
@@ -57,6 +58,7 @@ revisions = [
 
 [[upgrade]]
 id = "link-wired-brain-implant-controls-a-cursor"
+added_on = 2026-10-16
 name = "A wired brain implant lets a paralyzed person control a cursor"
 branch = "link"
 description = """
@@ -82,7 +84,7 @@ earlier_stages = [
 ]
 notes = """
 The record is the 1998 Atlanta report of a locked-in man moving a cursor through a single implanted
-electrode; the charter had the 2004 BrainGate implant (reported in Nature in 2006) in mind, which is
+electrode; the project's founding plan had the 2004 BrainGate implant (reported in Nature in 2006) in mind, which is
 the first with a hundred-electrode array and the root of most work since. The animal record is the
 1969 demonstration that a monkey could learn to drive the firing of a single brain cell for a reward.
 The first point on this branch's bandwidth series, when that series is built, is the typing rate of
@@ -90,6 +92,7 @@ the 2006 BrainGate report."""
 
 [[upgrade]]
 id = "link-brain-implant-turns-intended-speech-into-text"
+added_on = 2026-10-16
 name = "A brain implant turns intended speech into text at conversational speed"
 branch = "link"
 description = """
@@ -124,6 +127,7 @@ revisions = [
 
 [[upgrade]]
 id = "link-brain-implant-gives-a-person-touch-from-a-robotic-hand"
+added_on = 2026-10-16
 name = "A brain implant gives a person touch from a robotic hand"
 branch = "link"
 description = """
@@ -154,6 +158,7 @@ separate entry on the Movement and body branch."""
 
 [[upgrade]]
 id = "link-scalp-headset-controls-a-device-without-surgery"
+added_on = 2026-10-16
 name = "A headset worn on the scalp controls a device without surgery"
 branch = "link"
 description = """
@@ -195,7 +200,7 @@ lettered subjects (page 638). What the paper does not give: a date for any sessi
 on 1976-07-19, page 633, and some figures carry data labels that read like a subject code and a date
 in June and July 1976, which the paper does not explain); an account of anyone getting out of the
 maze; or a test of whether the response needs the eyes to move. The stage is dated by the paper, as
-the schema dates a study. The 1988 Illinois report of volunteers spelling words by attending to
+this site dates a study. The 1988 Illinois report of volunteers spelling words by attending to
 flashing letters (https://doi.org/10.1016/0013-4694(88)90149-6) was this entry's first-human record
 until 2026-10-18; it is still the first brain-controlled speller. A review in Communications of the
 ACM (McFarland and Wolpaw, May 2011, page 61, https://doi.org/10.1145/1941487.1941506) describes
@@ -209,6 +214,7 @@ upgrade on the branch anyone can buy."""
 
 [[upgrade]]
 id = "link-uploaded-animal-brain-reproduces-what-it-learned"
+added_on = 2026-10-16
 name = "An uploaded animal brain reproduces something it learned"
 branch = "link"
 description = """
@@ -242,7 +248,7 @@ chemistry that sets them is destroyed by the fixing and slicing that lets the wi
 a readout that preserves it or a proof that the wiring alone is enough would have to come first, and
 neither exists for any animal."""
 notes = """
-Kept on the tree as the charter requires, with its mechanism and breaking point stated. The fly
+Kept on the tree as the project's founding plan requires, with its mechanism and breaking point stated. The fly
 connectome (2024) and the simulations built on it reproduce reflexes such as grooming and feeding
 that every fly has, which is behavior from the wiring, not from learning. The worm has had a
 wiring diagram since 1986 and no simulation of it has reproduced a learned behavior either. A
@@ -251,6 +257,7 @@ simulated body through innate behaviors; no peer-reviewed report and no learned 
 
 [[upgrade]]
 id = "link-brain-link-carries-more-information-than-speech"
+added_on = 2026-10-16
 name = "A brain link carries more information per second than speech"
 branch = "link"
 description = """
@@ -287,7 +294,7 @@ not in the mouth or hands. If that is right, no number of electrodes helps until
 can be made to intend faster, and nothing known does that. If it is wrong, the limit is engineering:
 tens of thousands of stable channels and decoders for intentions that do not yet have names."""
 notes = """
-Kept on the tree as the charter requires, with its mechanism and breaking point stated. The
+Kept on the tree as the project's founding plan requires, with its mechanism and breaking point stated. The
 forty-bits figure for speech is from a 2019 study of seventeen languages; the ten-bits figure for
 behavior in general is from the 2024 analysis cited in the breaking point. The 2023 speech decoders
 on this branch are the current best demonstrated figures and the first points of the bandwidth

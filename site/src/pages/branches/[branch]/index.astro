@@ -52,7 +52,7 @@ const years = bandwidth.counts.first_date && bandwidth.counts.last_date ? `${ban
     {upgrades.length === 0 ? (
       <p class="empty">
         No upgrade has been written down under this branch yet. The list is being written from the
-        project's charter and lands here as it is checked. If you know what belongs here,
+        project's founding plan and lands here as it is checked. If you know what belongs here,
         <a href="/disagree/">say so</a>.
       </p>
     ) : (
@@ -156,8 +156,8 @@ const years = bandwidth.counts.first_date && bandwidth.counts.last_date ? `${ban
         ))}
       </ul>
       <p class="dim" style="font-size: 14px;">
-        The series is <a href={`${REPO}/blob/main/data/bandwidth.toml`} rel="noopener">data/bandwidth.toml</a> in the
-        public repository, and the rules for a point are in its layout document there. A figure missing or misread:
+        The figures behind the chart are <a href={`${REPO}/blob/main/data/bandwidth.toml`} rel="noopener">in the public
+        repository</a>, with the rules a figure has to meet. A figure missing or misread:
         <a href="/disagree/">say so</a>.
       </p>
     </section>

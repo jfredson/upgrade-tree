@@ -17,6 +17,25 @@ const disagree = issueUrl(
   `Upgrade: ${u.id} (${Astro.site}${u.path.slice(1)})\n\nWhat I would change (the stage, the test, the source, or something missing), and why:\n\n`,
 );
 const recordFile = `${REPO}/blob/main/data/${u.branch}.toml`;
+
+// A dated change in plain words (2026-12-13). Until then the line printed the record's field name
+// and raw values ("sibling: none → an id", "stage: first-human → in-clinical-use").
+const stageLabel = (key: unknown) => tree.stages.find((s) => s.key === key)?.label.toLowerCase() ?? String(key);
+const isDay = (v: unknown) => /^\d{4}-\d{2}-\d{2}$/.test(String(v));
+const plainDay = (v: unknown) => (isDay(v) ? longDate(String(v)) : String(v));
+function changeLine(r: { field: string | null; old: unknown; new: unknown }): string {
+  if (r.field === 'stage') return `the stage moved from ${stageLabel(r.old)} to ${stageLabel(r.new)}.`;
+  if (r.field === 'stage_reached_on') return `the date the stage was reached changed from ${plainDay(r.old)} to ${plainDay(r.new)}.`;
+  if (r.field === 'earlier_stages') {
+    const [oldStage, oldDay] = String(r.old).split(',').map((x) => x.trim());
+    const [, newDay] = String(r.new).split(',').map((x) => x.trim());
+    if (isDay(oldDay) && isDay(newDay)) return `the date of the stage “${stageLabel(oldStage)}” changed from ${longDate(oldDay)} to ${longDate(newDay)}.`;
+    return 'the date of an earlier stage changed.';
+  }
+  if (r.field === 'sibling') return `linked to its matching entry on ${tree.sibling_site.name}.`;
+  const what = r.field === 'description' ? 'the description' : r.field === 'notes' ? 'the notes' : r.field === 'resolution' ? 'the test' : 'the entry';
+  return `${what} changed (before: ${String(r.old)}; now: ${String(r.new)}).`;
+}
 // The last three weekly readings of this upgrade (tracker pattern section 5.3; copied from The
 // Belt Equation's node page, "The last checks", on 2026-10-16): the date and the verdict in a
 // line, the sentence the reading wrote when opened.
@@ -156,7 +175,7 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
           <h2>Changes to this entry</h2>
           <ul class="rev">
             {u.revisions.map((r) => (
-              <li><strong>{r.date}</strong>, {r.field}: {String(r.old)} → {String(r.new)}. {r.why}</li>
+              <li><strong>{r.date ? longDate(r.date) : 'Undated'}</strong>, {changeLine(r)} {r.why}</li>
             ))}
           </ul>
         </>
@@ -207,7 +226,7 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
       </div>
       <div class="side-card">
         <h3>The record itself</h3>
-        <p class="sources">This entry is <code>{u.id}</code> in <a href={recordFile} rel="noopener">data/{u.branch}.toml</a> in the public repository.</p>
+        <p class="sources">This page is built from <a href={recordFile} rel="noopener">its record</a> in the public repository. Its address never changes once published.</p>
       </div>
     </aside>
   </div>

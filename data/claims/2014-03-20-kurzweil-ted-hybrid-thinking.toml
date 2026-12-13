@@ -1,6 +1,7 @@
 # Moved from the TimeAssembler "Claims log" document on 2026-10-16, as it stood there.
 [claim]
 id = "2014-03-20-kurzweil-ted-hybrid-thinking"
+added_on = 2026-10-16
 speaker = "Ray Kurzweil"
 when = "2014-03-20"
 released_on = "2014-06-02"
@@ -24,5 +25,5 @@ biological and non-biological thinking, with the non-biological part growing exp
 what he calls the law of accelerating returns. Stated as prediction, with both twenty years from
 now and the 2030s as his own timing; 2045 is not said in this passage."""
 bears_on = ["mind", "mind-ai-assistant-used-daily-by-most-adults-in-a-country", "link"]
-bears_on_note = "Memory and thinking (the always-on assistant leaf is the soft version of this; the nanobot version is a long shot), and the link to machines."
+bears_on_note = "Memory and thinking (the always-on assistant upgrade is the soft version of this; the nanobot version is a long shot), and the link to machines."
 paraphrase = { repeated = "Nanobots will make us godlike.", seen = "Lines such as this in coverage.", differs = "They come from a 2015 interview, not this talk.", primary_found = true }

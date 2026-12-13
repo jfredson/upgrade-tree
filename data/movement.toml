@@ -5,6 +5,7 @@
 
 [[upgrade]]
 id = "movement-prosthetic-arm-moves-by-thought-and-feeds-back-touch"
+added_on = 2026-10-16
 name = "A prosthetic arm moves by thought and feeds back touch"
 branch = "movement"
 description = """
@@ -38,6 +39,7 @@ touch restored to the nervous system, not a signal the person learns to read."""
 
 [[upgrade]]
 id = "movement-powered-exoskeleton-lets-a-paralysed-person-walk"
+added_on = 2026-10-16
 name = "A powered exoskeleton lets a paralyzed person walk"
 branch = "movement"
 description = """
@@ -66,6 +68,7 @@ that year, about 820 in all, which is a count but not yet many, and other makers
 
 [[upgrade]]
 id = "movement-spinal-implant-lets-a-paralysed-person-walk-again"
+added_on = 2026-10-16
 name = "A spinal implant lets a paralyzed person walk again on their own legs"
 branch = "movement"
 description = """
@@ -96,6 +99,7 @@ first human and not in clinical use."""
 
 [[upgrade]]
 id = "movement-bone-anchored-prosthetic-limb-with-nerve-control"
+added_on = 2026-10-16
 name = "A prosthetic limb fixed to the bone with nerve control"
 branch = "movement"
 description = """
@@ -118,16 +122,16 @@ stage = "first-human"
 stage_reached_on = 2014-10-08
 stage_record = "https://doi.org/10.1126/scitranslmed.3008933"
 notes = """
-The charter expected this leaf at in clinical use. The record supports a split: the bone anchor
+The project's founding plan expected this upgrade at in clinical use. The record supports a split: the bone anchor
 alone (the OPRA system) was approved by the FDA under a humanitarian exemption on 16 July 2015 and is used
 routinely in Sweden, Australia and elsewhere, but the version with implanted nerve and muscle
 electrodes, which is what "nerve control" means here, has no regulator's approval and is still a
 trial device. The entry therefore sits at first human, on the 2014 Swedish report of the first
-person to use one at home. If I would rather the leaf cover the bone anchor alone, the stage
-becomes in clinical use on the FDA's 2015 record and the name changes."""
+person to use one at home."""
 
 [[upgrade]]
 id = "movement-gene-therapy-builds-stronger-muscle-in-a-healthy-body"
+added_on = 2026-10-16
 name = "A gene therapy builds stronger muscle in a healthy body"
 branch = "movement"
 description = """

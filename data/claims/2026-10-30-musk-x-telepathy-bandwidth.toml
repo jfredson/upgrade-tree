@@ -1,6 +1,7 @@
 # Added 2026-10-31 from the two posts of 2026-10-30; the news post of 2026-10-31 sets both beside the record.
 [claim]
 id = "2026-10-30-musk-x-telepathy-bandwidth"
+added_on = 2026-10-31
 speaker = "Elon Musk"
 role = "Owner and co-founder of Neuralink"
 when = "2026-10-30"
@@ -31,7 +32,7 @@ not_in_source = "No figure, no date, no study and no participant. Nothing about 
 bears_on = ["link", "link-brain-link-carries-more-information-than-speech"]
 bears_on_note = """
 The link branch's second number, the best demonstrated rate from a brain to a machine
-(data/bandwidth.toml), and the upgrade that would settle it: a brain link carrying more information
+(the speed chart), and the upgrade that would settle it: a brain link carrying more information
 a second than speech, which stands at idea only and asks for a sustained rate above forty bits a
 second in a peer-reviewed report. What would settle this claim: a measured rate above the fastest
 typing or speech, in a peer-reviewed report or the company's own measurement, by about 2029 to

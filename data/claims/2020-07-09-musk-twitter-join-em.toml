@@ -1,6 +1,7 @@
 # Moved from the TimeAssembler "Claims log" document on 2026-10-16, as it stood there.
 [claim]
 id = "2020-07-09-musk-twitter-join-em"
+added_on = 2026-10-16
 speaker = "Elon Musk"
 when = "2020-07-09"
 when_note = "The post's own time is 07:01 universal time on 2020-07-09, which is 00:01 Pacific; the 02:01 first noted from a search result is the same moment in United States Central time."
@@ -21,5 +22,5 @@ podcast and in his 2019 Shanghai conversation with Jack Ma. Whether this is a fo
 statement or a quip is not settled by the post; the company's website has never used the line
 (see the 2026 entry)."""
 bears_on = ["link"]
-bears_on_note = "The log's introduction places the Musk and Neuralink entries on the link-to-machines branch; the entry itself names no leaf."
+bears_on_note = "The log's introduction places the Musk and Neuralink entries on the link-to-machines branch; the entry itself names no upgrade."
 coverage = ["Business Insider India, 2020-07-09, noting he had used the line before, on the Joe Rogan podcast and in his 2019 Shanghai conversation with Jack Ma."]

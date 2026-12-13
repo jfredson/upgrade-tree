@@ -1,6 +1,7 @@
 # Moved from the TimeAssembler "Claims log" document on 2026-10-16, as it stood there.
 [claim]
 id = "2017-04-20-musk-wait-but-why-neuralink-essay"
+added_on = 2026-10-16
 speaker = "Elon Musk"
 role = "as reported by Tim Urban"
 when = "2017-04-20"
@@ -24,5 +25,5 @@ the animal brain. Urban reports that Musk started Neuralink to speed this up, to
 billions of people each with an AI extension of themselves, deciding the future together. Hedge,
 added a second later per Urban: a house cat would be a good outcome."""
 bears_on = ["link"]
-bears_on_note = "The log's introduction places the Musk and Neuralink entries on the link-to-machines branch; the entry itself names no leaf."
+bears_on_note = "The log's introduction places the Musk and Neuralink entries on the link-to-machines branch; the entry itself names no upgrade."
 why_here = "This is the earliest Neuralink-era statement of the merger goal attributed to Musk, and the source most later merge-or-become-a-pet paraphrases trace to."
