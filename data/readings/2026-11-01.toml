@@ -26,7 +26,7 @@ upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation babies born Newcastle HFEA licence October 2026", "mitochondrial replacement therapy births results 2026 Australia mitoHOPE", "mitochondrial donation licence births (limited to hfea.gov.uk)"]
 register = ["hfea.gov.uk"]
-found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a licence or birth). The entry already holds the 2017-03-15 licence."
+found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a license or birth). The entry already holds the 2017-03-15 license."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -47,7 +47,7 @@ upgrade = "lifespan-a-drug-adds-healthy-years-to-a-life"
 verdict = "quiet"
 queries = ["rapamycin OR metformin OR TAME trial lifespan healthy ageing placebo-controlled results October 2026", "drug extends healthy lifespan humans randomized trial news", "ageing drug randomized placebo-controlled healthspan older adults (limited to clinicaltrials.gov, nature.com, thelancet.com and nejm.org)"]
 register = ["clinicaltrials.gov", "nature.com", "thelancet.com", "nejm.org"]
-found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin ageing trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record."
+found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin aging trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record."
 
 [[item]]
 upgrade = "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal"
@@ -75,7 +75,7 @@ upgrade = "lifespan-lab-grown-organ-works-in-a-person-for-a-year"
 verdict = "quiet"
 queries = ["lab-grown organ transplanted patient one year follow-up bioengineered 2026", "bioprinted OR bioengineered organ first patient news October 2026 trachea bladder kidney", "engineered organ implanted patient follow-up years report (limited to thelancet.com, nature.com, pubmed.ncbi.nlm.nih.gov and fda.gov)"]
 register = ["thelancet.com", "nature.com", "pubmed.ncbi.nlm.nih.gov", "fda.gov"]
-found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding programme for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report."
+found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding program for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report."
 
 [[item]]
 upgrade = "link-wireless-brain-implant-controls-a-computer"
@@ -173,7 +173,7 @@ upgrade = "mood-psychedelic-therapy-approved-for-prescription"
 verdict = "quiet"
 queries = ["psilocybin Compass Pathways FDA decision OR approval OR new drug application October 2026", "MDMA OR psilocybin therapy regulator approves prescription 2026 TGA OR EMA OR Health Canada OR New Zealand", "psilocybin approval prescription (limited to fda.gov, tga.gov.au and ema.europa.eu)"]
 register = ["fda.gov", "tga.gov.au", "ema.europa.eu"]
-found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorised prescribers. The entry already holds the 2023-07-01 Australian rule."
+found = "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorized prescribers. The entry already holds the 2023-07-01 Australian rule."
 
 [[item]]
 upgrade = "mood-treatment-removes-a-specific-fear-memory"

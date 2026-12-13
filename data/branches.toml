@@ -54,7 +54,7 @@ order = 5
 name = "Lifespan and repair"
 tagline = "Living longer, healing faster, and replacing what wears out."
 meaning = """
-How long a body lasts and how well it repairs itself: slowing ageing, regrowing tissue, replacing
+How long a body lasts and how well it repairs itself: slowing aging, regrowing tissue, replacing
 organs, clearing the damage that builds up over a life. An upgrade here adds healthy years or
 fixes something the body cannot fix on its own."""
 figure_region = "lifespan"

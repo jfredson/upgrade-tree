@@ -105,7 +105,7 @@ upgrade = "mind-ai-assistant-used-daily-by-most-adults-in-a-country"
 verdict = "quiet"
 queries = ["survey adults use AI chatbot daily share December 2026", "nationally representative poll majority of adults use ChatGPT every day 2026", "generative AI use statistics office survey percentage people use AI every day country December 2026", "AI chatbot daily use adults survey 2026 (limited to pewresearch.org, reutersinstitute.politics.ox.ac.uk, ons.gov.uk, gallup.com)"]
 register = ["pewresearch.org", "reutersinstitute.politics.ox.ac.uk", "ons.gov.uk", "gallup.com"]
-found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 per cent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 per cent across six countries; none shows a daily majority in any country."
+found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 percent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 percent across six countries; none shows a daily majority in any country."
 
 [[item]]
 upgrade = "mind-electrical-stimulation-improves-learning-in-healthy-adults"
@@ -175,7 +175,7 @@ upgrade = "lifespan-lab-grown-organ-works-in-a-person-for-a-year"
 verdict = "quiet"
 queries = ["lab-grown organ transplanted patient one year bioengineered December 2026", "tissue-engineered trachea oesophagus bladder implanted patient follow-up 2026 news", "tissue-engineered organ implanted patients long-term follow-up 2026 (limited to pubmed.ncbi.nlm.nih.gov, thelancet.com, nature.com, nejm.org, fda.gov)"]
 register = ["pubmed.ncbi.nlm.nih.gov", "thelancet.com", "nature.com", "nejm.org", "fda.gov"]
-found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built oesophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees."
+found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built esophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees."
 
 [[item]]
 upgrade = "inheritance-child-born-from-a-gene-edited-embryo"
@@ -189,7 +189,7 @@ upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation babies born HFEA Newcastle December 2026", "\"mitochondrial replacement\" OR \"three-parent baby\" Australia Maeve's law mitoHOPE trial news 2026", "mitochondrial donation licence statement (limited to hfea.gov.uk, nejm.org, newcastle-hospitals.nhs.uk, ncl.ac.uk)"]
 register = ["hfea.gov.uk", "nejm.org", "newcastle-hospitals.nhs.uk", "ncl.ac.uk"]
-found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian programme, mitoHOPE, which had not yet reported a treatment or a birth."
+found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian program, mitoHOPE, which had not yet reported a treatment or a birth."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -203,7 +203,7 @@ upgrade = "inheritance-mammal-carried-to-birth-in-an-artificial-womb"
 verdict = "noted"
 queries = ["artificial womb mammal born entirely outside body ectogenesis December 2026", "mouse embryo grown ex utero to birth full gestation study", "Colossal Biosciences artificial womb news", "artificial womb ex utero embryo development to birth (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov)"]
 register = ["nature.com", "science.org", "cell.com", "pubmed.ncbi.nlm.nih.gov"]
-found = "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilisation to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper."
+found = "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilization to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper."
 sources = ["https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"]
 opened = ["https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/", "https://colossal.com/colossal-biosciences-artificial-womb-de-extinction/", "https://decrypt.co/368543/artificial-womb-growing-mammals-one-yard-line-colossal-ceo"]
 
@@ -212,7 +212,7 @@ upgrade = "link-wireless-brain-implant-controls-a-computer"
 verdict = "quiet"
 queries = ["Neuralink Telepathy December 2026 news patients", "Neuracle NEO brain-computer interface December 2026", "Paradromics Connexus Synchron Stentrode trial update December 2026", "Synchron pauses trial lead problem Neuralink pivotal study FDA approval", "Neuralink FDA approval pivotal study Link announced date", "fully implanted wireless brain-computer interface paralysis cursor control (limited to nejm.org, nature.com, fda.gov, nmpa.gov.cn, neuralink.com, paradromics.com, synchron.com)"]
 register = ["nejm.org", "nature.com", "fda.gov", "nmpa.gov.cn", "neuralink.com", "paradromics.com", "synchron.com"]
-found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrolment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record."
+found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrollment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record."
 
 [[item]]
 upgrade = "link-wired-brain-implant-controls-a-cursor"
@@ -240,7 +240,7 @@ upgrade = "link-uploaded-animal-brain-reproduces-what-it-learned"
 verdict = "quiet"
 queries = ["connectome simulation reproduces learned behavior fly worm December 2026", "brain upload emulation fruit fly memory learned task simulation Eon Systems", "whole-brain emulation connectome learned memory readout simulation (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov, elifesciences.org)"]
 register = ["nature.com", "science.org", "cell.com", "pubmed.ncbi.nlm.nih.gov", "elifesciences.org"]
-found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behaviour every fly is born with rather than something a particular fly learned."
+found = "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behavior every fly is born with rather than something a particular fly learned."
 
 [[item]]
 upgrade = "link-brain-link-carries-more-information-than-speech"

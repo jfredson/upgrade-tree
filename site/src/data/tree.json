@@ -1,6 +1,6 @@
 {
-  "exported_on": "2026-12-12",
-  "commit": "f157610",
+  "exported_on": "2026-12-13",
+  "commit": "c8a01ca",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -133,7 +133,7 @@
       "upgrades": [
         {
           "id": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "name": "A powered exoskeleton lets a paralysed person walk",
+          "name": "A powered exoskeleton lets a paralyzed person walk",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
           "stage": "in-clinical-use",
           "stage_label": "In clinical use"
@@ -154,7 +154,7 @@
         },
         {
           "id": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
           "stage": "first-human",
           "stage_label": "First human"
@@ -275,7 +275,7 @@
       "order": 5,
       "name": "Lifespan and repair",
       "tagline": "Living longer, healing faster, and replacing what wears out.",
-      "meaning": "How long a body lasts and how well it repairs itself: slowing ageing, regrowing tissue, replacing organs, clearing the damage that builds up over a life. An upgrade here adds healthy years or fixes something the body cannot fix on its own.",
+      "meaning": "How long a body lasts and how well it repairs itself: slowing aging, regrowing tissue, replacing organs, clearing the damage that builds up over a life. An upgrade here adds healthy years or fixes something the body cannot fix on its own.",
       "figure_region": "lifespan",
       "path": "/branches/lifespan/",
       "count": 5,
@@ -321,7 +321,7 @@
         },
         {
           "id": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "name": "Partially resetting cells reverses ageing in a living animal",
+          "name": "Partially resetting cells reverses aging in a living animal",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
           "stage": "shown-in-animals",
           "stage_label": "Shown in animals"
@@ -409,7 +409,7 @@
         },
         {
           "id": "link-wireless-brain-implant-controls-a-computer",
-          "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
           "stage": "in-clinical-use",
           "stage_label": "In clinical use"
@@ -430,7 +430,7 @@
         },
         {
           "id": "link-wired-brain-implant-controls-a-cursor",
-          "name": "A wired brain implant lets a paralysed person control a cursor",
+          "name": "A wired brain implant lets a paralyzed person control a cursor",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
           "stage": "first-human",
           "stage_label": "First human"
@@ -459,9 +459,9 @@
       "branch": "inheritance",
       "branch_name": "Inheritance",
       "path": "/branches/inheritance/inheritance-baby-born-with-donor-mitochondria/",
-      "description": "Mitochondria, the parts of a cell that make its energy, carry a little DNA of their own, passed only from mother to child; faults in it cause diseases that are often fatal in childhood. Moving the nucleus of the mother's egg into a donor's egg with healthy mitochondria gives a child that is genetically the parents' with a small part from a third person. The first such child was born in 2016, in Mexico, to avoid a rule elsewhere; Britain had already made it lawful under licence, and eight children born there were reported in 2025. It is the only change to inheritance a regulator has approved.",
-      "resolution": "A child is born after a procedure that replaced the mother's faulty mitochondria with a donor's, done to prevent a named inherited disease, with the birth confirmed by the clinic or regulator; the rung in clinical use needs a regulator's licence under which such births take place outside a trial.",
-      "source": "The regulator's licence record (the United Kingdom's Human Fertilisation and Embryology Authority) and the peer-reviewed birth reports",
+      "description": "Mitochondria, the parts of a cell that make its energy, carry a little DNA of their own, passed only from mother to child; faults in it cause diseases that are often fatal in childhood. Moving the nucleus of the mother's egg into a donor's egg with healthy mitochondria gives a child that is genetically the parents' with a small part from a third person. The first such child was born in 2016, in Mexico, to avoid a rule elsewhere; Britain had already made it lawful under license, and eight children born there were reported in 2025. It is the only change to inheritance a regulator has approved.",
+      "resolution": "A child is born after a procedure that replaced the mother's faulty mitochondria with a donor's, done to prevent a named inherited disease, with the birth confirmed by the clinic or regulator; the rung in clinical use needs a regulator's license under which such births take place outside a trial.",
+      "source": "The regulator's license record (the United Kingdom's Human Fertilisation and Embryology Authority) and the peer-reviewed birth reports",
       "horizon": "mid",
       "horizon_label": "Could move a stage within 5 to 20 years",
       "status": "tracked",
@@ -487,7 +487,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The in-clinical-use record is the British regulator's approval of the first clinic licence, to Newcastle Fertility at Life, in March 2017; the first births under it were confirmed by the regulator in 2023 (fewer than five, in answer to a freedom-of-information request) and eight were reported in the New England Journal of Medicine in July 2025. The first-human record is the 2017 paper on the boy born in Mexico in 2016 to a mother carrying Leigh syndrome. The paper gives no birth date (only that the boy was seven months old when it was written). The day, 6 April 2016, is from New Scientist's report that broke the story, dated 2016-09-27 (Jessica Hamzelou, in the box \"Two women, one man and a baby\": \"the boy was born on 6 April 2016\"; https://www.newscientist.com/article/2107219-exclusive-worlds-first-baby-born-with-new-3-parent-technique/), which CBS News repeated. No document from the clinic or the authors that could be opened gives the day, so the news report is the source; it fits the paper and the same report's \"five-month-old\" on 2016-09-27. Children born in the 1990s after a cruder transfer of egg cytoplasm also carried a donor's mitochondria, but for infertility rather than to avoid a disease, so they fall outside this entry's test. The rung in wide use needs a counted population in the hundreds or more, and the total so far is in the tens.",
+      "notes": "The in-clinical-use record is the British regulator's approval of the first clinic license, to Newcastle Fertility at Life, in March 2017; the first births under it were confirmed by the regulator in 2023 (fewer than five, in answer to a freedom-of-information request) and eight were reported in the New England Journal of Medicine in July 2025. The first-human record is the 2017 paper on the boy born in Mexico in 2016 to a mother carrying Leigh syndrome. The paper gives no birth date (only that the boy was seven months old when it was written). The day, 6 April 2016, is from New Scientist's report that broke the story, dated 2016-09-27 (Jessica Hamzelou, in the box \"Two women, one man and a baby\": \"the boy was born on 6 April 2016\"; https://www.newscientist.com/article/2107219-exclusive-worlds-first-baby-born-with-new-3-parent-technique/), which CBS News repeated. No document from the clinic or the authors that could be opened gives the day, so the news report is the source; it fits the paper and the same report's \"five-month-old\" on 2016-09-27. Children born in the 1990s after a cruder transfer of egg cytoplasm also carried a donor's mitochondria, but for infertility rather than to avoid a disease, so they fall outside this entry's test. The rung in wide use needs a counted population in the hundreds or more, and the total so far is in the tens.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -540,7 +540,7 @@
       "branch": "inheritance",
       "branch_name": "Inheritance",
       "path": "/branches/inheritance/inheritance-embryos-chosen-by-a-genetic-score-for-traits/",
-      "description": "Fertility clinics have long tested embryos for single-gene diseases. Since 2019 companies have sold scores that add up thousands of small genetic differences to rank embryos by their risk of common diseases, and since 2025 two have sold rankings for traits that are not diseases at all: predicted height, predicted intelligence, eye colour. No regulator reviews these scores, the predictions are weak at the level of one embryo, and the practice is condemned by most of the field. It is on the tree because it is being done, to paying customers, through named clinics.",
+      "description": "Fertility clinics have long tested embryos for single-gene diseases. Since 2019 companies have sold scores that add up thousands of small genetic differences to rank embryos by their risk of common diseases, and since 2025 two have sold rankings for traits that are not diseases at all: predicted height, predicted intelligence, eye color. No regulator reviews these scores, the predictions are weak at the level of one embryo, and the practice is condemned by most of the field. It is on the tree because it is being done, to paying customers, through named clinics.",
       "resolution": "A company offers, and a named fertility clinic performs, selection among a couple's embryos using a score for a trait that is not a disease (height, intelligence, appearance), with the offer public on the company's own site; the rung in clinical use rests on that routine commercial availability, since no regulator has approved or forbidden it.",
       "source": "The companies' own announcements and product pages, the named clinics' statements, and any regulator's notice if one acts",
       "horizon": "leaf",
@@ -690,8 +690,8 @@
       "branch": "inheritance",
       "branch_name": "Inheritance",
       "path": "/branches/inheritance/inheritance-mammal-carried-to-birth-in-an-artificial-womb/",
-      "description": "The end point of taking birth out of the body: an animal that goes from a fertilised egg to a live birth with no mother at any stage. Nothing has done this. The two famous results are halves: in 2017 lambs taken from their mothers two thirds of the way through pregnancy lived for four weeks in a fluid-filled bag and were born from it; in 2021 mouse embryos grew in bottles from a few days old to about the midpoint of pregnancy. The gap between the two halves has not been bridged in any mammal, which is why this entry sits at the bottom of the ladder with a precise test.",
-      "resolution": "A mammal develops from fertilisation, or at the latest from before the midpoint of its normal gestation, to a live birth entirely outside any body, and survives, in a peer-reviewed report. Support of a fetus taken from its mother late in pregnancy, however long, does not count.",
+      "description": "The end point of taking birth out of the body: an animal that goes from a fertilized egg to a live birth with no mother at any stage. Nothing has done this. The two famous results are halves: in 2017 lambs taken from their mothers two thirds of the way through pregnancy lived for four weeks in a fluid-filled bag and were born from it; in 2021 mouse embryos grew in bottles from a few days old to about the midpoint of pregnancy. The gap between the two halves has not been bridged in any mammal, which is why this entry sits at the bottom of the ladder with a precise test.",
+      "resolution": "A mammal develops from fertilization, or at the latest from before the midpoint of its normal gestation, to a live birth entirely outside any body, and survives, in a peer-reviewed report. Support of a fetus taken from its mother late in pregnancy, however long, does not count.",
       "source": "Peer-reviewed reports; a company's claim counts only when the paper exists",
       "horizon": "mid",
       "horizon_label": "Could move a stage within 5 to 20 years",
@@ -765,7 +765,7 @@
       "branch": "lifespan",
       "branch_name": "Lifespan and repair",
       "path": "/branches/lifespan/lifespan-a-drug-clears-aged-cells-from-a-persons-body/",
-      "description": "Some cells stop dividing but do not die, and sit in tissue giving off signals that inflame their neighbours; they build up with age. Clearing them makes old mice healthier and longer-lived. In 2019 a Mayo Clinic group gave a short course of two drugs that kill such cells to people with kidney disease, took tissue samples before and after, and found fewer of the cells. It is a first human, on a measurement, and no such drug is approved.",
+      "description": "Some cells stop dividing but do not die, and sit in tissue giving off signals that inflame their neighbors; they build up with age. Clearing them makes old mice healthier and longer-lived. In 2019 a Mayo Clinic group gave a short course of two drugs that kill such cells to people with kidney disease, took tissue samples before and after, and found fewer of the cells. It is a first human, on a measurement, and no such drug is approved.",
       "resolution": "A person given a drug meant to kill senescent (aged, non-dividing) cells afterwards has measurably fewer of them in a tissue sample or a validated blood marker, compared with before treatment, in a peer-reviewed report.",
       "source": "Peer-reviewed trial reports; a regulator's approval record if it comes",
       "horizon": "leaf",
@@ -855,7 +855,7 @@
       "branch_name": "Lifespan and repair",
       "path": "/branches/lifespan/lifespan-lab-grown-organ-works-in-a-person-for-a-year/",
       "description": "Take a few of a person's own cells, grow them on a scaffold shaped like the organ, and put the result in. In 2006 a North Carolina group reported seven young people with bladders made this way, working for years. Nothing more complicated than a hollow organ has been done, and printed organs with their own blood supply remain in the laboratory. The entry is written to count working organs, not patches: skin, cartilage and blood vessels grown from cells are already approved, but they replace a surface or a tube, not an organ's job.",
-      "resolution": "An organ built outside the body from living cells, with or without a printed scaffold, is placed in a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here means a bladder, kidney, liver, heart, lung, pancreas, windpipe, oesophagus or length of intestine; skin, cartilage, cornea and blood vessels are counted as tissues and left out.",
+      "resolution": "An organ built outside the body from living cells, with or without a printed scaffold, is placed in a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here means a bladder, kidney, liver, heart, lung, pancreas, windpipe, esophagus or length of intestine; skin, cartilage, cornea and blood vessels are counted as tissues and left out.",
       "source": "Peer-reviewed reports with follow-up of a year or more; a regulator's approval record if an engineered organ is approved",
       "horizon": "mid",
       "horizon_label": "Could move a stage within 5 to 20 years",
@@ -938,8 +938,8 @@
       "branch_name": "Lifespan and repair",
       "path": "/branches/lifespan/lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive/",
       "description": "Pigs' organs are the right size for people, and gene editing can take out the pig genes that make a human body reject them at once and add human ones that calm the rest. In January 2022 a man too ill for a human heart lived two months on a pig's; since 2024 several people have lived on pig kidneys, the longest for most of a year. Formal trials cleared by the United States regulator began in 2025. It is a first human, several times over, and the first step towards organs made to order.",
-      "resolution": "A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the purpose and lives for at least thirty days with that organ doing its job, in a report by the transplant centre or a peer-reviewed paper.",
-      "source": "The transplant centre's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record",
+      "resolution": "A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the purpose and lives for at least thirty days with that organ doing its job, in a report by the transplant center or a peer-reviewed paper.",
+      "source": "The transplant center's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record",
       "horizon": "leaf",
       "horizon_label": "Could move a stage within 1 to 5 years",
       "status": "tracked",
@@ -1026,7 +1026,7 @@
       "branch": "lifespan",
       "branch_name": "Lifespan and repair",
       "path": "/branches/lifespan/lifespan-a-drug-adds-healthy-years-to-a-life/",
-      "description": "A pill that slows ageing itself, rather than treating one disease, so that the people who take it live longer and stay well longer. Rapamycin does this in mice, even when started late in life, and several other drugs have followed it. None has been shown to do it in people, because a trial that could show it takes many years, and that gap between the animal result and the human one is exactly what the stage ladder is for. People already take rapamycin and metformin in the hope of it; hope is not a record.",
+      "description": "A pill that slows aging itself, rather than treating one disease, so that the people who take it live longer and stay well longer. Rapamycin does this in mice, even when started late in life, and several other drugs have followed it. None has been shown to do it in people, because a trial that could show it takes many years, and that gap between the animal result and the human one is exactly what the stage ladder is for. People already take rapamycin and metformin in the hope of it; hope is not a record.",
       "resolution": "A peer-reviewed, controlled trial in people reports that those taking the drug lived longer, or stayed free of age-related disease longer, than those taking a placebo, by a margin the trial was designed to detect. Swallowing the pill is not the upgrade; the extra healthy years are, so the first-human rung needs a human result, not a human volunteer.",
       "source": "The peer-reviewed trial report, and the regulator's approval record if it comes to that",
       "horizon": "mid",
@@ -1056,7 +1056,7 @@
       "watch": [],
       "sibling": "a-drug-adds-healthy-years-to-a-life",
       "sibling_url": "https://outrunningageing.com/leaves/a-drug-adds-healthy-years-to-a-life/",
-      "notes": "The record is the 2009 report from the National Institute on Aging's testing programme, in which rapamycin fed to mice from twenty months of age (old, for a mouse) extended their lives. Human trials exist: a year-long rapamycin trial in healthy adults published in April 2025 measured body composition and blood markers, not lifespan, and found little; the long-planned metformin trial (TAME), designed to measure time to age-related disease, had not enrolled anyone for lack of money when this was written. An earlier 2008 report from the same mouse programme found a smaller lifespan gain from two other compounds in male mice; the rapamycin result is linked because it is the one that settled the rung for both sexes. Either kind of result, if positive and controlled, would move this entry to first human. When more such drugs reach people this entry may split into one per drug. Outrunning Ageing keeps its own record of this upgrade under the same name, linked from here on 2026-10-17; the weekly reading checks that the two stages agree.",
+      "notes": "The record is the 2009 report from the National Institute on Aging's testing program, in which rapamycin fed to mice from twenty months of age (old, for a mouse) extended their lives. Human trials exist: a year-long rapamycin trial in healthy adults published in April 2025 measured body composition and blood markers, not lifespan, and found little; the long-planned metformin trial (TAME), designed to measure time to age-related disease, had not enrolled anyone for lack of money when this was written. An earlier 2008 report from the same mouse program found a smaller lifespan gain from two other compounds in male mice; the rapamycin result is linked because it is the one that settled the rung for both sexes. Either kind of result, if positive and controlled, would move this entry to first human. When more such drugs reach people this entry may split into one per drug. Outrunning Ageing keeps its own record of this upgrade under the same name, linked from here on 2026-10-17; the weekly reading checks that the two stages agree.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -1105,11 +1105,11 @@
     },
     {
       "id": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-      "name": "Partially resetting cells reverses ageing in a living animal",
+      "name": "Partially resetting cells reverses aging in a living animal",
       "branch": "lifespan",
       "branch_name": "Lifespan and repair",
       "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
-      "description": "Four genes can turn an adult cell back into something like an embryonic one. Switched on briefly and then off, in a live animal, they turn back some of the marks of age without erasing what the cell is. In 2016 mice with a premature-ageing disease lived longer when this was done to them, and in 2020 old mice regained sight after the nerve from the eye was reset. It is the most direct attempt yet to reverse ageing rather than slow it. The first person was given it, in one eye, in June 2026. On 8 October 2026 the company gave early results from three people with glaucoma, followed for 56 days: no serious side effects so far, and better scores on a test of the field of vision in two of the three. These are the company's own figures, from a small safety trial with no untreated group and no measure of age, and they have not been peer reviewed.",
+      "description": "Four genes can turn an adult cell back into something like an embryonic one. Switched on briefly and then off, in a live animal, they turn back some of the marks of age without erasing what the cell is. In 2016 mice with a premature-aging disease lived longer when this was done to them, and in 2020 old mice regained sight after the nerve from the eye was reset. It is the most direct attempt yet to reverse aging rather than slow it. The first person was given it, in one eye, in June 2026. On 8 October 2026 the company gave early results from three people with glaucoma, followed for 56 days: no serious side effects so far, and better scores on a test of the field of vision in two of the three. These are the company's own figures, from a small safety trial with no untreated group and no measure of age, and they have not been peer reviewed.",
       "resolution": "A living animal given a brief, controlled dose of reprogramming genes afterwards has a measured marker of biological age (an epigenetic clock, a restored tissue function) moved towards youth, compared with untreated controls, in a peer-reviewed report. The first-human rung needs the same in a person.",
       "source": "Peer-reviewed reports; the trial registry entry and report when the first person is treated",
       "horizon": "leaf",
@@ -1139,21 +1139,21 @@
           "field": "notes",
           "old": "the stage stays until the trial reports, unless the dose is counted instead",
           "new": "decided: the stage stays at shown in animals; a trial in people is under way",
-          "why": "Settles the question the weekly reading of 2026-10-25 left open. Life Biosciences' first trial in people of ER-100, a gene therapy that partly resets cells in the eye, is under way (trial registry entry NCT07290244, https://clinicaltrials.gov/study/NCT07290244, a safety trial in people with glaucoma or a sudden loss of blood flow to the optic nerve), and the company announced on 2026-06-09 that its first participant had been treated (https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/). The stage ladder counts first human once any person has had a treatment with a public record; this entry's own test asks for a measured marker of age moved towards youth, in a peer-reviewed report. The entry's test governs, because the upgrade is that ageing is reversed and treating someone does not show that anything was. The stage stays at shown in animals, and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people."
+          "why": "Settles the question the weekly reading of 2026-10-25 left open. Life Biosciences' first trial in people of ER-100, a gene therapy that partly resets cells in the eye, is under way (trial registry entry NCT07290244, https://clinicaltrials.gov/study/NCT07290244, a safety trial in people with glaucoma or a sudden loss of blood flow to the optic nerve), and the company announced on 2026-06-09 that its first participant had been treated (https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/). The stage ladder counts first human once any person has had a treatment with a public record; this entry's own test asks for a measured marker of age moved towards youth, in a peer-reviewed report. The entry's test governs, because the upgrade is that aging is reversed and treating someone does not show that anything was. The stage stays at shown in animals, and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people."
         },
         {
           "date": "2026-11-14",
           "field": "description",
           "old": "the first person was treated in June 2026, with no result yet reported",
           "new": "adds the company's early results of 2026-10-08: three people with glaucoma, 56 days, safe so far, a better field-of-vision test in two, not peer reviewed",
-          "why": "The description had fallen behind the record. Life Biosciences presented early results from its trial of ER-100 (trial registry entry NCT07290244) on 2026-10-08 at Eyecelerator, a meeting held with the American Academy of Ophthalmology's 2026 congress in New Orleans (announced at https://www.lifebiosciences.com/life-biosciences-to-present-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies-at-eyecelerator-2026/; results at https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/): three people with open-angle glaucoma given one dose, followed through day 56, no dose-limiting or serious side effects, and in two of the three at least 28 per cent of the points on a field-of-vision test improved by more than 4 decibels. The company calls the vision findings preliminary and the trial is designed to test safety. Fight Aging!, an independent blog, reported the same figures on 2026-10-19 (https://www.fightaging.org/archives/2026/10/life-biosciences-reports-initial-results-from-the-first-reprogramming-trial/); no independent report found adds anything the company did not say. Wording only: the results have no untreated group, no marker of age and no journal paper, so they do not meet the entry's test and the stage stays at shown in animals."
+          "why": "The description had fallen behind the record. Life Biosciences presented early results from its trial of ER-100 (trial registry entry NCT07290244) on 2026-10-08 at Eyecelerator, a meeting held with the American Academy of Ophthalmology's 2026 congress in New Orleans (announced at https://www.lifebiosciences.com/life-biosciences-to-present-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies-at-eyecelerator-2026/; results at https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/): three people with open-angle glaucoma given one dose, followed through day 56, no dose-limiting or serious side effects, and in two of the three at least 28 percent of the points on a field-of-vision test improved by more than 4 decibels. The company calls the vision findings preliminary and the trial is designed to test safety. Fight Aging!, an independent blog, reported the same figures on 2026-10-19 (https://www.fightaging.org/archives/2026/10/life-biosciences-reports-initial-results-from-the-first-reprogramming-trial/); no independent report found adds anything the company did not say. Wording only: the results have no untreated group, no marker of age and no journal paper, so they do not meet the entry's test and the stage stays at shown in animals."
         }
       ],
       "verify": [],
       "watch": [],
       "sibling": "partially-resetting-cells-reverses-ageing-in-an-animal",
       "sibling_url": "https://outrunningageing.com/leaves/partially-resetting-cells-reverses-ageing-in-an-animal/",
-      "notes": "The record is the 2016 Salk Institute report of partial reprogramming in live mice. The 2020 Harvard report that restored vision in old mice by resetting cells in the eye is the clearest reversal of a lost function. A company founded on that work announced on 9 June 2026 that the first participant in its trial for two optic nerve diseases had been dosed. Under this entry's test the first-human stage needs a measured reversal in a person, not a dose, and the test governs over the ladder: the upgrade is that ageing is reversed, and treating someone does not show that anything was. The entry stays at shown in animals until a peer-reviewed report measures a marker of age in treated people. Outrunning Ageing keeps its own record of this upgrade under the same name, linked from here on 2026-10-17, and holds the June 2026 dose as a separate entry of its own; the weekly reading checks that the two stages agree. The company's early results of 2026-10-08, from three people with glaucoma, do not meet this entry's test: they report safety and a test of the field of vision, not a marker of age, with no untreated group and no journal paper.",
+      "notes": "The record is the 2016 Salk Institute report of partial reprogramming in live mice. The 2020 Harvard report that restored vision in old mice by resetting cells in the eye is the clearest reversal of a lost function. A company founded on that work announced on 9 June 2026 that the first participant in its trial for two optic nerve diseases had been dosed. Under this entry's test the first-human stage needs a measured reversal in a person, not a dose, and the test governs over the ladder: the upgrade is that aging is reversed, and treating someone does not show that anything was. The entry stays at shown in animals until a peer-reviewed report measures a marker of age in treated people. Outrunning Ageing keeps its own record of this upgrade under the same name, linked from here on 2026-10-17, and holds the June 2026 dose as a separate entry of its own; the weekly reading checks that the two stages agree. The company's early results of 2026-10-08, from three people with glaucoma, do not meet this entry's test: they report safety and a test of the field of vision, not a marker of age, with no untreated group and no journal paper.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -1242,14 +1242,14 @@
           "field": "earlier_stages",
           "old": "first-human, 1988-12-01, https://doi.org/10.1016/0013-4694(88)90149-6",
           "new": "first-human, 1977-05-01, https://doi.org/10.1109/PROC.1977.10542",
-          "why": "Jacques Vidal's paper of May 1977 (Proceedings of the IEEE 65(5), pages 633 to 641) was read in full on 2026-10-18. It reports volunteers with electrodes on the scalp, no surgery, steering a symbol through a maze on a screen in real time, with the computer picking the right one of four directions more than 90 per cent of the time (pages 636 to 638), which meets this entry's test as written. The date is the paper's own issue month, by the rule that a study is dated by its publication; the paper dates none of its sessions. The 1988 Illinois report (the first brain-controlled speller) is no longer the first human, and is kept in the notes."
+          "why": "Jacques Vidal's paper of May 1977 (Proceedings of the IEEE 65(5), pages 633 to 641) was read in full on 2026-10-18. It reports volunteers with electrodes on the scalp, no surgery, steering a symbol through a maze on a screen in real time, with the computer picking the right one of four directions more than 90 percent of the time (pages 636 to 638), which meets this entry's test as written. The date is the paper's own issue month, by the rule that a study is dated by its publication; the paper dates none of its sessions. The 1988 Illinois report (the first brain-controlled speller) is no longer the first human, and is kept in the notes."
         }
       ],
       "verify": [],
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The first-human record is Jacques Vidal's report from the University of California, Los Angeles (Proceedings of the IEEE 65(5), May 1977, pages 633 to 641, https://doi.org/10.1109/PROC.1977.10542, read in full on 2026-10-18). Volunteers with electrodes on the scalp and ears, and no surgery, moved a symbol through \"a simple maze\" on a screen in real time (page 637). Each chose a direction by fixing their gaze on one of four dots (left, right, up, down) around a flashing checkerboard; the computer sorted the brain's response to each single flash into one of four classes and moved the symbol accordingly (pages 637 and 638). With four choices, chance is one in four. The paper says the computer was right more than 90 per cent of the time with average subjects, and more than 80 per cent even when early sessions that went badly are counted (page 638). Its Figure 6 shows thirteen sessions by seven lettered subjects (page 638). What the paper does not give: a date for any session (it was received on 1976-07-19, page 633, and some figures carry data labels that read like a subject code and a date in June and July 1976, which the paper does not explain); an account of anyone getting out of the maze; or a test of whether the response needs the eyes to move. The stage is dated by the paper, as the schema dates a study. The 1988 Illinois report of volunteers spelling words by attending to flashing letters (https://doi.org/10.1016/0013-4694(88)90149-6) was this entry's first-human record until 2026-10-18; it is still the first brain-controlled speller. A review in Communications of the ACM (McFarland and Wolpaw, May 2011, page 61, https://doi.org/10.1145/1941487.1941506) describes Vidal's maze work, and Vidal's own 1973 review (Annual Review of Biophysics and Bioengineering 2, pages 157 to 180) only proposed it and said direct brain-computer communication \"still lies somewhat in the future\". Consumer headsets based on the same kind of signal reached shops in 2007 (NeuroSky), 2009 (a Mattel toy, Emotiv) and 2014 (Muse). The wide-use count is NeuroSky's own statement that over a million of its sensor chips are in circulation; the maker of the Muse headset says it has over half a million users. The hardware is cheap and the control is coarse, which is why this is the one upgrade on the branch anyone can buy.",
+      "notes": "The first-human record is Jacques Vidal's report from the University of California, Los Angeles (Proceedings of the IEEE 65(5), May 1977, pages 633 to 641, https://doi.org/10.1109/PROC.1977.10542, read in full on 2026-10-18). Volunteers with electrodes on the scalp and ears, and no surgery, moved a symbol through \"a simple maze\" on a screen in real time (page 637). Each chose a direction by fixing their gaze on one of four dots (left, right, up, down) around a flashing checkerboard; the computer sorted the brain's response to each single flash into one of four classes and moved the symbol accordingly (pages 637 and 638). With four choices, chance is one in four. The paper says the computer was right more than 90 percent of the time with average subjects, and more than 80 percent even when early sessions that went badly are counted (page 638). Its Figure 6 shows thirteen sessions by seven lettered subjects (page 638). What the paper does not give: a date for any session (it was received on 1976-07-19, page 633, and some figures carry data labels that read like a subject code and a date in June and July 1976, which the paper does not explain); an account of anyone getting out of the maze; or a test of whether the response needs the eyes to move. The stage is dated by the paper, as the schema dates a study. The 1988 Illinois report of volunteers spelling words by attending to flashing letters (https://doi.org/10.1016/0013-4694(88)90149-6) was this entry's first-human record until 2026-10-18; it is still the first brain-controlled speller. A review in Communications of the ACM (McFarland and Wolpaw, May 2011, page 61, https://doi.org/10.1145/1941487.1941506) describes Vidal's maze work, and Vidal's own 1973 review (Annual Review of Biophysics and Bioengineering 2, pages 157 to 180) only proposed it and said direct brain-computer communication \"still lies somewhat in the future\". Consumer headsets based on the same kind of signal reached shops in 2007 (NeuroSky), 2009 (a Mattel toy, Emotiv) and 2014 (Muse). The wide-use count is NeuroSky's own statement that over a million of its sensor chips are in circulation; the maker of the Muse headset says it has over half a million users. The hardware is cheap and the control is coarse, which is why this is the one upgrade on the branch anyone can buy.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "link-wireless-brain-implant-controls-a-computer",
-      "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+      "name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
       "branch": "link",
       "branch_name": "The link to machines",
       "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -1346,12 +1346,12 @@
       ],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The in-clinical-use record is China's approval for sale of NEO, made by Neuracle Technology of Shanghai, announced on 13 March 2026 by the maker and reported by Xinhua the same day (the report says the National Medical Products Administration approved it \"recently\", so the announcement date is used). NEO is a coin-sized implant that sits on the outer covering of the brain, under the skull, and is powered and read by radio, so nothing passes through the skin. It is approved for adults aged 18 to 60 paralysed by a neck injury who cannot grasp with their fingers: they open and close a glove driven by air pressure by thought, to pick things up and drink, and can use it at home about a month after surgery. It was used in 36 procedures in trials before approval, by the same Xinhua report. What it controls is a glove rather than a cursor or a screen of letters. It counts here because the glove is a machine worked by commands decoded from the brain, which is what this upgrade follows. It is the first approval of a brain implant of this kind anywhere; in the United States the makers are still in trials. The first-human record is the 2016 Utrecht report of a locked-in woman using a fully implanted system (two electrode strips over the brain, a transmitter in the chest) to type at home. Neuralink's first implant of 28 January 2024 is the first fully implanted wireless chip with electrodes in the brain tissue itself and a thousand channels, a later point on the same ladder rather than the first.",
+      "notes": "The in-clinical-use record is China's approval for sale of NEO, made by Neuracle Technology of Shanghai, announced on 13 March 2026 by the maker and reported by Xinhua the same day (the report says the National Medical Products Administration approved it \"recently\", so the announcement date is used). NEO is a coin-sized implant that sits on the outer covering of the brain, under the skull, and is powered and read by radio, so nothing passes through the skin. It is approved for adults aged 18 to 60 paralyzed by a neck injury who cannot grasp with their fingers: they open and close a glove driven by air pressure by thought, to pick things up and drink, and can use it at home about a month after surgery. It was used in 36 procedures in trials before approval, by the same Xinhua report. What it controls is a glove rather than a cursor or a screen of letters. It counts here because the glove is a machine worked by commands decoded from the brain, which is what this upgrade follows. It is the first approval of a brain implant of this kind anywhere; in the United States the makers are still in trials. The first-human record is the 2016 Utrecht report of a locked-in woman using a fully implanted system (two electrode strips over the brain, a transmitter in the chest) to type at home. Neuralink's first implant of 28 January 2024 is the first fully implanted wireless chip with electrodes in the brain tissue itself and a thousand channels, a later point on the same ladder rather than the first.",
       "example": false,
       "depends_on_refs": [
         {
           "id": "link-wired-brain-implant-controls-a-cursor",
-          "name": "A wired brain implant lets a paralysed person control a cursor",
+          "name": "A wired brain implant lets a paralyzed person control a cursor",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
           "stage": "first-human",
           "stage_label": "First human"
@@ -1407,7 +1407,7 @@
       "branch": "link",
       "branch_name": "The link to machines",
       "path": "/branches/link/link-brain-implant-gives-a-person-touch-from-a-robotic-hand/",
-      "description": "Signals going the other way: pressure sensors on a robotic hand's fingers drive tiny currents into the part of the brain that feels the hand, and a paralysed man feels his own fingers being touched when the robot's are. Reported in 2016, it closed the loop between brain and machine for the first time in a person, and made the robotic arm he already controlled by thought much faster to use.",
+      "description": "Signals going the other way: pressure sensors on a robotic hand's fingers drive tiny currents into the part of the brain that feels the hand, and a paralyzed man feels his own fingers being touched when the robot's are. Reported in 2016, it closed the loop between brain and machine for the first time in a person, and made the robotic arm he already controlled by thought much faster to use.",
       "resolution": "A person with paralysis, through electrodes implanted in the touch area of the brain, reports pressure on a specific finger when the matching finger of a robotic hand is touched, at a rate reliably better than chance, in a peer-reviewed report.",
       "source": "Peer-reviewed reports of the implanted volunteers",
       "horizon": "leaf",
@@ -1442,7 +1442,7 @@
       "depends_on_refs": [
         {
           "id": "link-wired-brain-implant-controls-a-cursor",
-          "name": "A wired brain implant lets a paralysed person control a cursor",
+          "name": "A wired brain implant lets a paralyzed person control a cursor",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
           "stage": "first-human",
           "stage_label": "First human"
@@ -1530,12 +1530,12 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The record is the Stanford report of 62 words a minute from a 125,000-word vocabulary; a San Francisco report published the same day reached 78 words a minute and drove a talking avatar. The first decoding of attempted speech in a paralysed person, in 2021, managed about fifteen words a minute from fifty words; a 2024 report cut the error rate to a few per cent. These figures, with their units as the papers give them, are the seed of the bandwidth series. In June 2026 the University of California, Davis group reported the same kind of implant used by one man at home, without researchers, for nearly two years, at an average of 56 words a minute; it is on the series, and it does not change this entry's stage.",
+      "notes": "The record is the Stanford report of 62 words a minute from a 125,000-word vocabulary; a San Francisco report published the same day reached 78 words a minute and drove a talking avatar. The first decoding of attempted speech in a paralyzed person, in 2021, managed about fifteen words a minute from fifty words; a 2024 report cut the error rate to a few percent. These figures, with their units as the papers give them, are the seed of the bandwidth series. In June 2026 the University of California, Davis group reported the same kind of implant used by one man at home, without researchers, for nearly two years, at an average of 56 words a minute; it is on the series, and it does not change this entry's stage.",
       "example": false,
       "depends_on_refs": [
         {
           "id": "link-wired-brain-implant-controls-a-cursor",
-          "name": "A wired brain implant lets a paralysed person control a cursor",
+          "name": "A wired brain implant lets a paralyzed person control a cursor",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
           "stage": "first-human",
           "stage_label": "First human"
@@ -1595,11 +1595,11 @@
     },
     {
       "id": "link-wired-brain-implant-controls-a-cursor",
-      "name": "A wired brain implant lets a paralysed person control a cursor",
+      "name": "A wired brain implant lets a paralyzed person control a cursor",
       "branch": "link",
       "branch_name": "The link to machines",
       "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
-      "description": "The original brain-computer link: an electrode in the part of the brain that plans movement, a wire out through the skull to a computer, and a cursor that moves where the person means it to. The first paralysed person to do this was reported in 1998, with a single electrode; the hundred- electrode version that most later work builds on went into a man in 2004. Every speech, touch and robotic-arm result on this branch grew from it. It has never left the laboratory, because the wire does.",
+      "description": "The original brain-computer link: an electrode in the part of the brain that plans movement, a wire out through the skull to a computer, and a cursor that moves where the person means it to. The first paralyzed person to do this was reported in 1998, with a single electrode; the hundred- electrode version that most later work builds on went into a man in 2004. Every speech, touch and robotic-arm result on this branch grew from it. It has never left the laboratory, because the wire does.",
       "resolution": "A person with paralysis, through electrodes implanted in the brain and connected by wire to a computer, moves a cursor or selects targets on a screen on purpose, at a rate better than chance, in a peer-reviewed report.",
       "source": "Peer-reviewed reports of the implanted volunteers",
       "horizon": "leaf",
@@ -1633,7 +1633,7 @@
       "needed_by": [
         {
           "id": "link-wireless-brain-implant-controls-a-computer",
-          "name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
           "stage": "in-clinical-use",
           "stage_label": "In clinical use"
@@ -1720,13 +1720,13 @@
       "earlier_stages": [],
       "long_shot": true,
       "mechanism": "First, more electrodes in more places: today's best implants read a few hundred to a thousand channels in one patch of cortex, and the companies now in trials plan thousands. Second, decoders that read several intentions at once, speech and hand and gaze together, so the channels add up rather than replace each other. Third, a way for the brain to learn a new output it never had, as monkeys learn to drive a cursor from arbitrary cells; a person would have to learn to \"say\" more than one thing at a time. Fourth, a measurement standard, since bits per second is only meaningful with the vocabulary, error rate and timing stated.",
-      "breaking_point": "The brain's own output rate. A 2024 analysis of every measured human behaviour, from typing to memory sports, finds that deliberate output runs at about ten bits a second however it is measured, with speech near the top of that range, and argues the limit is in how the brain forms intentions, not in the mouth or hands. If that is right, no number of electrodes helps until the brain itself can be made to intend faster, and nothing known does that. If it is wrong, the limit is engineering: tens of thousands of stable channels and decoders for intentions that do not yet have names.",
+      "breaking_point": "The brain's own output rate. A 2024 analysis of every measured human behavior, from typing to memory sports, finds that deliberate output runs at about ten bits a second however it is measured, with speech near the top of that range, and argues the limit is in how the brain forms intentions, not in the mouth or hands. If that is right, no number of electrodes helps until the brain itself can be made to intend faster, and nothing known does that. If it is wrong, the limit is engineering: tens of thousands of stable channels and decoders for intentions that do not yet have names.",
       "revisions": [],
       "verify": [],
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "Kept on the tree as the charter requires, with its mechanism and breaking point stated. The forty-bits figure for speech is from a 2019 study of seventeen languages; the ten-bits figure for behaviour in general is from the 2024 analysis cited in the breaking point. The 2023 speech decoders on this branch are the current best demonstrated figures and the first points of the bandwidth series, in words per minute as their papers give them; converting them to bits a second needs assumptions this record will state when the series is built.",
+      "notes": "Kept on the tree as the charter requires, with its mechanism and breaking point stated. The forty-bits figure for speech is from a 2019 study of seventeen languages; the ten-bits figure for behavior in general is from the 2024 analysis cited in the breaking point. The 2023 speech decoders on this branch are the current best demonstrated figures and the first points of the bandwidth series, in words per minute as their papers give them; converting them to bits a second needs assumptions this record will state when the series is built.",
       "example": false,
       "depends_on_refs": [
         {
@@ -1809,7 +1809,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "Kept on the tree as the charter requires, with its mechanism and breaking point stated. The fly connectome (2024) and the simulations built on it reproduce reflexes such as grooming and feeding that every fly has, which is behaviour from the wiring, not from learning. The worm has had a wiring diagram since 1986 and no simulation of it has reproduced a learned behaviour either. A company claimed in March 2026 to have \"uploaded\" a fly, meaning a wiring-based model driving a simulated body through innate behaviours; no peer-reviewed report and no learned behaviour.",
+      "notes": "Kept on the tree as the charter requires, with its mechanism and breaking point stated. The fly connectome (2024) and the simulations built on it reproduce reflexes such as grooming and feeding that every fly has, which is behavior from the wiring, not from learning. The worm has had a wiring diagram since 1986 and no simulation of it has reproduced a learned behavior either. A company claimed in March 2026 to have \"uploaded\" a fly, meaning a wiring-based model driving a simulated body through innate behaviors; no peer-reviewed report and no learned behavior.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -1863,7 +1863,7 @@
       "branch_name": "Memory and thinking",
       "path": "/branches/mind/mind-ai-assistant-used-daily-by-most-adults-in-a-country/",
       "description": "The soft version of merging with machines: no surgery, no implant, only a habit. A person who asks an AI assistant questions through the day, drafts with it, remembers through it and checks their thinking against it is working in partnership with a machine, whatever they call it. Hundreds of millions of people now use such assistants every week. Whether most adults in any country use one every day is a question a survey can answer, and that is the bar this entry watches.",
-      "resolution": "For one person: they use a general-purpose AI assistant (a chatbot or voice assistant that answers questions in ordinary language) on most days. For the leaf as named: a nationally representative survey of adults by a named polling organisation, research institute or national statistics office finds that more than half of a country's adults use such an assistant on a typical day. Figures from the makers count for the rung's \"many people\", not for this bar.",
+      "resolution": "For one person: they use a general-purpose AI assistant (a chatbot or voice assistant that answers questions in ordinary language) on most days. For the leaf as named: a nationally representative survey of adults by a named polling organization, research institute or national statistics office finds that more than half of a country's adults use such an assistant on a typical day. Figures from the makers count for the rung's \"many people\", not for this bar.",
       "source": "Nationally representative surveys: Pew Research Center, the Reuters Institute Digital News Report, national statistics offices; the makers' own user counts only as a floor",
       "horizon": "leaf",
       "horizon_label": "Could move a stage within 1 to 5 years",
@@ -1884,7 +1884,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "Why it is a leaf: the charter's question is how much of a person we can change with technology, and a mind that routinely thinks with a machine is changed, even if nothing was implanted. The stage is in wide use because the technology is sold to the public everywhere and used by a counted population in the hundreds of millions, which is what the rung asks. The bar in the name, most adults daily, has not been shown by any survey this record could find. The Pew survey linked here, fielded in February 2026, puts the share of American adults who use an AI chatbot at about half, and the share who use one daily at 24 per cent; the Reuters Institute's six-country survey of mid-2025 put weekly use of any such tool at 34 per cent; the maker of the most used assistant said in October 2025 that more than 800 million people used it each week. The entry stays on the tree with the gap stated plainly, and the first representative survey to show a daily majority in any country will be added to the record when it appears.",
+      "notes": "Why it is a leaf: the charter's question is how much of a person we can change with technology, and a mind that routinely thinks with a machine is changed, even if nothing was implanted. The stage is in wide use because the technology is sold to the public everywhere and used by a counted population in the hundreds of millions, which is what the rung asks. The bar in the name, most adults daily, has not been shown by any survey this record could find. The Pew survey linked here, fielded in February 2026, puts the share of American adults who use an AI chatbot at about half, and the share who use one daily at 24 percent; the Reuters Institute's six-country survey of mid-2025 put weekly use of any such tool at 34 percent; the maker of the most used assistant said in October 2025 that more than 800 million people used it each week. The entry stays on the tree with the gap stated plainly, and the first representative survey to show a daily majority in any country will be added to the record when it appears.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -2190,7 +2190,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The record is the Therapeutic Goods Administration's decision of February 2023, in force from 1 July 2023, allowing authorised psychiatrists to prescribe psilocybin for treatment-resistant depression and MDMA for post-traumatic stress disorder. It is a change of drug schedule plus a permission scheme for named psychiatrists, not the approval of a registered medicine, which is enough for the ladder's rung (a doctor can give it outside a trial) and is said plainly here. New Zealand allowed one named psychiatrist to prescribe psilocybin in June 2025; the United States regulator declined an MDMA application in 2024. Esketamine, a nasal spray approved in the United States in 2019, is a dissociative anaesthetic rather than a classic psychedelic and is left out of the test. The rung in wide use needs a counted population, and prescriptions under the Australian scheme are in the low hundreds.",
+      "notes": "The record is the Therapeutic Goods Administration's decision of February 2023, in force from 1 July 2023, allowing authorized psychiatrists to prescribe psilocybin for treatment-resistant depression and MDMA for post-traumatic stress disorder. It is a change of drug schedule plus a permission scheme for named psychiatrists, not the approval of a registered medicine, which is enough for the ladder's rung (a doctor can give it outside a trial) and is said plainly here. New Zealand allowed one named psychiatrist to prescribe psilocybin in June 2025; the United States regulator declined an MDMA application in 2024. Esketamine, a nasal spray approved in the United States in 2019, is a dissociative anesthetic rather than a classic psychedelic and is left out of the test. The rung in wide use needs a counted population, and prescriptions under the Australian scheme are in the low hundreds.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -2318,7 +2318,7 @@
       "branch": "mood",
       "branch_name": "Mood and drive",
       "path": "/branches/mood/mood-closed-loop-implant-detects-and-corrects-a-mood-state/",
-      "description": "The step beyond stimulating a region all day: an implant that listens to the brain, recognises the pattern that comes with a bad state, and stimulates only then. In 2021 a San Francisco group reported one woman with severe depression whose implant detected her own signature of low mood and responded to it with a few seconds of stimulation. Her symptom scores fell the morning after it was switched on, her depression score had more than halved twelve days later, and months later it was in the range counted as remission. It is one person, which is what a first human is.",
+      "description": "The step beyond stimulating a region all day: an implant that listens to the brain, recognizes the pattern that comes with a bad state, and stimulates only then. In 2021 a San Francisco group reported one woman with severe depression whose implant detected her own signature of low mood and responded to it with a few seconds of stimulation. Her symptom scores fell the morning after it was switched on, her depression score had more than halved twelve days later, and months later it was in the range counted as remission. It is one person, which is what a first human is.",
       "resolution": "A person with a mood disorder carries an implant that detects a brain signal tied to their mood state and delivers stimulation in response without a human in the loop, and their symptoms improve by a clinically meaningful amount on a standard scale, in a peer-reviewed report.",
       "source": "Peer-reviewed reports of the implanted patients; the regulator's approval record if it comes",
       "horizon": "mid",
@@ -2348,7 +2348,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The record is the 2021 Nature Medicine report of a single patient. Closed-loop implants that respond to brain signals were already approved for epilepsy (the NeuroPace system, 2013), which is where the hardware came from; for mood the only record is this one and a few patients since. The paper, read in full on 2026-10-20, describes a woman of 36 whose depression had begun in childhood and had not responded to several drug combinations or to electroconvulsive therapy. A ten-day mapping stage with temporary electrodes found her marker (a rise in one band of fast activity in the amygdala, a region deep in the brain involved in emotion) and the place where stimulation helped; the implant then gave six seconds of stimulation each time it detected the marker, up to 300 times a day. Her score on a standard depression scale (the Montgomery–Åsberg scale) went from 33 to 14 after twelve days and below 10 several months later. The paper calls itself a proof of concept: it was not designed to show the treatment works, which it says would need a double-blind, randomised trial, and her clinicians were usually but not always blind to the stimulation.",
+      "notes": "The record is the 2021 Nature Medicine report of a single patient. Closed-loop implants that respond to brain signals were already approved for epilepsy (the NeuroPace system, 2013), which is where the hardware came from; for mood the only record is this one and a few patients since. The paper, read in full on 2026-10-20, describes a woman of 36 whose depression had begun in childhood and had not responded to several drug combinations or to electroconvulsive therapy. A ten-day mapping stage with temporary electrodes found her marker (a rise in one band of fast activity in the amygdala, a region deep in the brain involved in emotion) and the place where stimulation helped; the implant then gave six seconds of stimulation each time it detected the marker, up to 300 times a day. Her score on a standard depression scale (the Montgomery–Åsberg scale) went from 33 to 14 after twelve days and below 10 several months later. The paper calls itself a proof of concept: it was not designed to show the treatment works, which it says would need a double-blind, randomized trial, and her clinicians were usually but not always blind to the stimulation.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -2478,11 +2478,11 @@
     },
     {
       "id": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-      "name": "A powered exoskeleton lets a paralysed person walk",
+      "name": "A powered exoskeleton lets a paralyzed person walk",
       "branch": "movement",
       "branch_name": "Movement and body",
       "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
-      "description": "A motorised frame strapped to the legs and trunk that swings the wearer's legs for them, so that a person paralysed from the waist down can stand and walk with crutches. The first one was cleared for sale in the United States in 2014, and several makers now sell them to clinics and, in some countries, to individuals. It is a machine worn over the body rather than a change to the body, and it is on the tree because it restores something the body lost.",
+      "description": "A motorized frame strapped to the legs and trunk that swings the wearer's legs for them, so that a person paralyzed from the waist down can stand and walk with crutches. The first one was cleared for sale in the United States in 2014, and several makers now sell them to clinics and, in some countries, to individuals. It is a machine worn over the body rather than a change to the body, and it is on the tree because it restores something the body lost.",
       "resolution": "A person with a complete spinal cord injury who cannot move their legs stands up and walks a measured distance wearing a powered frame, outside a trial, under a regulator's clearance for home or clinic use.",
       "source": "The regulator's clearance record (the United States Food and Drug Administration or its equivalent) and the maker's own reports",
       "horizon": "leaf",
@@ -2504,7 +2504,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The record is the FDA's database entry for its clearance of the ReWalk for home and community use, Decided on 26 June 2014. Powered exoskeletons for paralysed users had been used in rehabilitation clinics for several years before that. The next rung, in wide use, needs a counted population; the maker's annual report for 2024 gives 689 ReWalk units in home use and 131 in clinics at the end of that year, about 820 in all, which is a count but not yet many, and other makers publish none.",
+      "notes": "The record is the FDA's database entry for its clearance of the ReWalk for home and community use, Decided on 26 June 2014. Powered exoskeletons for paralyzed users had been used in rehabilitation clinics for several years before that. The next rung, in wide use, needs a counted population; the maker's annual report for 2024 gives 689 ReWalk units in home use and 131 in clinics at the end of that year, about 820 in all, which is a count but not yet many, and other makers publish none.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],
@@ -2703,7 +2703,7 @@
     },
     {
       "id": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-      "name": "A spinal implant lets a paralysed person walk again on their own legs",
+      "name": "A spinal implant lets a paralyzed person walk again on their own legs",
       "branch": "movement",
       "branch_name": "Movement and body",
       "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -3300,7 +3300,7 @@
       "watch": [],
       "sibling": null,
       "sibling_url": null,
-      "notes": "The record is Brindley and Lewin's 1968 report of a blind woman with eighty radio-driven electrodes over her visual cortex, who saw spots of light where they were stimulated. Dobelle reported a camera-driven version in 2000, Second Sight implanted the first Orion device in 2018, and a Spanish group reported a blind woman recognising shapes and letters through a hundred-electrode array in 2021. All remain experimental; nothing is approved. The expected rung in the charter was first human and the record confirms it, only much earlier than the 2018 device the charter had in mind.",
+      "notes": "The record is Brindley and Lewin's 1968 report of a blind woman with eighty radio-driven electrodes over her visual cortex, who saw spots of light where they were stimulated. Dobelle reported a camera-driven version in 2000, Second Sight implanted the first Orion device in 2018, and a Spanish group reported a blind woman recognizing shapes and letters through a hundred-electrode array in 2021. All remain experimental; nothing is approved. The expected rung in the charter was first human and the record confirms it, only much earlier than the 2018 device the charter had in mind.",
       "example": false,
       "depends_on_refs": [],
       "needed_by": [],

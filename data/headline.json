@@ -1,6 +1,6 @@
 {
-  "computed_on": "2026-12-12",
-  "commit": "f157610",
+  "computed_on": "2026-12-13",
+  "commit": "c8a01ca",
   "last_reading": "2026-12-12",
   "method": {
     "document": "docs/upgrade-schema.md",

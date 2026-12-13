@@ -8,7 +8,7 @@
 
 [[upgrade]]
 id = "link-wireless-brain-implant-controls-a-computer"
-name = "A fully implanted wireless brain chip lets a paralysed person control a computer"
+name = "A fully implanted wireless brain chip lets a paralyzed person control a computer"
 branch = "link"
 description = """
 A device under the skin and skull reads the brain's signals and sends them out by radio, with no
@@ -38,7 +38,7 @@ Shanghai, announced on 13 March 2026 by the maker and reported by Xinhua the sam
 says the National Medical Products Administration approved it "recently", so the announcement date
 is used). NEO is a coin-sized implant that sits on the outer covering of the brain, under the skull,
 and is powered and read by radio, so nothing passes through the skin. It is approved for adults aged
-18 to 60 paralysed by a neck injury who cannot grasp with their fingers: they open and close a glove
+18 to 60 paralyzed by a neck injury who cannot grasp with their fingers: they open and close a glove
 driven by air pressure by thought, to pick things up and drink, and can use it at home about a month
 after surgery. It was used in 36 procedures in trials before approval, by the same Xinhua report.
 What it controls is a glove rather than a cursor or a screen of letters. It counts here because the
@@ -57,12 +57,12 @@ revisions = [
 
 [[upgrade]]
 id = "link-wired-brain-implant-controls-a-cursor"
-name = "A wired brain implant lets a paralysed person control a cursor"
+name = "A wired brain implant lets a paralyzed person control a cursor"
 branch = "link"
 description = """
 The original brain-computer link: an electrode in the part of the brain that plans movement,
 a wire out through the skull to a computer, and a cursor that moves where the person means it to.
-The first paralysed person to do this was reported in 1998, with a single electrode; the hundred-
+The first paralyzed person to do this was reported in 1998, with a single electrode; the hundred-
 electrode version that most later work builds on went into a man in 2004. Every speech, touch and
 robotic-arm result on this branch grew from it. It has never left the laboratory, because the
 wire does."""
@@ -112,8 +112,8 @@ stage_record = "https://doi.org/10.1038/s41586-023-06377-x"
 notes = """
 The record is the Stanford report of 62 words a minute from a 125,000-word vocabulary; a San
 Francisco report published the same day reached 78 words a minute and drove a talking avatar. The
-first decoding of attempted speech in a paralysed person, in 2021, managed about fifteen words a
-minute from fifty words; a 2024 report cut the error rate to a few per cent. These figures, with
+first decoding of attempted speech in a paralyzed person, in 2021, managed about fifteen words a
+minute from fifty words; a 2024 report cut the error rate to a few percent. These figures, with
 their units as the papers give them, are the seed of the bandwidth series. In June 2026 the
 University of California, Davis group reported the same kind of implant used by one man at home,
 without researchers, for nearly two years, at an average of 56 words a minute; it is on the
@@ -128,7 +128,7 @@ name = "A brain implant gives a person touch from a robotic hand"
 branch = "link"
 description = """
 Signals going the other way: pressure sensors on a robotic hand's fingers drive tiny currents into
-the part of the brain that feels the hand, and a paralysed man feels his own fingers being touched
+the part of the brain that feels the hand, and a paralyzed man feels his own fingers being touched
 when the robot's are. Reported in 2016, it closed the loop between brain and machine for the first
 time in a person, and made the robotic arm he already controlled by thought much faster to use."""
 resolution = """
@@ -179,7 +179,7 @@ earlier_stages = [
 ]
 revisions = [
   { date = 2026-10-16, field = "stage_reached_on", old = "2015-12-31", new = "2014-08-28", why = "The maker's page is undated and its footer says 2015, so the first date was a guess at the end of that year. The Internet Archive holds a dated copy of the same page, taken on 2014-08-28 (the earliest copy of it), that already carries the sentence 'with over one million in circulation' (https://web.archive.org/web/20140828125802/http://store.neurosky.com/products/eeg-tgam); the date is now that of the earliest dated copy. The statement may be older: a datasheet for the same chip, copyrighted 2011, has the same sentence but carries no date of its own." },
-  { date = 2026-10-18, field = "earlier_stages", old = "first-human, 1988-12-01, https://doi.org/10.1016/0013-4694(88)90149-6", new = "first-human, 1977-05-01, https://doi.org/10.1109/PROC.1977.10542", why = "Jacques Vidal's paper of May 1977 (Proceedings of the IEEE 65(5), pages 633 to 641) was read in full on 2026-10-18. It reports volunteers with electrodes on the scalp, no surgery, steering a symbol through a maze on a screen in real time, with the computer picking the right one of four directions more than 90 per cent of the time (pages 636 to 638), which meets this entry's test as written. The date is the paper's own issue month, by the rule that a study is dated by its publication; the paper dates none of its sessions. The 1988 Illinois report (the first brain-controlled speller) is no longer the first human, and is kept in the notes." },
+  { date = 2026-10-18, field = "earlier_stages", old = "first-human, 1988-12-01, https://doi.org/10.1016/0013-4694(88)90149-6", new = "first-human, 1977-05-01, https://doi.org/10.1109/PROC.1977.10542", why = "Jacques Vidal's paper of May 1977 (Proceedings of the IEEE 65(5), pages 633 to 641) was read in full on 2026-10-18. It reports volunteers with electrodes on the scalp, no surgery, steering a symbol through a maze on a screen in real time, with the computer picking the right one of four directions more than 90 percent of the time (pages 636 to 638), which meets this entry's test as written. The date is the paper's own issue month, by the rule that a study is dated by its publication; the paper dates none of its sessions. The 1988 Illinois report (the first brain-controlled speller) is no longer the first human, and is kept in the notes." },
 ]
 notes = """
 The first-human record is Jacques Vidal's report from the University of California, Los Angeles
@@ -189,7 +189,7 @@ symbol through "a simple maze" on a screen in real time (page 637). Each chose a
 their gaze on one of four dots (left, right, up, down) around a flashing checkerboard; the computer
 sorted the brain's response to each single flash into one of four classes and moved the symbol
 accordingly (pages 637 and 638). With four choices, chance is one in four. The paper says the computer
-was right more than 90 per cent of the time with average subjects, and more than 80 per cent even when
+was right more than 90 percent of the time with average subjects, and more than 80 percent even when
 early sessions that went badly are counted (page 638). Its Figure 6 shows thirteen sessions by seven
 lettered subjects (page 638). What the paper does not give: a date for any session (it was received
 on 1976-07-19, page 633, and some figures carry data labels that read like a subject code and a date
@@ -244,10 +244,10 @@ neither exists for any animal."""
 notes = """
 Kept on the tree as the charter requires, with its mechanism and breaking point stated. The fly
 connectome (2024) and the simulations built on it reproduce reflexes such as grooming and feeding
-that every fly has, which is behaviour from the wiring, not from learning. The worm has had a
-wiring diagram since 1986 and no simulation of it has reproduced a learned behaviour either. A
+that every fly has, which is behavior from the wiring, not from learning. The worm has had a
+wiring diagram since 1986 and no simulation of it has reproduced a learned behavior either. A
 company claimed in March 2026 to have "uploaded" a fly, meaning a wiring-based model driving a
-simulated body through innate behaviours; no peer-reviewed report and no learned behaviour."""
+simulated body through innate behaviors; no peer-reviewed report and no learned behavior."""
 
 [[upgrade]]
 id = "link-brain-link-carries-more-information-than-speech"
@@ -280,7 +280,7 @@ monkeys learn to drive a cursor from arbitrary cells; a person would have to lea
 than one thing at a time. Fourth, a measurement standard, since bits per second is only meaningful
 with the vocabulary, error rate and timing stated."""
 breaking_point = """
-The brain's own output rate. A 2024 analysis of every measured human behaviour, from typing to
+The brain's own output rate. A 2024 analysis of every measured human behavior, from typing to
 memory sports, finds that deliberate output runs at about ten bits a second however it is measured,
 with speech near the top of that range, and argues the limit is in how the brain forms intentions,
 not in the mouth or hands. If that is right, no number of electrodes helps until the brain itself
@@ -289,7 +289,7 @@ tens of thousands of stable channels and decoders for intentions that do not yet
 notes = """
 Kept on the tree as the charter requires, with its mechanism and breaking point stated. The
 forty-bits figure for speech is from a 2019 study of seventeen languages; the ten-bits figure for
-behaviour in general is from the 2024 analysis cited in the breaking point. The 2023 speech decoders
+behavior in general is from the 2024 analysis cited in the breaking point. The 2023 speech decoders
 on this branch are the current best demonstrated figures and the first points of the bandwidth
 series, in words per minute as their papers give them; converting them to bits a second needs
 assumptions this record will state when the series is built."""

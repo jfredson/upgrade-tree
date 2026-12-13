@@ -2,7 +2,7 @@
 
 How much of a human being can we change with technology today?
 
-The Upgrade Tree is a public count. It lists the specific ways technology can change a person (an implant that gives back some sight, a pill meant to slow ageing, a chip that lets a paralysed person type by thought), sorted under seven branches: senses; movement and body; memory and thinking; mood and drive; lifespan and repair; inheritance; and the link to machines. Each upgrade carries a plain test of what would count as a person having it, the public record that settles that, and a stage on a five-rung ladder: idea only, shown in animals, first human, in clinical use, in wide use. The headline is the count of upgrades that have reached a first human. The second number, how much information can pass between a brain and a computer each second, is watched on the link-to-machines branch.
+The Upgrade Tree is a public count. It lists the specific ways technology can change a person (an implant that gives back some sight, a pill meant to slow aging, a chip that lets a paralyzed person type by thought), sorted under seven branches: senses; movement and body; memory and thinking; mood and drive; lifespan and repair; inheritance; and the link to machines. Each upgrade carries a plain test of what would count as a person having it, the public record that settles that, and a stage on a five-rung ladder: idea only, shown in animals, first human, in clinical use, in wide use. The headline is the count of upgrades that have reached a first human. The second number, how much information can pass between a brain and a computer each second, is watched on the link-to-machines branch.
 
 There are no probabilities. A stage, a date and a record say what has happened; the project does not guess about what will. That is the difference from its sibling, The Belt Equation (beltequation.com), which gives every event odds.
 
@@ -36,9 +36,9 @@ Every push to `main` that touches the record, the scripts, the site or the chang
 
 The domains theupgradetree.com and upgradetree.com were attached as custom domains on 2026-10-16 (`site/wrangler.jsonc`); `site/worker/redirect.js` forwards every address but theupgradetree.com to it, so citations have one address.
 
-## Licence
+## License
 
-The record in `data/` is under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse it freely, with credit. The scripts and the site's code are under the MIT licence (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`).
+The record in `data/` is under Creative Commons Attribution 4.0 (`LICENSE-DATA`): reuse it freely, with credit. The scripts and the site's code are under the MIT license (`LICENSE`); its text and data are under CC BY 4.0 (`LICENSE-DATA`).
 
 When you reuse the data or the text, please credit it as: *The Upgrade Tree*, by John Andrew Fredrickson, a Sentient Horizons project, https://theupgradetree.com/
 

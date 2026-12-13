@@ -1,5 +1,5 @@
 {
-  "exported_on": "2026-12-12",
+  "exported_on": "2026-12-13",
   "readings": [
     {
       "date": "2026-12-12",
@@ -150,7 +150,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -172,7 +172,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -291,7 +291,7 @@
             "generative AI use statistics office survey percentage people use AI every day country December 2026",
             "AI chatbot daily use adults survey 2026 (limited to pewresearch.org, reutersinstitute.politics.ox.ac.uk, ons.gov.uk, gallup.com)"
           ],
-          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 per cent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 per cent across six countries; none shows a daily majority in any country.",
+          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 percent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 percent across six countries; none shows a daily majority in any country.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -428,7 +428,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -502,7 +502,7 @@
             "tissue-engineered trachea oesophagus bladder implanted patient follow-up 2026 news",
             "tissue-engineered organ implanted patients long-term follow-up 2026 (limited to pubmed.ncbi.nlm.nih.gov, thelancet.com, nature.com, nejm.org, fda.gov)"
           ],
-          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built oesophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees.",
+          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built esophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -544,7 +544,7 @@
             "\"mitochondrial replacement\" OR \"three-parent baby\" Australia Maeve's law mitoHOPE trial news 2026",
             "mitochondrial donation licence statement (limited to hfea.gov.uk, nejm.org, newcastle-hospitals.nhs.uk, ncl.ac.uk)"
           ],
-          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian programme, mitoHOPE, which had not yet reported a treatment or a birth.",
+          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian program, mitoHOPE, which had not yet reported a treatment or a birth.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -588,7 +588,7 @@
             "Colossal Biosciences artificial womb news",
             "artificial womb ex utero embryo development to birth (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov)"
           ],
-          "found": "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilisation to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper.",
+          "found": "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilization to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper.",
           "sources": [
             "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"
           ],
@@ -601,7 +601,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -614,7 +614,7 @@
             "Neuralink FDA approval pivotal study Link announced date",
             "fully implanted wireless brain-computer interface paralysis cursor control (limited to nejm.org, nature.com, fda.gov, nmpa.gov.cn, neuralink.com, paradromics.com, synchron.com)"
           ],
-          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrolment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record.",
+          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrollment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -625,7 +625,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -700,7 +700,7 @@
             "brain upload emulation fruit fly memory learned task simulation Eon Systems",
             "whole-brain emulation connectome learned memory readout simulation (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov, elifesciences.org)"
           ],
-          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behaviour every fly is born with rather than something a particular fly learned.",
+          "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behavior every fly is born with rather than something a particular fly learned.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -905,7 +905,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -926,7 +926,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -1182,7 +1182,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -1259,7 +1259,7 @@
             "lab-grown organ transplanted into person news November 2026",
             "bioengineered organ transplant patient long-term follow-up (limited to pubmed.ncbi.nlm.nih.gov, nature.com, nejm.org, thelancet.com, fda.gov)"
           ],
-          "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were a lab-grown oesophagus section tested in pigs by University College London and Great Ormond Street in March 2026, and a one-year report on a donor bladder transplant at UCLA Health, which is a transplant from a donor rather than an organ built in the lab.",
+          "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were a lab-grown esophagus section tested in pigs by University College London and Great Ormond Street in March 2026, and a one-year report on a donor bladder transplant at UCLA Health, which is a transplant from a donor rather than an organ built in the lab.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -1301,7 +1301,7 @@
             "pronuclear transfer mitochondrial replacement Australia mitoHOPE licence first births",
             "mitochondrial donation licence statement (limited to hfea.gov.uk, nejm.org, pubmed.ncbi.nlm.nih.gov)"
           ],
-          "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were the July 2025 reports of eight babies born after treatment in Newcastle, and Monash University's mitoHOPE programme in Australia, which in 2026 still describes itself as pre-clinical with a first trial expected in the second half of 2027.",
+          "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were the July 2025 reports of eight babies born after treatment in Newcastle, and Monash University's mitoHOPE program in Australia, which in 2026 still describes itself as pre-clinical with a first trial expected in the second half of 2027.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -1354,7 +1354,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -1365,7 +1365,7 @@
             "brain-computer interface implant approval paralysis (limited to fda.gov, accessdata.fda.gov)",
             "China NMPA approves implanted brain-computer interface registration 2026"
           ],
-          "found": "Nothing dated 2026-10-31 to 2026-12-05 moved this upgrade; no regulator in the United States has approved a wireless brain implant of this kind, and reporting from 2026-11-21 still describes those approvals as pending. Older than this reading, China's medicines regulator approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant over the brain, powered and read wirelessly, that lets people paralysed by a neck injury open and close a pneumatic glove by thought. Whether controlling a glove counts as controlling a computer under this upgrade's test is still to be settled, so the stage has not been moved.",
+          "found": "Nothing dated 2026-10-31 to 2026-12-05 moved this upgrade; no regulator in the United States has approved a wireless brain implant of this kind, and reporting from 2026-11-21 still describes those approvals as pending. Older than this reading, China's medicines regulator approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant over the brain, powered and read wirelessly, that lets people paralyzed by a neck injury open and close a pneumatic glove by thought. Whether controlling a glove counts as controlling a computer under this upgrade's test is still to be settled, so the stage has not been moved.",
           "sources": [
             "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
             "https://news.cgtn.com/news/2026-03-13/China-approves-world-s-first-invasive-BCI-medical-device-1LtPFyBn4Zi/share_amp.html"
@@ -1382,7 +1382,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -1658,7 +1658,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -1679,7 +1679,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -1931,7 +1931,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -2046,7 +2046,7 @@
             "three-parent baby mitochondrial replacement news this week Newcastle Australia",
             "mitochondrial donation pronuclear transfer births (limited to hfea.gov.uk, nejm.org, pubmed.ncbi.nlm.nih.gov)"
           ],
-          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 licence.",
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 license.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -2099,7 +2099,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -2120,7 +2120,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -2172,7 +2172,7 @@
             "brain implant restores sense of touch paralysed person robotic arm news this week",
             "intracortical microstimulation somatosensory cortex tactile percepts human (limited to pubmed.ncbi.nlm.nih.gov, science.org, nature.com)"
           ],
-          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralysed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
+          "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralyzed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -2372,7 +2372,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -2393,7 +2393,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -2550,7 +2550,7 @@
             "implant for severe depression FDA approval brain stimulator news this week",
             "deep brain stimulation depression approval (limited to fda.gov, pubmed.ncbi.nlm.nih.gov)"
           ],
-          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorisation, not an approval); no regulator approval of an implant for depression turned up.",
+          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorization, not an approval); no regulator approval of an implant for depression turned up.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -2592,7 +2592,7 @@
             "psychedelic therapy approved prescription news this week",
             "psilocybin MDMA approval notice (limited to tga.gov.au, fda.gov, ema.europa.eu)"
           ],
-          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorised psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval.",
+          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorized psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -2634,7 +2634,7 @@
             "longevity drug human trial news this week metformin rapamycin ageing",
             "ageing drug trial placebo lifespan results November 2026 (limited to fda.gov, clinicaltrials.gov, pubmed.ncbi.nlm.nih.gov)"
           ],
-          "found": "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian ageing in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's ageing marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves.",
+          "found": "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian aging in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's aging marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves.",
           "sources": [
             "https://clinicaltrials.gov/api/v2/studies/NCT05836025"
           ],
@@ -2647,7 +2647,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -2762,7 +2762,7 @@
             "mitochondrial replacement therapy babies born results Australia mitoHOPE news November 2026",
             "mitochondrial donation licence births (limited to hfea.gov.uk, nejm.org, nature.com)"
           ],
-          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only licence, which is not a treatment licence.",
+          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only license, which is not a treatment license.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -2815,7 +2815,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -2836,7 +2836,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -2909,7 +2909,7 @@
             "uploaded mouse or fly brain simulation reproduces learned behavior new paper this week",
             "whole-brain emulation simulation learned behavior animal readout (limited to nature.com, science.org, pubmed.ncbi.nlm.nih.gov, cell.com)"
           ],
-          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behaviour and not a task the animal learned, and no peer-reviewed report met the test.",
+          "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behavior and not a task the animal learned, and no peer-reviewed report met the test.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -3065,7 +3065,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -3096,7 +3096,7 @@
             "senolytic dasatinib quercetin fisetin Unity Biotechnology news past week",
             "senolytic senescent cell clearance human trial November 2026 (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov, nature.com, fda.gov)"
           ],
-          "found": "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomised trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees.",
+          "found": "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomized trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -3149,7 +3149,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -3170,7 +3170,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -3467,7 +3467,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -3490,7 +3490,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -3710,7 +3710,7 @@
             "mitochondrial replacement therapy births results 2026 mitoHOPE Australia licence",
             "mitochondrial donation licence births (limited to hfea.gov.uk)"
           ],
-          "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licences (a plan, not a birth). The entry already holds the 2017-03-15 licence.",
+          "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licenses (a plan, not a birth). The entry already holds the 2017-03-15 license.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -3773,7 +3773,7 @@
             "rapamycin OR metformin OR TAME trial ageing healthspan placebo news 2026",
             "ageing drug randomized controlled trial older adults healthspan (limited to clinicaltrials.gov, nature.com, thelancet.com and nejm.org)"
           ],
-          "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin ageing trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record.",
+          "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin aging trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -3784,7 +3784,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -3868,7 +3868,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -3889,7 +3889,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -4186,7 +4186,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -4207,7 +4207,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -4427,7 +4427,7 @@
             "mitochondrial replacement therapy births results 2026 Australia mitoHOPE",
             "mitochondrial donation licence births (limited to hfea.gov.uk)"
           ],
-          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a licence or birth). The entry already holds the 2017-03-15 licence.",
+          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a license or birth). The entry already holds the 2017-03-15 license.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -4490,7 +4490,7 @@
             "drug extends healthy lifespan humans randomized trial news",
             "ageing drug randomized placebo-controlled healthspan older adults (limited to clinicaltrials.gov, nature.com, thelancet.com and nejm.org)"
           ],
-          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin ageing trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record.",
+          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin aging trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -4501,7 +4501,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -4574,7 +4574,7 @@
             "bioprinted OR bioengineered organ first patient news October 2026 trachea bladder kidney",
             "engineered organ implanted patient follow-up years report (limited to thelancet.com, nature.com, pubmed.ncbi.nlm.nih.gov and fda.gov)"
           ],
-          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding programme for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report.",
+          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding program for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -4585,7 +4585,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -4606,7 +4606,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -4868,7 +4868,7 @@
             "MDMA OR psilocybin therapy regulator approves prescription 2026 TGA OR EMA OR Health Canada OR New Zealand",
             "psilocybin approval prescription (limited to fda.gov, tga.gov.au and ema.europa.eu)"
           ],
-          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorised prescribers. The entry already holds the 2023-07-01 Australian rule.",
+          "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorized prescribers. The entry already holds the 2023-07-01 Australian rule.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -4921,7 +4921,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -4942,7 +4942,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -5276,7 +5276,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -5297,7 +5297,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -5496,7 +5496,7 @@
             "psychedelic therapy approval FDA Compass Pathways COMP360 NDA decision Lykos MDMA",
             "psilocybin MDMA psychedelic approval prescribing notice"
           ],
-          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorised psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31.",
+          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorized psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -5549,7 +5549,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -5586,7 +5586,7 @@
             "senolytic senescent cells trial participants",
             "Senolytics dasatinib quercetin MASH proof-of-principle randomized controlled trial Nature Metabolism 2026 published"
           ],
-          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomised trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows.",
+          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomized trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -5712,7 +5712,7 @@
             "ex vivo uterus embryo ectogenesis lamb mouse born new study October 2026",
             "artificial womb ex utero development mammal"
           ],
-          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilisation or before mid-gestation.",
+          "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilization or before mid-gestation.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -5723,7 +5723,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -5744,7 +5744,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -5989,7 +5989,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -6012,7 +6012,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -6249,7 +6249,7 @@
             "metformin OR rapamycin TAME trial healthy lifespan humans results 2026",
             "drug extends healthy lifespan placebo-controlled human trial published October 2026"
           ],
-          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin ageing trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years.",
+          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin aging trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6260,7 +6260,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -6349,7 +6349,7 @@
             "CRISPR gene-edited baby embryo birth confirmed 2026",
             "heritable human genome editing embryo company Manhattan Genomics OR Preventive OR Bootstrap Bio news"
           ],
-          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's licence.",
+          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's license.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6369,7 +6369,7 @@
             "mitochondrial donation babies born HFEA Newcastle Australia Maeve's law 2026",
             "mitochondrial replacement therapy births New England Journal results licence regulator"
           ],
-          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's licence) came up, and no Australian birth. The entry already holds in clinical use.",
+          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's license) came up, and no Australian birth. The entry already holds in clinical use.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6409,7 +6409,7 @@
             "artificial womb mammal development from fertilisation outside body peer-reviewed 2026",
             "artificial womb lamb OR Vitara OR AquaWomb OR ex utero embryo birth news 2026"
           ],
-          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilisation to birth outside a body.",
+          "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilization to birth outside a body.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6420,7 +6420,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -6440,7 +6440,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -6715,7 +6715,7 @@
         },
         {
           "upgrade": "movement-powered-exoskeleton-lets-a-paralysed-person-walk",
-          "upgrade_name": "A powered exoskeleton lets a paralysed person walk",
+          "upgrade_name": "A powered exoskeleton lets a paralyzed person walk",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
@@ -6724,7 +6724,7 @@
             "Lifeward ReWalk exoskeleton units in use 2026 annual report",
             "exoskeleton paralysed walking FDA clearance news October 2026"
           ],
-          "found": "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 per cent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance.",
+          "found": "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 percent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6735,7 +6735,7 @@
         },
         {
           "upgrade": "movement-spinal-implant-lets-a-paralysed-person-walk-again",
-          "upgrade_name": "A spinal implant lets a paralysed person walk again on their own legs",
+          "upgrade_name": "A spinal implant lets a paralyzed person walk again on their own legs",
           "branch": "movement",
           "branch_name": "Movement and body",
           "path": "/branches/movement/movement-spinal-implant-lets-a-paralysed-person-walk-again/",
@@ -6846,7 +6846,7 @@
             "survey share of adults use AI chatbot daily 2026 Pew Reuters Institute",
             "majority of adults use AI assistant every day national survey October 2026"
           ],
-          "found": "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 per cent and any use at 49 per cent, and a Goodwater Capital consumer survey gives the same 24 per cent. No Reuters Institute figure for daily use was found.",
+          "found": "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 percent and any use at 49 percent, and a Goodwater Capital consumer survey gives the same 24 percent. No Reuters Institute figure for daily use was found.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6926,7 +6926,7 @@
             "FDA approval psilocybin OR MDMA therapy 2026 Compass COMP360",
             "psychedelic therapy regulator approval prescription news October 2026"
           ],
-          "found": "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorised psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes.",
+          "found": "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorized psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes.",
           "sources": [
             "https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists",
             "https://www.pharmavoice.com/news/fda-rfk-makary-compass-psilocybin-drug-approval/812697/"
@@ -6949,7 +6949,7 @@
             "propranolol memory reconsolidation phobia PTSD trial results 2026",
             "fear memory erased treatment human study October 2026"
           ],
-          "found": "Nothing in the window. A Canadian randomised trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say.",
+          "found": "Nothing in the window. A Canadian randomized trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -6980,7 +6980,7 @@
         },
         {
           "upgrade": "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal",
-          "upgrade_name": "Partially resetting cells reverses ageing in a living animal",
+          "upgrade_name": "Partially resetting cells reverses aging in a living animal",
           "branch": "lifespan",
           "branch_name": "Lifespan and repair",
           "path": "/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/",
@@ -7089,7 +7089,7 @@
             "mitochondrial donation births 2026 Australia Monash HFEA Newcastle",
             "first baby born mitochondrial replacement three-parent Zhang New Hope Fertility birth date April 2016 Reproductive BioMedicine Online"
           ],
-          "found": "Nothing in the window. Australia's mitoHOPE pilot, the first programme outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list.",
+          "found": "Nothing in the window. Australia's mitoHOPE pilot, the first program outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -7129,7 +7129,7 @@
             "artificial womb animal full gestation fertilisation to birth study 2026",
             "artificial womb human trial FDA news October 2026"
           ],
-          "found": "Nothing in the window. No animal has gone from fertilisation, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes.",
+          "found": "Nothing in the window. No animal has gone from fertilization, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -7140,7 +7140,7 @@
         },
         {
           "upgrade": "link-wireless-brain-implant-controls-a-computer",
-          "upgrade_name": "A fully implanted wireless brain chip lets a paralysed person control a computer",
+          "upgrade_name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/",
@@ -7160,7 +7160,7 @@
         },
         {
           "upgrade": "link-wired-brain-implant-controls-a-cursor",
-          "upgrade_name": "A wired brain implant lets a paralysed person control a cursor",
+          "upgrade_name": "A wired brain implant lets a paralyzed person control a cursor",
           "branch": "link",
           "branch_name": "The link to machines",
           "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/",
@@ -7250,7 +7250,7 @@
             "connectome simulation reproduces learned behavior animal study 2026",
             "whole brain emulation fly OR worm learned task simulation news October 2026"
           ],
-          "found": "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behaviour the animal learned. Eon says it plans a mouse within two years, which is a plan.",
+          "found": "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behavior the animal learned. Eon says it plans a mouse within two years, which is a plan.",
           "sources": [],
           "moved_from": null,
           "moved_to": null,
@@ -8289,7 +8289,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 per cent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance.",
+        "found": "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 percent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9026,7 +9026,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 per cent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 per cent across six countries; none shows a daily majority in any country.",
+        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the Pew Research Center's report of 2026-06-17 already in the record (24 percent of American adults use a chatbot daily), a Pew short read on the gender gap of 2026-10-16 drawn from the same survey, and a 2026 Reuters Institute report putting daily use of such tools at 28 percent across six countries; none shows a daily majority in any country.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9152,7 +9152,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 per cent and any use at 49 per cent, and a Goodwater Capital consumer survey gives the same 24 per cent. No Reuters Institute figure for daily use was found.",
+        "found": "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 percent and any use at 49 percent, and a Goodwater Capital consumer survey gives the same 24 percent. No Reuters Institute figure for daily use was found.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9352,7 +9352,7 @@
         "test": false,
         "file": "2026-11-22.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorisation, not an approval); no regulator approval of an implant for depression turned up.",
+        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorization, not an approval); no regulator approval of an implant for depression turned up.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9638,7 +9638,7 @@
         "test": false,
         "file": "2026-11-22.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorised psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval.",
+        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorized psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9684,7 +9684,7 @@
         "test": false,
         "file": "2026-11-01.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorised prescribers. The entry already holds the 2023-07-01 Australian rule.",
+        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were reports that a psilocybin maker expects to finish its application to the United States regulator in the fourth quarter of 2026 (no decision) and a September 2026 Australian report of 63 and 60 authorized prescribers. The entry already holds the 2023-07-01 Australian rule.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9698,7 +9698,7 @@
         "test": false,
         "file": "2026-10-25.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorised psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31.",
+        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorized psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9728,7 +9728,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "noted",
-        "found": "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorised psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes.",
+        "found": "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorized psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes.",
         "sources": [
           "https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists",
           "https://www.pharmavoice.com/news/fda-rfk-makary-compass-psilocybin-drug-approval/812697/"
@@ -9873,7 +9873,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "Nothing in the window. A Canadian randomised trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say.",
+        "found": "Nothing in the window. A Canadian randomized trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9931,7 +9931,7 @@
         "test": false,
         "file": "2026-11-22.toml",
         "verdict": "noted",
-        "found": "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian ageing in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's ageing marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves.",
+        "found": "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian aging in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's aging marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves.",
         "sources": [
           "https://clinicaltrials.gov/api/v2/studies/NCT05836025"
         ],
@@ -9961,7 +9961,7 @@
         "test": false,
         "file": "2026-11-08.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin ageing trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record.",
+        "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin aging trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -9975,7 +9975,7 @@
         "test": false,
         "file": "2026-11-01.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin ageing trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record.",
+        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were an August 2026 review saying the large metformin aging trial has published no results, the small crowdfunded rapamycin trial (not a trial designed to detect extra healthy years), and a null result for aspirin. The entry already holds the 2009-07-08 mouse record.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10003,7 +10003,7 @@
         "test": false,
         "file": "2026-10-18.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin ageing trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years.",
+        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin aging trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10236,7 +10236,7 @@
         "test": false,
         "file": "2026-11-15.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomised trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees.",
+        "found": "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomized trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10278,7 +10278,7 @@
         "test": false,
         "file": "2026-10-25.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomised trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows.",
+        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomized trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10467,7 +10467,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built oesophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees.",
+        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were a March 2026 report of a lab-built esophagus working in pigs, from University College London, and 2026 papers on cell therapies and blood vessels, which this entry's test leaves out. The sibling site's entry agrees.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10481,7 +10481,7 @@
         "test": false,
         "file": "2026-12-05.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were a lab-grown oesophagus section tested in pigs by University College London and Great Ormond Street in March 2026, and a one-year report on a donor bladder transplant at UCLA Health, which is a transplant from a donor rather than an organ built in the lab.",
+        "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were a lab-grown esophagus section tested in pigs by University College London and Great Ormond Street in March 2026, and a one-year report on a donor bladder transplant at UCLA Health, which is a transplant from a donor rather than an organ built in the lab.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10551,7 +10551,7 @@
         "test": false,
         "file": "2026-11-01.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding programme for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report.",
+        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were a late 2025 first patient with a printed cornea (a tissue the test leaves out), a January 2026 funding program for printed liver and kidney, and older follow-up reports of engineered bladders, windpipes and vaginal organs. The entry already holds the 2006-04-15 bladder report.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10721,7 +10721,7 @@
         "test": false,
         "file": "2026-10-18.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's licence.",
+        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's license.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10751,7 +10751,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian programme, mitoHOPE, which had not yet reported a treatment or a birth.",
+        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest results were the July 2025 report of eight births in Newcastle, which the record already holds, and a June 2026 update from Monash University's Australian program, mitoHOPE, which had not yet reported a treatment or a birth.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10765,7 +10765,7 @@
         "test": false,
         "file": "2026-12-05.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were the July 2025 reports of eight babies born after treatment in Newcastle, and Monash University's mitoHOPE programme in Australia, which in 2026 still describes itself as pre-clinical with a first trial expected in the second half of 2027.",
+        "found": "Nothing dated 2026-10-31 to 2026-12-05 turned up in the search results. The nearest results were the July 2025 reports of eight babies born after treatment in Newcastle, and Monash University's mitoHOPE program in Australia, which in 2026 still describes itself as pre-clinical with a first trial expected in the second half of 2027.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10779,7 +10779,7 @@
         "test": false,
         "file": "2026-11-28.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 licence.",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were the New England Journal of Medicine report of July 2025 on eight births in Newcastle and two more patient approvals in about March 2026; the entry already holds the 2017 license.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10793,7 +10793,7 @@
         "test": false,
         "file": "2026-11-22.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only licence, which is not a treatment licence.",
+        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only license, which is not a treatment license.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10821,7 +10821,7 @@
         "test": false,
         "file": "2026-11-08.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licences (a plan, not a birth). The entry already holds the 2017-03-15 licence.",
+        "found": "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licenses (a plan, not a birth). The entry already holds the 2017-03-15 license.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10835,7 +10835,7 @@
         "test": false,
         "file": "2026-11-01.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a licence or birth). The entry already holds the 2017-03-15 licence.",
+        "found": "Nothing dated 2026-09-27 to 2026-11-01 turned up in the search results. The nearest results were the regulator's 2025 statement of eight births after mitochondrial donation and a mid-2025 note that Australia's mitoHOPE trial hopes to start in the second half of 2026 (a plan, not a license or birth). The entry already holds the 2017-03-15 license.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10863,7 +10863,7 @@
         "test": false,
         "file": "2026-10-18.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's licence) came up, and no Australian birth. The entry already holds in clinical use.",
+        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's license) came up, and no Australian birth. The entry already holds in clinical use.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -10877,7 +10877,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "Nothing in the window. Australia's mitoHOPE pilot, the first programme outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list.",
+        "found": "Nothing in the window. Australia's mitoHOPE pilot, the first program outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11035,7 +11035,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "noted",
-        "found": "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilisation to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper.",
+        "found": "On 2026-12-10 STAT reported two preprints, not yet reviewed by other scientists, posted in November 2026 by a team in China and a team in the United States and Israel, that grew mouse embryos outside the womb from fertilization to the stage when organs begin to form. This does not move the stage: the work is not yet a peer-reviewed paper, and the embryos stopped long before birth, well short of a live birth outside any body. Colossal Biosciences repeated its aim of a mammal born fully outside a body in reporting of 2026-05-20, still with no peer-reviewed paper.",
         "sources": [
           "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"
         ],
@@ -11135,7 +11135,7 @@
         "test": false,
         "file": "2026-10-25.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilisation or before mid-gestation.",
+        "found": "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilization or before mid-gestation.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11149,7 +11149,7 @@
         "test": false,
         "file": "2026-10-18.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilisation to birth outside a body.",
+        "found": "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilization to birth outside a body.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11163,7 +11163,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "Nothing in the window. No animal has gone from fertilisation, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes.",
+        "found": "Nothing in the window. No animal has gone from fertilization, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11179,7 +11179,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrolment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record.",
+        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest items were reports around 2026-11-12 that Synchron had paused enrollment in its implant trial over a cable problem, and Neuralink's announcement on 2026-11-25 that the United States Food and Drug Administration had cleared a larger trial, which is permission for a study rather than approval for sale. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11193,7 +11193,7 @@
         "test": false,
         "file": "2026-12-05.toml",
         "verdict": "flagged",
-        "found": "Nothing dated 2026-10-31 to 2026-12-05 moved this upgrade; no regulator in the United States has approved a wireless brain implant of this kind, and reporting from 2026-11-21 still describes those approvals as pending. Older than this reading, China's medicines regulator approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant over the brain, powered and read wirelessly, that lets people paralysed by a neck injury open and close a pneumatic glove by thought. Whether controlling a glove counts as controlling a computer under this upgrade's test is still to be settled, so the stage has not been moved.",
+        "found": "Nothing dated 2026-10-31 to 2026-12-05 moved this upgrade; no regulator in the United States has approved a wireless brain implant of this kind, and reporting from 2026-11-21 still describes those approvals as pending. Older than this reading, China's medicines regulator approved Neuracle's NEO for sale, announced on 2026-03-13: a coin-sized implant over the brain, powered and read wirelessly, that lets people paralyzed by a neck injury open and close a pneumatic glove by thought. Whether controlling a glove counts as controlling a computer under this upgrade's test is still to be settled, so the stage has not been moved.",
         "sources": [
           "https://en.people.cn/n3/2026/0314/c90000-20436044.html",
           "https://news.cgtn.com/news/2026-03-13/China-approves-world-s-first-invasive-BCI-medical-device-1LtPFyBn4Zi/share_amp.html"
@@ -11644,7 +11644,7 @@
         "test": false,
         "file": "2026-11-28.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralysed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
+        "found": "Nothing dated 2026-11-22 to 2026-11-28 turned up in the search results. The nearest results were a Nature Medicine paper of 2026-07-16 on restoring movement and touch to a paralyzed man's own hand, a 2025 Science paper on touch from brain stimulation and the 2016 report the entry already holds.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11758,7 +11758,7 @@
         "test": false,
         "file": "2026-12-12.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behaviour every fly is born with rather than something a particular fly learned.",
+        "found": "Nothing dated 2026-12-05 to 2026-12-12 turned up in the search results. The nearest item was the report of 2026-11-30 on a Janelia Research Campus model linking the fruit fly's wiring map to a simulated body, noted in the reading of 2026-12-05, which shows behavior every fly is born with rather than something a particular fly learned.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11802,7 +11802,7 @@
         "test": false,
         "file": "2026-11-22.toml",
         "verdict": "quiet",
-        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behaviour and not a task the animal learned, and no peer-reviewed report met the test.",
+        "found": "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behavior and not a task the animal learned, and no peer-reviewed report met the test.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
@@ -11889,7 +11889,7 @@
         "test": false,
         "file": "2026-10-16.toml",
         "verdict": "quiet",
-        "found": "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behaviour the animal learned. Eon says it plans a mouse within two years, which is a plan.",
+        "found": "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behavior the animal learned. Eon says it plans a mouse within two years, which is a plan.",
         "sources": [],
         "moved_from_label": null,
         "moved_to_label": null,
