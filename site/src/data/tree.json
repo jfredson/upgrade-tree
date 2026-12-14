@@ -1,6 +1,6 @@
 {
   "exported_on": "2026-12-13",
-  "commit": "c8a01ca",
+  "commit": "6f6a1c0",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -333,7 +333,7 @@
       "order": 6,
       "name": "Inheritance",
       "tagline": "What we pass to our children, chosen rather than left to chance.",
-      "meaning": "Changes made before birth that a child carries for life and may pass on: editing the genes of an embryo, choosing among embryos, and whatever comes after. This is the one branch where the person changed could not consent, which is why the record here is watched most closely.",
+      "meaning": "Changes made before birth that a child carries for life and may pass on: editing the genes of an embryo, choosing among embryos, and whatever comes after. The person changed could never have been asked, because the change was made before they were born, and it may pass on to their own children. That is why the record here is watched most closely.",
       "figure_region": "inheritance",
       "path": "/branches/inheritance/",
       "count": 4,
