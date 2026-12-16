@@ -68,7 +68,7 @@ found = "Nothing in the window. No regulator has approved a two-way prosthetic h
 upgrade = "movement-powered-exoskeleton-lets-a-paralysed-person-walk"
 verdict = "quiet"
 queries = ["Lifeward ReWalk exoskeleton units in use 2026 annual report", "exoskeleton paralysed walking FDA clearance news October 2026"]
-found = "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 per cent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance."
+found = "Nothing in the window bears on the next rung, in wide use, which needs a counted population. Lifeward's first-quarter 2026 filing reports personal exoskeleton sales of 1.6 million dollars, up 11 percent, with Medicare Advantage coverage from three large insurers; no unit count newer than the 2024 annual report's was found. No new clearance."
 
 [[item]]
 upgrade = "movement-spinal-implant-lets-a-paralysed-person-walk-again"
@@ -107,7 +107,7 @@ found = "Nothing in the window meets the test. The nearest is a 2026 trial of a 
 upgrade = "mind-ai-assistant-used-daily-by-most-adults-in-a-country"
 verdict = "quiet"
 queries = ["survey share of adults use AI chatbot daily 2026 Pew Reuters Institute", "majority of adults use AI assistant every day national survey October 2026"]
-found = "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 per cent and any use at 49 per cent, and a Goodwater Capital consumer survey gives the same 24 per cent. No Reuters Institute figure for daily use was found."
+found = "No new survey in the window. The bar in the entry's name, more than half of a country's adults on a typical day, is still met nowhere: Pew's survey of 5,119 United States adults, fielded 2026-02-17 to 2026-02-23 and published 2026-06-17, puts daily use at 24 percent and any use at 49 percent, and a Goodwater Capital consumer survey gives the same 24 percent. No Reuters Institute figure for daily use was found."
 
 [[item]]
 upgrade = "mind-electrical-stimulation-improves-learning-in-healthy-adults"
@@ -133,7 +133,7 @@ found = "Nothing in the window. The registered closed-loop depression trials (th
 upgrade = "mood-psychedelic-therapy-approved-for-prescription"
 verdict = "noted"
 queries = ["FDA approval psilocybin OR MDMA therapy 2026 Compass COMP360", "psychedelic therapy regulator approval prescription news October 2026"]
-found = "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorised psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes."
+found = "Nothing in the window moves the stage. In the United States, Compass Pathways' psilocybin (COMP360) is on an expedited review path (a priority voucher granted 2026-04-24, the application's last parts expected in the last quarter of 2026) with a decision expected late 2026 or early 2027, which would be a second regulator on the rung this entry already holds, not a new rung. On the claim still to check: the Australian regulator's page, which would not load on 2026-10-16 when the record was written, loaded tonight in a browser. It is titled 'Change to classification of psilocybin and MDMA to enable prescribing by authorised psychiatrists', published 3 February 2023, and says that from 1 July 2023 authorized psychiatrists may prescribe MDMA for post-traumatic stress disorder and psilocybin for treatment-resistant depression, under the Authorised Prescriber Scheme, with no approved product evaluated by the regulator. That is the wording the entry describes."
 sources = ["https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists", "https://www.pharmavoice.com/news/fda-rfk-makary-compass-psilocybin-drug-approval/812697/"]
 # This item was first written as flagged, for me to clear the verify claim. Before the record
 # was published, the verify session working the same evening (merged into main as f51c2ed)
@@ -144,7 +144,7 @@ sources = ["https://www.tga.gov.au/news/media-releases/change-classification-psi
 upgrade = "mood-treatment-removes-a-specific-fear-memory"
 verdict = "quiet"
 queries = ["propranolol memory reconsolidation phobia PTSD trial results 2026", "fear memory erased treatment human study October 2026"]
-found = "Nothing in the window. A Canadian randomised trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say."
+found = "Nothing in the window. A Canadian randomized trial of propranolol after recall of traumatic memories (75 participants) appeared in the European Journal of Psychiatry's July to September 2026 issue; its outcome was not visible in the search and it is a trial, not the regulator's approval the next rung needs. Earlier trials are mixed, as the entry's notes say."
 
 # ---- Lifespan and repair ----
 
@@ -190,7 +190,7 @@ found = "Nothing in the window. No new birth has been reported. Japan's cabinet 
 upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation births 2026 Australia Monash HFEA Newcastle", "first baby born mitochondrial replacement three-parent Zhang New Hope Fertility birth date April 2016 Reproductive BioMedicine Online"]
-found = "Nothing in the window. Australia's mitoHOPE pilot, the first programme outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list."
+found = "Nothing in the window. Australia's mitoHOPE pilot, the first program outside Britain, now expects its first participants in the second half of 2027, and no new British births have been reported since the eight in the New England Journal of Medicine in July 2025. On the claim still to check, the first child's birth date: the 2017 paper's abstract (PubMed 28385334) says only that the boy was 'healthy at 7 months of age' when it was written, and its full text would not load, while coverage gives both 2016-04-06 and 'May'; the claim is not settled and stays on the list."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -202,7 +202,7 @@ found = "Nothing in the window; no regulator has acted (an August 2025 law-firm 
 upgrade = "inheritance-mammal-carried-to-birth-in-an-artificial-womb"
 verdict = "quiet"
 queries = ["artificial womb animal full gestation fertilisation to birth study 2026", "artificial womb human trial FDA news October 2026"]
-found = "Nothing in the window. No animal has gone from fertilisation, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes."
+found = "Nothing in the window. No animal has gone from fertilization, or from before mid-gestation, to birth outside a body: the marsupial embryo work reported in January 2025 reached mid-gestation and mouse embryos stop at about day 11. A viral 2026 claim of a 'pregnancy robot' was debunked. The FDA's 2023 advisory meeting on late-pregnancy support devices concerns a different thing, which the test excludes."
 
 # ---- The link to machines ----
 
@@ -240,7 +240,7 @@ found = "Read monthly, as an entry at the top of the ladder. No withdrawal and n
 upgrade = "link-uploaded-animal-brain-reproduces-what-it-learned"
 verdict = "quiet"
 queries = ["connectome simulation reproduces learned behavior animal study 2026", "whole brain emulation fly OR worm learned task simulation news October 2026"]
-found = "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behaviour the animal learned. Eon says it plans a mouse within two years, which is a plan."
+found = "Nothing in the window meets the test. Eon Systems' fruit-fly emulation in a simulated body (reported February to April 2026, company statements with no peer-reviewed paper) produces walking, grooming and feeding, which are innate; no simulation built from a readout has reproduced a behavior the animal learned. Eon says it plans a mouse within two years, which is a plan."
 
 [[item]]
 upgrade = "link-brain-link-carries-more-information-than-speech"

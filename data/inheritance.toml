@@ -42,15 +42,15 @@ Mitochondria, the parts of a cell that make its energy, carry a little DNA of th
 from mother to child; faults in it cause diseases that are often fatal in childhood. Moving the
 nucleus of the mother's egg into a donor's egg with healthy mitochondria gives a child that is
 genetically the parents' with a small part from a third person. The first such child was born in
-2016, in Mexico, to avoid a rule elsewhere; Britain had already made it lawful under licence, and
+2016, in Mexico, to avoid a rule elsewhere; Britain had already made it lawful under license, and
 eight children born there were reported in 2025. It is the only change to inheritance a regulator
 has approved."""
 resolution = """
 A child is born after a procedure that replaced the mother's faulty mitochondria with a donor's,
 done to prevent a named inherited disease, with the birth confirmed by the clinic or regulator; the
-rung in clinical use needs a regulator's licence under which such births take place outside a
+rung in clinical use needs a regulator's license under which such births take place outside a
 trial."""
-source = "The regulator's licence record (the United Kingdom's Human Fertilisation and Embryology Authority) and the peer-reviewed birth reports"
+source = "The regulator's license record (the United Kingdom's Human Fertilisation and Embryology Authority) and the peer-reviewed birth reports"
 horizon = "mid"
 status = "tracked"
 depends_on = []
@@ -61,7 +61,7 @@ earlier_stages = [
   { stage = "first-human", reached_on = 2016-04-06, record = "https://doi.org/10.1016/j.rbmo.2017.01.013" },
 ]
 notes = """
-The in-clinical-use record is the British regulator's approval of the first clinic licence, to
+The in-clinical-use record is the British regulator's approval of the first clinic license, to
 Newcastle Fertility at Life, in March 2017; the first births under it were confirmed by the regulator
 in 2023 (fewer than five, in answer to a freedom-of-information request) and eight were reported in
 the New England Journal of Medicine in July 2025. The first-human record is the 2017 paper on the
@@ -84,7 +84,7 @@ description = """
 Fertility clinics have long tested embryos for single-gene diseases. Since 2019 companies have sold
 scores that add up thousands of small genetic differences to rank embryos by their risk of common
 diseases, and since 2025 two have sold rankings for traits that are not diseases at all: predicted
-height, predicted intelligence, eye colour. No regulator reviews these scores, the predictions are
+height, predicted intelligence, eye color. No regulator reviews these scores, the predictions are
 weak at the level of one embryo, and the practice is condemned by most of the field. It is on the
 tree because it is being done, to paying customers, through named clinics."""
 resolution = """
@@ -115,14 +115,14 @@ id = "inheritance-mammal-carried-to-birth-in-an-artificial-womb"
 name = "A mammal is carried to birth in an artificial womb"
 branch = "inheritance"
 description = """
-The end point of taking birth out of the body: an animal that goes from a fertilised egg to a live
+The end point of taking birth out of the body: an animal that goes from a fertilized egg to a live
 birth with no mother at any stage. Nothing has done this. The two famous results are halves: in
 2017 lambs taken from their mothers two thirds of the way through pregnancy lived for four weeks in
 a fluid-filled bag and were born from it; in 2021 mouse embryos grew in bottles from a few days old
 to about the midpoint of pregnancy. The gap between the two halves has not been bridged in any
 mammal, which is why this entry sits at the bottom of the ladder with a precise test."""
 resolution = """
-A mammal develops from fertilisation, or at the latest from before the midpoint of its normal
+A mammal develops from fertilization, or at the latest from before the midpoint of its normal
 gestation, to a live birth entirely outside any body, and survives, in a peer-reviewed report. Support
 of a fetus taken from its mother late in pregnancy, however long, does not count."""
 source = "Peer-reviewed reports; a company's claim counts only when the paper exists"

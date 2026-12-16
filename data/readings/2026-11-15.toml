@@ -61,7 +61,7 @@ upgrade = "lifespan-a-drug-clears-aged-cells-from-a-persons-body"
 verdict = "quiet"
 queries = ["senolytic trial senescent cells reduced patients results November 2026", "senolytic dasatinib quercetin fisetin Unity Biotechnology news past week", "senolytic senescent cell clearance human trial November 2026 (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov, nature.com, fda.gov)"]
 register = ["pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov", "nature.com", "fda.gov"]
-found = "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomised trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees."
+found = "Nothing dated 2026-11-08 to 2026-11-15 turned up in the search results. The nearest results were an October 2026 Nature Metabolism randomized trial of dasatinib plus quercetin in fatty liver disease and an October 2026 systematic review, both before the window. The sibling site's entry agrees."
 
 [[item]]
 upgrade = "lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive"

@@ -179,7 +179,7 @@ queries = [
   "psilocybin MDMA psychedelic approval prescribing notice",
 ]
 register = ["tga.gov.au", "fda.gov", "ema.europa.eu"]
-found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorised psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31."
+found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The entry already holds the Australian Therapeutic Goods Administration notice allowing authorized psychiatrists to prescribe from 2023-07-01. Nearest results: Compass Pathways has a rolling FDA application and a priority voucher (April 2026) with final modules expected in the fourth quarter of 2026 and no decision reported, and Australian prescriber figures to 2026-07-31."
 
 [[item]]
 upgrade = "mood-treatment-removes-a-specific-fear-memory"
@@ -216,7 +216,7 @@ found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results 
 sources = ["https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/"]
 opened = ["https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/"]
 for_john = "Change I would have made: either nothing (stay at shown in animals) or move the stage up one rung to first human, dated by the first dosing (about 2026-06-09, the exact date unconfirmed). I stopped because the entry's test and the ladder disagree. The ladder says first human is reached when at least one person has had the treatment with a public record; the entry's test says the first-human rung needs a measured biological-age marker or restored tissue function moved towards youth, compared with controls, in a peer-reviewed report. Under the entry's test it is not met: the 2026-10-08 company release has three people, no control group, no age marker, and no journal paper. Under the ladder wording it arguably is met. The record is a record older than the window that the entry missed. Please rule which wording governs, and whether to add a watch term such as ER-100 or Life Biosciences."
-ruling = "Ruled by John on 2026-11-09: the entry's own test governs, not the ladder's wording. The upgrade is that ageing is reversed, and treating someone does not show that anything was reversed, so the stage stays at shown in animals and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people. Recorded on the entry as a revision dated 2026-11-09. No watch term was asked for in the ruling, so none was added."
+ruling = "Ruled by John on 2026-11-09: the entry's own test governs, not the ladder's wording. The upgrade is that aging is reversed, and treating someone does not show that anything was reversed, so the stage stays at shown in animals and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people. Recorded on the entry as a revision dated 2026-11-09. No watch term was asked for in the ruling, so none was added."
 
 [[item]]
 upgrade = "lifespan-a-drug-clears-aged-cells-from-a-persons-body"
@@ -228,7 +228,7 @@ queries = [
   "Senolytics dasatinib quercetin MASH proof-of-principle randomized controlled trial Nature Metabolism 2026 published",
 ]
 register = ["clinicaltrials.gov", "pubmed.ncbi.nlm.nih.gov", "nature.com", "thelancet.com"]
-found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomised trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows."
+found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest result was a Nature Metabolism paper on dasatinib plus quercetin in fatty liver disease, a randomized trial with 31 people, which an aggregator dated 2026-10-02 (journal page refused to open without a login, so the date and any senescent-cell result are unconfirmed); it is before the window, and the entry is already at first human since 2019-09-18, with the next rung needing a regulator's approval or routine clinical use, which none of the results shows."
 
 [[item]]
 upgrade = "lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive"
@@ -294,7 +294,7 @@ queries = [
   "artificial womb ex utero development mammal",
 ]
 register = ["nature.com", "science.org", "cell.com", "pubmed.ncbi.nlm.nih.gov"]
-found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilisation or before mid-gestation."
+found = "Nothing dated 2026-10-18 to 2026-10-25 turned up in the search results. The nearest results were a January 2026 systematic review of 22 artificial-womb animal studies, a 2025 Nature Communications paper on mouse embryo implantation outside the body (stops before birth), and the 2021 Nature paper on mouse embryos grown outside a womb to mid-pregnancy; none reaches a live birth from fertilization or before mid-gestation."
 
 [[item]]
 upgrade = "link-wireless-brain-implant-controls-a-computer"

@@ -93,7 +93,7 @@ const shortDate = (iso: string) => {
         <text class="chart-axis" x={px(day(`${y}-01-01`))} y={H - 12} text-anchor="middle">{y}</text>
       ))}
 
-      {/* Reference lines, labelled inside the plot just above each line at its right end. */}
+      {/* Reference lines, labeled inside the plot just above each line at its right end. */}
       {m.baselines.map((b) => (
         <g class="bw-baseline">
           <line x1={PAD.left} x2={W - PAD.right} y1={py(b.plot_value)} y2={py(b.plot_value)} />

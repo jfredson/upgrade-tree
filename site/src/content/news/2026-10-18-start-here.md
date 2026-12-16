@@ -43,7 +43,7 @@ The claims log has had corrections of its own. The entry for the historian [Yuva
 
 ## What to Watch For
 
-The nearest result that could raise the count to 29 is in resetting cells to turn back ageing. [Life Biosciences](https://www.lifebiosciences.com/) dosed the first participant in its trial for two diseases of the optic nerve on 9 June 2026, and no result has been reported. The upgrade reaches first human only when a measured sign of age in a person moves back toward youth, so a dose alone does not move it ([the upgrade's page](/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/)).
+The nearest result that could raise the count to 29 is in resetting cells to turn back aging. [Life Biosciences](https://www.lifebiosciences.com/) dosed the first participant in its trial for two diseases of the optic nerve on 9 June 2026, and no result has been reported. The upgrade reaches first human only when a measured sign of age in a person moves back toward youth, so a dose alone does not move it ([the upgrade's page](/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/)).
 
 For a brain link faster than speech, what would count is a rate above 40 bits a second, kept up for at least ten minutes, in a peer-reviewed report on a person ([the link-to-machines branch](/branches/link/)). [Paradromics](https://www.paradromics.com/), another brain-implant company, claims more than 200 bits a second in animals and in a paper not yet peer reviewed, and reported its first permanent implant in a person in June 2026, with no rate in a person published yet.
 

@@ -8,7 +8,7 @@ id = "lifespan-a-drug-adds-healthy-years-to-a-life"
 name = "A drug makes people live longer in good health"
 branch = "lifespan"
 description = """
-A pill that slows ageing itself, rather than treating one disease, so that the people who take it
+A pill that slows aging itself, rather than treating one disease, so that the people who take it
 live longer and stay well longer. Rapamycin does this in mice, even when started late in life, and
 several other drugs have followed it. None has been shown to do it in people, because a trial that
 could show it takes many years, and that gap between the animal result and the human one is exactly
@@ -28,12 +28,12 @@ stage = "shown-in-animals"
 stage_reached_on = 2009-07-08
 stage_record = "https://doi.org/10.1038/nature08221"
 notes = """
-The record is the 2009 report from the National Institute on Aging's testing programme, in which
+The record is the 2009 report from the National Institute on Aging's testing program, in which
 rapamycin fed to mice from twenty months of age (old, for a mouse) extended their lives. Human
 trials exist: a year-long rapamycin trial in healthy adults published in April 2025 measured body
 composition and blood markers, not lifespan, and found little; the long-planned metformin trial
 (TAME), designed to measure time to age-related disease, had not enrolled anyone for lack of money
-when this was written. An earlier 2008 report from the same mouse programme found a smaller
+when this was written. An earlier 2008 report from the same mouse program found a smaller
 lifespan gain from two other compounds in male mice; the rapamycin result is linked because it is
 the one that settled the rung for both sexes. Either kind of result, if positive and controlled, would move
 this entry to first human. When more such drugs reach people this entry may split into one per
@@ -45,14 +45,14 @@ revisions = [
 
 [[upgrade]]
 id = "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal"
-name = "Partially resetting cells reverses ageing in a living animal"
+name = "Partially resetting cells reverses aging in a living animal"
 branch = "lifespan"
 description = """
 Four genes can turn an adult cell back into something like an embryonic one. Switched on briefly
 and then off, in a live animal, they turn back some of the marks of age without erasing what the
-cell is. In 2016 mice with a premature-ageing disease lived longer when this was done to them, and
+cell is. In 2016 mice with a premature-aging disease lived longer when this was done to them, and
 in 2020 old mice regained sight after the nerve from the eye was reset. It is the most direct
-attempt yet to reverse ageing rather than slow it. The first person was given it, in one eye, in
+attempt yet to reverse aging rather than slow it. The first person was given it, in one eye, in
 June 2026. On 8 October 2026 the company gave early results from three people with glaucoma,
 followed for 56 days: no serious side effects so far, and better scores on a test of the field of
 vision in two of the three. These are the company's own figures, from a small safety trial with no
@@ -76,7 +76,7 @@ Harvard report that restored vision in old mice by resetting cells in the eye is
 reversal of a lost function. A company founded on that work announced on 9 June 2026 that the
 first participant in its trial for two optic nerve diseases had been dosed. Under this entry's test
 the first-human stage needs a measured reversal in a person, not a dose, and the test governs
-over the ladder: the upgrade is that ageing is reversed, and treating someone does not show
+over the ladder: the upgrade is that aging is reversed, and treating someone does not show
 that anything was. The entry stays at shown in animals until a peer-reviewed report measures a
 marker of age in treated people. Outrunning Ageing keeps its own record of this upgrade under
 the same name, linked from here on 2026-10-17, and holds the June 2026 dose as a separate entry of
@@ -85,8 +85,8 @@ its own; the weekly reading checks that the two stages agree. The company's earl
 test of the field of vision, not a marker of age, with no untreated group and no journal paper."""
 revisions = [
   { date = 2026-10-17, field = "sibling", old = "none", new = "partially-resetting-cells-reverses-ageing-in-an-animal", why = "Cross-link to the matching entry on Outrunning Ageing, 'Partially resetting cells reverses ageing in a living animal', which has pointed at this entry since 2026-10-16; the two sites keep their own records of the same test and the weekly reading compares the stages (Outrunning Ageing kickoff, item 7, decided 2026-10-16)." },
-  { date = 2026-11-09, field = "notes", old = "the stage stays until the trial reports, unless the dose is counted instead", new = "decided: the stage stays at shown in animals; a trial in people is under way", why = "Settles the question the weekly reading of 2026-10-25 left open. Life Biosciences' first trial in people of ER-100, a gene therapy that partly resets cells in the eye, is under way (trial registry entry NCT07290244, https://clinicaltrials.gov/study/NCT07290244, a safety trial in people with glaucoma or a sudden loss of blood flow to the optic nerve), and the company announced on 2026-06-09 that its first participant had been treated (https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/). The stage ladder counts first human once any person has had a treatment with a public record; this entry's own test asks for a measured marker of age moved towards youth, in a peer-reviewed report. The entry's test governs, because the upgrade is that ageing is reversed and treating someone does not show that anything was. The stage stays at shown in animals, and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people." },
-  { date = 2026-11-14, field = "description", old = "the first person was treated in June 2026, with no result yet reported", new = "adds the company's early results of 2026-10-08: three people with glaucoma, 56 days, safe so far, a better field-of-vision test in two, not peer reviewed", why = "The description had fallen behind the record. Life Biosciences presented early results from its trial of ER-100 (trial registry entry NCT07290244) on 2026-10-08 at Eyecelerator, a meeting held with the American Academy of Ophthalmology's 2026 congress in New Orleans (announced at https://www.lifebiosciences.com/life-biosciences-to-present-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies-at-eyecelerator-2026/; results at https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/): three people with open-angle glaucoma given one dose, followed through day 56, no dose-limiting or serious side effects, and in two of the three at least 28 per cent of the points on a field-of-vision test improved by more than 4 decibels. The company calls the vision findings preliminary and the trial is designed to test safety. Fight Aging!, an independent blog, reported the same figures on 2026-10-19 (https://www.fightaging.org/archives/2026/10/life-biosciences-reports-initial-results-from-the-first-reprogramming-trial/); no independent report found adds anything the company did not say. Wording only: the results have no untreated group, no marker of age and no journal paper, so they do not meet the entry's test and the stage stays at shown in animals." },
+  { date = 2026-11-09, field = "notes", old = "the stage stays until the trial reports, unless the dose is counted instead", new = "decided: the stage stays at shown in animals; a trial in people is under way", why = "Settles the question the weekly reading of 2026-10-25 left open. Life Biosciences' first trial in people of ER-100, a gene therapy that partly resets cells in the eye, is under way (trial registry entry NCT07290244, https://clinicaltrials.gov/study/NCT07290244, a safety trial in people with glaucoma or a sudden loss of blood flow to the optic nerve), and the company announced on 2026-06-09 that its first participant had been treated (https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/). The stage ladder counts first human once any person has had a treatment with a public record; this entry's own test asks for a measured marker of age moved towards youth, in a peer-reviewed report. The entry's test governs, because the upgrade is that aging is reversed and treating someone does not show that anything was. The stage stays at shown in animals, and the count stays at 28 of 35. The stage moves when a peer-reviewed report measures a marker of age in treated people." },
+  { date = 2026-11-14, field = "description", old = "the first person was treated in June 2026, with no result yet reported", new = "adds the company's early results of 2026-10-08: three people with glaucoma, 56 days, safe so far, a better field-of-vision test in two, not peer reviewed", why = "The description had fallen behind the record. Life Biosciences presented early results from its trial of ER-100 (trial registry entry NCT07290244) on 2026-10-08 at Eyecelerator, a meeting held with the American Academy of Ophthalmology's 2026 congress in New Orleans (announced at https://www.lifebiosciences.com/life-biosciences-to-present-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies-at-eyecelerator-2026/; results at https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/): three people with open-angle glaucoma given one dose, followed through day 56, no dose-limiting or serious side effects, and in two of the three at least 28 percent of the points on a field-of-vision test improved by more than 4 decibels. The company calls the vision findings preliminary and the trial is designed to test safety. Fight Aging!, an independent blog, reported the same figures on 2026-10-19 (https://www.fightaging.org/archives/2026/10/life-biosciences-reports-initial-results-from-the-first-reprogramming-trial/); no independent report found adds anything the company did not say. Wording only: the results have no untreated group, no marker of age and no journal paper, so they do not meet the entry's test and the stage stays at shown in animals." },
 ]
 
 [[upgrade]]
@@ -95,7 +95,7 @@ name = "A drug clears aged cells from a person's body"
 branch = "lifespan"
 description = """
 Some cells stop dividing but do not die, and sit in tissue giving off signals that inflame their
-neighbours; they build up with age. Clearing them makes old mice healthier and longer-lived. In
+neighbors; they build up with age. Clearing them makes old mice healthier and longer-lived. In
 2019 a Mayo Clinic group gave a short course of two drugs that kill such cells to people with
 kidney disease, took tissue samples before and after, and found fewer of the cells. It is a first
 human, on a measurement, and no such drug is approved."""
@@ -140,8 +140,8 @@ in 2025. It is a first human, several times over, and the first step towards org
 resolution = """
 A person receives a heart, kidney, liver or lung from a pig whose genes were edited for the purpose
 and lives for at least thirty days with that organ doing its job, in a report by the transplant
-centre or a peer-reviewed paper."""
-source = "The transplant centre's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record"
+center or a peer-reviewed paper."""
+source = "The transplant center's own release naming the patient, the peer-reviewed case report, and the regulator's trial clearance or approval record"
 horizon = "leaf"
 status = "tracked"
 depends_on = []
@@ -188,7 +188,7 @@ replace a surface or a tube, not an organ's job."""
 resolution = """
 An organ built outside the body from living cells, with or without a printed scaffold, is placed in
 a person and does that organ's job for at least a year, in a peer-reviewed report. Organ here means
-a bladder, kidney, liver, heart, lung, pancreas, windpipe, oesophagus or length of intestine; skin,
+a bladder, kidney, liver, heart, lung, pancreas, windpipe, esophagus or length of intestine; skin,
 cartilage, cornea and blood vessels are counted as tissues and left out."""
 source = "Peer-reviewed reports with follow-up of a year or more; a regulator's approval record if an engineered organ is approved"
 horizon = "mid"

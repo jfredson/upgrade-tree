@@ -131,7 +131,7 @@ found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. A placebo-controlled 
 upgrade = "lifespan-a-drug-adds-healthy-years-to-a-life"
 verdict = "quiet"
 queries = ["metformin OR rapamycin TAME trial healthy lifespan humans results 2026", "drug extends healthy lifespan placebo-controlled human trial published October 2026"]
-found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin ageing trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years."
+found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. The metformin aging trial (TAME) was last reported as awaiting funding; a one-year rapamycin trial and a long aspirin follow-up showed no lifespan or healthy-years benefit. The next rung needs a human result of extra healthy years."
 
 [[item]]
 upgrade = "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal"
@@ -161,13 +161,13 @@ found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2006 bladder
 upgrade = "inheritance-child-born-from-a-gene-edited-embryo"
 verdict = "quiet"
 queries = ["CRISPR gene-edited baby embryo birth confirmed 2026", "heritable human genome editing embryo company Manhattan Genomics OR Preventive OR Bootstrap Bio news"]
-found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's licence."
+found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2018 case and late-2025 coverage of start-ups planning embryo editing came up; no new birth was reported. The next rung needs a regulator's license."
 
 [[item]]
 upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation babies born HFEA Newcastle Australia Maeve's law 2026", "mitochondrial replacement therapy births New England Journal results licence regulator"]
-found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's licence) came up, and no Australian birth. The entry already holds in clinical use."
+found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the July 2025 New England Journal of Medicine reports (eight babies born in Newcastle under the regulator's license) came up, and no Australian birth. The entry already holds in clinical use."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -179,7 +179,7 @@ found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. The newest items are 
 upgrade = "inheritance-mammal-carried-to-birth-in-an-artificial-womb"
 verdict = "quiet"
 queries = ["artificial womb mammal development from fertilisation outside body peer-reviewed 2026", "artificial womb lamb OR Vitara OR AquaWomb OR ex utero embryo birth news 2026"]
-found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilisation to birth outside a body."
+found = "Nothing dated 2026-10-11 to 2026-10-18 turned up. Only the 2017 lamb work and mouse embryo culture came up, plus a 'pregnancy robot' claim a fact-check rated false; no mammal has been reported carried from fertilization to birth outside a body."
 
 [[item]]
 upgrade = "link-wireless-brain-implant-controls-a-computer"

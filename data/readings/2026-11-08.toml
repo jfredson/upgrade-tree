@@ -26,7 +26,7 @@ upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation babies born Newcastle HFEA November 2026", "mitochondrial replacement therapy births results 2026 mitoHOPE Australia licence", "mitochondrial donation licence births (limited to hfea.gov.uk)"]
 register = ["hfea.gov.uk"]
-found = "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licences (a plan, not a birth). The entry already holds the 2017-03-15 licence."
+found = "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were the regulator's July 2025 comment on eight births, and a note that Australia's mitoHOPE trial still needs further licenses (a plan, not a birth). The entry already holds the 2017-03-15 license."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -47,7 +47,7 @@ upgrade = "lifespan-a-drug-adds-healthy-years-to-a-life"
 verdict = "quiet"
 queries = ["drug extends healthy lifespan humans randomized placebo-controlled trial results November 2026", "rapamycin OR metformin OR TAME trial ageing healthspan placebo news 2026", "ageing drug randomized controlled trial older adults healthspan (limited to clinicaltrials.gov, nature.com, thelancet.com and nejm.org)"]
 register = ["clinicaltrials.gov", "nature.com", "thelancet.com", "nejm.org"]
-found = "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin ageing trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record."
+found = "Nothing dated 2026-11-01 to 2026-11-08 turned up in the search results. The nearest results were a September 2026 report that late-life semaglutide extended lifespan in mice, commentary that the large metformin aging trial has published no results, and a 48-week rapamycin trial that measured healthspan markers, not extra healthy years. The entry already holds the 2009-07-08 mouse record."
 
 [[item]]
 upgrade = "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal"

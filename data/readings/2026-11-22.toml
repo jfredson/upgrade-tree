@@ -119,7 +119,7 @@ upgrade = "mood-brain-implant-lifts-severe-depression"
 verdict = "quiet"
 queries = ["deep brain stimulation treatment-resistant depression trial results November 2026", "implant for severe depression FDA approval brain stimulator news this week", "deep brain stimulation depression approval (limited to fda.gov, pubmed.ncbi.nlm.nih.gov)"]
 register = ["fda.gov", "pubmed.ncbi.nlm.nih.gov"]
-found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorisation, not an approval); no regulator approval of an implant for depression turned up."
+found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were older trials and reviews, and the April 2026 clearance of a first-in-human trial of a small skull implant (a trial authorization, not an approval); no regulator approval of an implant for depression turned up."
 
 [[item]]
 upgrade = "mood-closed-loop-implant-detects-and-corrects-a-mood-state"
@@ -133,7 +133,7 @@ upgrade = "mood-psychedelic-therapy-approved-for-prescription"
 verdict = "quiet"
 queries = ["psilocybin MDMA prescribing approval regulator announcement November 2026", "psychedelic therapy approved prescription news this week", "psilocybin MDMA approval notice (limited to tga.gov.au, fda.gov, ema.europa.eu)"]
 register = ["tga.gov.au", "fda.gov", "ema.europa.eu"]
-found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorised psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval."
+found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were Australia's notice allowing authorized psychiatrists to prescribe psilocybin and MDMA from 2023-07-01, which the entry already holds, and the FDA's April 2026 fast-review vouchers, which are not an approval."
 
 [[item]]
 upgrade = "mood-treatment-removes-a-specific-fear-memory"
@@ -147,7 +147,7 @@ upgrade = "lifespan-a-drug-adds-healthy-years-to-a-life"
 verdict = "noted"
 queries = ["randomized placebo-controlled trial drug lifespan healthy ageing results published November 2026", "longevity drug human trial news this week metformin rapamycin ageing", "ageing drug trial placebo lifespan results November 2026 (limited to fda.gov, clinicaltrials.gov, pubmed.ncbi.nlm.nih.gov)"]
 register = ["fda.gov", "clinicaltrials.gov", "pubmed.ncbi.nlm.nih.gov"]
-found = "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian ageing in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's ageing marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves."
+found = "The trial registry posted results on 2026-11-18 for a placebo-controlled trial of low-dose rapamycin on ovarian aging in 50 women (blood level of a hormone that tracks egg supply, 12 months). It measures one organ's aging marker, not longer life or time free of age-related disease, so it does not meet the test and no stage moves."
 sources = ["https://clinicaltrials.gov/api/v2/studies/NCT05836025"]
 opened = ["https://clinicaltrials.gov/api/v2/studies/NCT05836025"]
 
@@ -191,7 +191,7 @@ upgrade = "inheritance-baby-born-with-donor-mitochondria"
 verdict = "quiet"
 queries = ["mitochondrial donation baby born Newcastle HFEA licence 2026", "mitochondrial replacement therapy babies born results Australia mitoHOPE news November 2026", "mitochondrial donation licence births (limited to hfea.gov.uk, nejm.org, nature.com)"]
 register = ["hfea.gov.uk", "nejm.org", "nature.com"]
-found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only licence, which is not a treatment licence."
+found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were the July 2025 reports of eight births in Newcastle with the regulator's statement that 35 patients are approved, and a June 2026 Australian training-only license, which is not a treatment license."
 
 [[item]]
 upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
@@ -260,7 +260,7 @@ queries = [
   "whole-brain emulation simulation learned behavior animal readout (limited to nature.com, science.org, pubmed.ncbi.nlm.nih.gov, cell.com)",
 ]
 register = ["nature.com", "science.org", "pubmed.ncbi.nlm.nih.gov", "cell.com"]
-found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behaviour and not a task the animal learned, and no peer-reviewed report met the test."
+found = "Nothing dated 2026-11-15 to 2026-11-22 turned up in the search results. The nearest results were fruit fly brain models (a 2024 Nature model of the fly's wiring and a March 2026 company demonstration), which show innate behavior and not a task the animal learned, and no peer-reviewed report met the test."
 
 [[item]]
 upgrade = "link-brain-link-carries-more-information-than-speech"
