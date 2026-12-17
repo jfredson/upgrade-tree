@@ -1,5 +1,5 @@
 ---
-title: "The Upgrade Tree's 2026: a gene therapy gave hearing to children born deaf, China approved a wireless brain implant, and what to watch in 2027"
+title: "How far did changing the human body with technology get in 2026? A gene therapy for deafness was approved, a woman went a year without dialysis on a pig kidney, and China approved a brain implant"
 date: 2026-12-28
 kind: year-in-review
 summary: In April 2026 the United States approved the first gene therapy for a deafness children are born with, and in March China approved for sale a wireless brain implant that lets paralyzed people grasp by thought; they are the two changes on The Upgrade Tree to move up a stage this year. A man used a speech implant at home for nearly two years, a woman passed a year off dialysis with a pig kidney, and Neuralink was cleared to run its large final trial. The count stands at 28 of the 35 changes I follow, as it has since October. Ahead are a United States decision on psilocybin therapy and the first results of several trials.

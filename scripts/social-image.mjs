@@ -101,7 +101,9 @@ function buildPostCard(post) {
   const bg = '#f3eee3', text = '#1c1a16', soft = '#3a362f', muted = '#6e675b', accent = '#2e5f4b', sepia = '#8a5a2b', lineStrong = 'rgba(28,26,22,0.24)';
   let lines = wrapWords(post.title, 30); let size = 56, lead = 68;
   if (lines.length > 3) { lines = wrapWords(post.title, 38); size = 46; lead = 56; }
-  lines = lines.slice(0, 4);
+  // A title too long for four lines at the smaller size is set smaller again, so that it is never cut off (2026-12-16).
+  if (lines.length > 4) { lines = wrapWords(post.title, 50); size = 36; lead = 46; }
+  lines = lines.slice(0, 5);
   const kicker = `NEWS · ${longDate(post.date).toUpperCase()} · ${(KIND_LABEL[post.kind] || post.kind).toUpperCase()}`;
   const numbersText = post.before && post.after ? `${post.before} to ${post.after}` : (post.after || '');
   const numbers = wrapWords(numbersText, 74).slice(0, 2);
