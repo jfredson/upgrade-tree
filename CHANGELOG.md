@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.
 
+## 2026-12-28
+
+- **A look back at 2026 and ahead to 2027, in the news.** The post sets out what happened this year to the changes I follow, what I found after the site opened in October, and dated events in 2027 that could move a stage or the count. It needed a new kind of news post, "the year in review": one a year, and every upgrade or claim it names must show a dated change in that year, so it cannot announce what the record does not show. No stage, count or record changed.
+
 ## 2026-12-13
 
 - **The home and About pages say more carefully what the count can and cannot tell you.** They used to say that whether people are keeping up with machines by joining with them "is a question with an answer, and the answer is a list". A count of how far each upgrade has got cannot settle that, so the pages now say what the site does: it keeps count of what has actually been done to people, beside what has been said, so that the talk can be checked against the record. The About page now also says that the upgrades are chosen examples, so the count can move because the list grew as well as because something happened; that an upgrade's own test of what would count decides when it asks for more than the usual stage (the rule already applied to the treatment that partly resets cells, decided on 9 November 2026); and what the site does not do: take a side on whether changing ourselves is good, score the people quoted, or recommend anything. The paragraph that listed a weekly reading as not yet here now describes the reading, which has run every week since October. No count, stage, test or address changed.
