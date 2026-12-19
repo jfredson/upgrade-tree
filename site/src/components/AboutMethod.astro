@@ -1,7 +1,7 @@
 ---
 // The method, moved here from pages/method.astro on 2026-10-21 when the top bar was simplified
 // (tracker pattern rule 4.21, ruled by John that day). The text is unchanged; it is the first part of /about/.
-import { tree } from '../lib/tree';
+import { tree, REPO } from '../lib/tree';
 ---
 
   <section class="hero about-part" id="method">
@@ -50,7 +50,7 @@ import { tree } from '../lib/tree';
       </li>
       <li>
         <strong>There are no odds.</strong> The sister project, The Belt Equation, gives every event
-        a probability. This one does not, by a ruling of 16 October 2026: a stage, a date and a record
+        a probability. This one does not, by a ruling of October 16th, 2026: a stage, a date and a record
         say what has happened, and this project does not guess about what will.
       </li>
       <li>
@@ -109,6 +109,13 @@ import { tree } from '../lib/tree';
     <p>
       Every week the news is read against every upgrade's test, so that a stage change is caught
       within days. Each week's record is on <a href="/reading/">this week's reading</a>.
+    </p>
+    <p>
+      For a reader who wants to check the working: the full rules for an entry are in
+      <a href={`${REPO}/blob/main/docs/upgrade-schema.md`} rel="noopener">the record layout</a>, the weekly
+      reading follows <a href={`${REPO}/blob/main/docs/weekly-reading.md`} rel="noopener">its written procedure</a>,
+      and the record and the code that builds this site are in
+      <a href={REPO} rel="noopener">the project's public repository</a>.
     </p>
   </section>
 

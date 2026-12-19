@@ -2,7 +2,7 @@
 // The story so far, moved here from pages/story.astro on 2026-10-21 when the top bar was simplified
 // (tracker pattern rule 4.21, ruled by John that day). The text is unchanged; it is the second part of /about/.
 // The story so far: the changelog, rendered day by day from CHANGELOG.md (scripts/export.py).
-import { changelog, longDate, REPO } from '../lib/tree';
+import { changelog, longDate, changelogProse } from '../lib/tree';
 import { datedPosts, postPath } from '../lib/news';
 import MarkdownIt from 'markdown-it';
 // The changelog is written in Markdown (bold, code, links). Until 2026-11-14 its lines were
@@ -18,7 +18,7 @@ const postsFor = (date: string) => newsPosts.filter((p) => p.data.date === date)
     <p class="eyebrow">The story so far</p>
     <h2 class="about-h">Every change, dated</h2>
     <p class="lede">
-      {changelog.intro || 'Newest first. Each day lists what changed in the record, the rules, or the site.'}
+      Newest first. Each day lists what changed in the record, the rules, or the site.
     </p>
   </section>
 
@@ -28,14 +28,11 @@ const postsFor = (date: string) => newsPosts.filter((p) => p.data.date === date)
         <li id={d.date}>
           <h2><a href={`#${d.date}`} class="u-link-reset" style="color: inherit;">{longDate(d.date)}</a></h2>
           <ul>
-            {d.items.map((item) => <li set:html={inline(item)} />)}
+            {d.items.map((item) => <li set:html={inline(changelogProse(item))} />)}
             {postsFor(d.date).map((p) => <li class="in-the-news-line">In the news: <a href={postPath(p)}>{p.data.title}</a>.</li>)}
           </ul>
         </li>
       ))}
     </ul>
-    <p class="dim" style="font-size: 14px; margin-top: 24px;">
-      This page is the repository's changelog as written: <a href={`${REPO}/blob/main/CHANGELOG.md`} rel="noopener">CHANGELOG.md</a>.
-    </p>
   </section>
 

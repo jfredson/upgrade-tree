@@ -3,10 +3,10 @@
 // approved 2026-10-21 in place of the card grid; copied from Outrunning Ageing's
 // components/ReadingEntries.astro). Each entry is one row when closed: the upgrade, its verdict
 // badge, and the first sentence of what was found. Opening it shows the rest of the note, anything
-// left for me and how it was ruled, the searches and the sources. "Nothing new" entries start
+// left for me and how it was ruled, and the sources. "Nothing new" entries start
 // closed; every other verdict starts open. A native <details>, so it needs no JavaScript and works
 // with a keyboard and a screen reader. The latest reading and the earlier ones both use it.
-import { tree, longDate } from '../lib/tree';
+import { tree, longDate, proseDates, hostOf } from '../lib/tree';
 import { datedPosts, postPath } from '../lib/news';
 import { verdictLabel, splitFirstSentence, opensByDefault, type Reading } from '../lib/readings';
 
@@ -20,17 +20,46 @@ const groups = tree.branches
   .map((b) => ({ key: b.key, name: b.name, path: b.path, items: reading.items.filter((i) => i.branch === b.key) }))
   .filter((g) => g.items.length > 0);
 const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+// Most "Nothing new" notes open with the same sentence, "Nothing dated <from> to <to> turned up in
+// the search results." Said once above the list instead of on every row (2026-12-19); each row then
+// opens on what came nearest. Only the window most of the reading's notes share is lifted out, so
+// a note with a window of its own keeps its sentence.
+const WINDOW = /^Nothing dated (\d{4}-\d{2}-\d{2}) to (\d{4}-\d{2}-\d{2}) turned up(?: in the search results)?\.\s*/;
+const windowOf = (found: string) => {
+  const m = WINDOW.exec(found.trim());
+  return m ? `${m[1]}|${m[2]}` : null;
+};
+const windowCounts = new Map<string, number>();
+for (const i of reading.items) {
+  const w = i.verdict === 'quiet' ? windowOf(i.found) : null;
+  if (w) windowCounts.set(w, (windowCounts.get(w) ?? 0) + 1);
+}
+const shared = [...windowCounts.entries()].sort((a, b) => b[1] - a[1])[0];
+const sharedWindow = shared && shared[1] >= 2 ? shared[0] : null;
+const [windowFrom, windowTo] = sharedWindow ? sharedWindow.split('|') : ['', ''];
+const noteFor = (item: (typeof reading.items)[number]) =>
+  item.verdict === 'quiet' && sharedWindow && windowOf(item.found) === sharedWindow
+    ? item.found.trim().replace(WINDOW, '')
+    : item.found;
 ---
+
+{sharedWindow && (
+  <p class="reading-tally">
+    For each upgrade marked Nothing new, nothing dated {longDate(windowFrom)} to {longDate(windowTo)} turned up in
+    the search results; its line says what came nearest.
+  </p>
+)}
 
 {groups.map((g) => (
   <div class="link-group">
     <div class="link-head">
-      <h3><span class="dim">Branch: </span><a href={g.path}>{g.name}</a></h3>
+      <h3><a href={g.path}>{g.name}</a></h3>
       <span class="dim">{plural(g.items.length, 'upgrade', 'upgrades')} read</span>
     </div>
     <div class="reading-rows">
       {g.items.map((item) => {
-        const { line, rest } = splitFirstSentence(item.found);
+        const { line, rest } = splitFirstSentence(proseDates(noteFor(item)));
         const post = item.picked_up ? postFor(item.upgrade) : null;
         return (
           <details class={`reading-row v-${item.verdict}`} id={`${reading.date}-${item.upgrade}`} open={opensByDefault(item)}>
@@ -48,16 +77,14 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
                 <p class="card-move"><strong>{item.moved_from_label}</strong> to <strong>{item.moved_to_label}</strong></p>
               )}
               {rest && <p class="card-found">{rest}</p>}
-              {item.for_john && <p class="card-john"><strong>For me:</strong>{' '}{item.for_john}</p>}
+              {item.for_john && <p class="card-john"><strong>For me:</strong>{' '}{proseDates(item.for_john)}</p>}
               {item.picked_up && <p class="card-john dim">Taken off my list on {longDate(item.picked_up.on)}, by {item.picked_up.how}.</p>}
               {post && <p class="card-john">In the news: <a href={postPath(post)}>{post.data.title}</a>.</p>}
-              <div class="row-searches">
-                <p>{plural(item.queries.length, 'search', 'searches')}{item.sources.length > 0 ? `, ${plural(item.sources.length, 'source', 'sources')}` : ''}:</p>
-                <ul>
-                  {item.queries.map((q) => <li>{q}</li>)}
-                  {item.sources.map((s) => <li><a href={s} rel="noopener nofollow">{s}</a></li>)}
-                </ul>
-              </div>
+              {item.sources.length > 0 && (
+                <p class="row-link dim">Sources: {item.sources.map((s, i) => (
+                  <>{i > 0 ? ', ' : ''}<a href={s} rel="noopener nofollow">{hostOf(s)}</a></>
+                ))}</p>
+              )}
               <p class="row-link"><a href={item.path}>Go to the upgrade's page</a></p>
             </div>
           </details>

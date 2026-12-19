@@ -13,9 +13,9 @@
 // (components/ReadingEntries.astro), with the counts under the heading, as John approved.
 import Base from '../layouts/Base.astro';
 import ReadingEntries from '../components/ReadingEntries.astro';
-import { longDate } from '../lib/tree';
+import { longDate, proseDates } from '../lib/tree';
 import {
-  readings, latestReading, verdictLabel, verdictMeaning, scopeLabel, readingSummary, plainCount, ranAtLabel,
+  readings, latestReading, verdictLabel, verdictMeaning, scopeLabel, readingSummary, plainCount,
   readingCountLine, type Verdict,
 } from '../lib/readings';
 
@@ -24,7 +24,7 @@ const older = readings.readings.slice(1);
 const waiting = readings.waiting_on_john;
 
 const description = latestReading
-  ? `The Upgrade Tree's weekly reading: ${readingSummary(latestReading)} on ${longDate(latestReading.date)}. Every upgrade checked, what was searched, what was found, and the verdict.`
+  ? `The Upgrade Tree's weekly reading: ${readingSummary(latestReading)} on ${longDate(latestReading.date)}. Every upgrade checked, what was found, and the verdict.`
   : "The Upgrade Tree's weekly reading of the upgrades against the news. The first reading has not run yet.";
 ---
 
@@ -35,15 +35,14 @@ const description = latestReading
     {latestReading && <p class="reading-count-line">Latest reading, <a href="#latest">{longDate(latestReading.date)}</a>: {readingCountLine(latestReading)}</p>}
     <p class="lede">
       Each upgrade on the tree carries a test that says exactly what would count as a person having it, and a
-      line saying what kind of public record settles that. Once a week a fresh session searches for what the
-      world did against each of those tests and writes down what it found, whether or not anything moved.
+      line saying what kind of public record settles that. Once a week the news is searched against each of those
+      tests, and what turned up is written down here, whether or not anything moved.
     </p>
     <p class="dim" style="font-size: 14px;">
       The reading may move an upgrade up one stage when a record of the kind the upgrade itself names shows the
       next stage reached. It may not move a stage on press coverage alone, change a test, or clear a claim still
-      to be checked; anything like that it leaves for me and says so. Each record is a file in the repository,
-      written once and never edited; the site refuses to build if one of them does not add up. The procedure is
-      in the repository at <code>docs/weekly-reading.md</code>.
+      to be checked; anything like that waits for me, and the reading says so. Each week's record is kept as it
+      was written and never edited afterward.
     </p>
   </section>
 
@@ -80,10 +79,7 @@ const description = latestReading
         <div class="scan-facts">
           <p class="scan-line">{readingSummary(latestReading)}.</p>
           <p class="dim scan-meta">
-            {latestReading.searches} searches across {latestReading.upgrades_read} upgrade{latestReading.upgrades_read === 1 ? '' : 's'},
-            read against the record as it stood that day (<a href={`https://github.com/jfredson/upgrade-tree/tree/${latestReading.commit_before}`} rel="noopener">this version</a>),
-            {latestReading.by === 'hand' ? ' done by hand in a working session' : ' by the scheduled task'}. The run finished {ranAtLabel(latestReading)}.
-            The record is <code>data/readings/{latestReading.file}</code>.
+            {latestReading.searches} searches across {latestReading.upgrades_read} upgrade{latestReading.upgrades_read === 1 ? '' : 's'}.
           </p>
         </div>
         <div class="verdict-counts">
@@ -98,22 +94,21 @@ const description = latestReading
           <h3>Waiting on me</h3>
           <p class="dim">
             {plainCount(waiting.length)} thing{waiting.length === 1 ? '' : 's'} the reading found and was not allowed to act on by
-            itself. Each stays on this list until a later reading checks that upgrade again, or a change to the
-            entry names this reading.
+            itself. Each stays on this list until a later reading checks that upgrade again, or I settle it.
           </p>
           <ul class="waiting-list">
             {waiting.map((w) => (
               <li>
                 <a href={w.path}>{w.upgrade_name}</a>
                 <span class="dim"> · {w.branch_name} · flagged {longDate(w.reading_date)}{w.test ? ', in the test record' : ''}</span>
-                <p>{w.for_john}</p>
+                <p>{proseDates(w.for_john)}</p>
               </li>
             ))}
           </ul>
         </div>
       )}
 
-      <p class="reading-tally">Entries with nothing new are closed; open one to see its full note, its searches and its sources.</p>
+      <p class="reading-tally">Entries with nothing new are closed; open one to see its full note and its sources.</p>
 
       <ReadingEntries reading={latestReading} />
 

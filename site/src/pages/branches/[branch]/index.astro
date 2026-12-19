@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import StageBadge from '../../../components/StageBadge.astro';
 import BandwidthChart from '../../../components/BandwidthChart.astro';
-import { tree, bandwidth, longDate, hostOf, REPO, type Branch } from '../../../lib/tree';
+import { tree, bandwidth, longDate, proseDates, hostOf, type Branch } from '../../../lib/tree';
 
 export function getStaticPaths() {
   return tree.branches.map((b) => ({ params: { branch: b.key }, props: { branch: b } }));
@@ -65,7 +65,7 @@ const years = bandwidth.counts.first_date && bandwidth.counts.last_date ? `${ban
               {u.example && <span class="stage-badge example">example entry</span>}
               {u.status === 'withdrawn' && <span class="chip no">withdrawn</span>}
             </span>
-            <p class="udesc">{u.description}</p>
+            <p class="udesc">{proseDates(u.description)}</p>
           </li>
         ))}
       </ul>
@@ -133,14 +133,14 @@ const years = bandwidth.counts.first_date && bandwidth.counts.last_date ? `${ban
               <span class="bw-value">{p.no_figure ? 'no rate stated' : `${fmt(p.value)} ${p.unit}`}</span>
               <span class={`chip ${p.peer_reviewed ? '' : 'no'}`}>{p.peer_reviewed ? 'peer-reviewed paper' : "the maker's own release"}</span>
             </p>
-            <p class="bw-what">{p.what}</p>
+            <p class="bw-what">{proseDates(p.what)}</p>
             <p class="bw-meta">
               <span><span class="k">Who</span> {p.who}</span>
-              <span><span class="k">In whom</span> {p.in_whom}</span>
-              <span><span class="k">Repeated</span> {p.repeated}</span>
-              <span><span class="k">Source</span> <a href={p.source} rel="noopener">{hostOf(p.source)}</a>{p.source_note && <>. {p.source_note}</>}</span>
+              <span><span class="k">In whom</span> {proseDates(p.in_whom)}</span>
+              <span><span class="k">Repeated</span> {proseDates(p.repeated)}</span>
+              <span><span class="k">Source</span> <a href={p.source} rel="noopener">{hostOf(p.source)}</a>{p.source_note && <>. {proseDates(p.source_note)}</>}</span>
               {p.upgrade && <span><span class="k">Belongs with</span> <a href={p.upgrade.path}>{p.upgrade.name}</a></span>}
-              {p.note && <span><span class="k">Note</span> {p.note}</span>}
+              {p.note && <span><span class="k">Note</span> {proseDates(p.note)}</span>}
               {p.verify.length > 0 && <span><span class="k">Still to check</span> {p.verify.join(' ')}</span>}
             </p>
           </li>
@@ -151,14 +151,12 @@ const years = bandwidth.counts.first_date && bandwidth.counts.last_date ? `${ban
       <ul class="bw-baselines">
         {bandwidth.measures.flatMap((m) => m.baselines).map((b) => (
           <li>
-            <strong>{b.label}: {b.value} {b.unit}.</strong> {b.who} <a href={b.source} rel="noopener">{hostOf(b.source)}</a>{b.source_note && <>. {b.source_note}</>}
+            <strong>{b.label}: {b.value} {b.unit}.</strong> {b.who} <a href={b.source} rel="noopener">{hostOf(b.source)}</a>{b.source_note && <>. {proseDates(b.source_note)}</>}
           </li>
         ))}
       </ul>
       <p class="dim" style="font-size: 14px;">
-        The series is <a href={`${REPO}/blob/main/data/bandwidth.toml`} rel="noopener">data/bandwidth.toml</a> in the
-        public repository, and the rules for a point are in its layout document there. A figure missing or misread:
-        <a href="/disagree/">say so</a>.
+        A figure missing or misread? <a href="/disagree/">Say so</a>.
       </p>
     </section>
   )}
