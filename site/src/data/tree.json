@@ -1,6 +1,6 @@
 {
   "exported_on": "2026-12-19",
-  "commit": "d8de6ef",
+  "commit": "2f421cc",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -1870,7 +1870,7 @@
       "branch_name": "Memory and thinking",
       "path": "/branches/mind/mind-ai-assistant-used-daily-by-most-adults-in-a-country/",
       "description": "The soft version of merging with machines: no surgery, no implant, only a habit. A person who asks an AI assistant questions through the day, drafts with it, remembers through it and checks their thinking against it is working in partnership with a machine, whatever they call it. Hundreds of millions of people now use such assistants every week. Whether most adults in any country use one every day is a question a survey can answer, and that is the bar this entry watches.",
-      "resolution": "For one person: they use a general-purpose AI assistant (a chatbot or voice assistant that answers questions in ordinary language) on most days. For the leaf as named: a nationally representative survey of adults by a named polling organization, research institute or national statistics office finds that more than half of a country's adults use such an assistant on a typical day. Figures from the makers count for the rung's \"many people\", not for this bar.",
+      "resolution": "For one person: they use a general-purpose AI assistant (a chatbot or voice assistant that answers questions in ordinary language) on most days. For the upgrade as named: a nationally representative survey of adults by a named polling organization, research institute or national statistics office finds that more than half of a country's adults use such an assistant on a typical day. Figures from the makers count for the rung's \"many people\", not for this bar.",
       "source": "Nationally representative surveys: Pew Research Center, the Reuters Institute Digital News Report, national statistics offices; the makers' own user counts only as a floor",
       "horizon": "leaf",
       "horizon_label": "Could move a stage within 1 to 5 years",
@@ -1886,7 +1886,15 @@
       "long_shot": false,
       "mechanism": null,
       "breaking_point": null,
-      "revisions": [],
+      "revisions": [
+        {
+          "date": "2026-12-19",
+          "field": "resolution",
+          "old": "For the leaf as named",
+          "new": "For the upgrade as named",
+          "why": "Wording only: the site now calls each entry an upgrade rather than a leaf. The test, its bar and the stage are unchanged."
+        }
+      ],
       "verify": [],
       "watch": [],
       "sibling": null,
