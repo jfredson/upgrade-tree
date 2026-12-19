@@ -4,7 +4,7 @@
 // (tracker pattern, rule 6.4, ruled by John 2026-10-16). Every claim comes from data/claims/
 // through scripts/export.py; the delivery column comes from tree.json and bandwidth.json.
 import Base from '../layouts/Base.astro';
-import { tree, claims, bandwidth, longDate, hostOf, REPO } from '../lib/tree';
+import { tree, claims, bandwidth, longDate, proseDates, hostOf } from '../lib/tree';
 
 const c = tree.counts;
 const k = claims.counts;
@@ -15,6 +15,8 @@ const text = bandwidth.measures.find((m) => m.key === 'text');
 const speech = text?.baselines.find((b) => b.id === 'speech-in-conversation');
 const textBest = text?.best ? text.points.find((p) => p.id === text.best!.id) : null;
 const plural = c.first_human_or_beyond === 1;
+// A claim dated to the day is written the way the rest of the site writes a date; a month or a year alone keeps its label.
+const whenLabel = (cl: (typeof list)[number]) => (/^\d{4}-\d{2}-\d{2}$/.test(cl.when) ? longDate(cl.when) : cl.when_label);
 ---
 
 <Base title="The claims · The Upgrade Tree" description="What people have said about humans merging with machines, each on a dated occasion with the recording or text it can be checked against, set beside what the seven branches of The Upgrade Tree have actually reached.">
@@ -55,13 +57,13 @@ const plural = c.first_human_or_beyond === 1;
           <li id={cl.id} class={`claim ${cl.status} ${cl.critic ? 'critic' : ''}`}>
             <header class="claim-head">
               <p class="claim-when">
-                <a href={`#${cl.id}`}>{cl.when_label}</a>
+                <a href={`#${cl.id}`}>{whenLabel(cl)}</a>
                 {cl.released_on && <span class="dim"> · published {longDate(cl.released_on)}</span>}
               </p>
               <p class="claim-who">
                 <strong>{cl.speaker}</strong>{cl.role && <span class="dim">, {cl.role}</span>}
               </p>
-              <p class="claim-where">{cl.occasion}</p>
+              <p class="claim-where">{proseDates(cl.occasion)}</p>
               <p class="chips">
                 {cl.critic && <span class="chip accent">a critic's entry</span>}
                 {cl.status === 'unsourced' && <span class="chip no">unsourced: coverage only</span>}
@@ -82,22 +84,22 @@ const plural = c.first_human_or_beyond === 1;
               </p>
             )}
 
-            <p class="claim-text"><strong>{cl.status === 'sourced' ? 'What was claimed.' : 'What was reported.'}</strong> {cl.claimed}</p>
-            {cl.not_in_source && <p class="claim-text"><strong>Not in the source.</strong> {cl.not_in_source}</p>}
+            <p class="claim-text"><strong>{cl.status === 'sourced' ? 'What was claimed.' : 'What was reported.'}</strong> {proseDates(cl.claimed)}</p>
+            {cl.not_in_source && <p class="claim-text"><strong>Not in the source.</strong> {proseDates(cl.not_in_source)}</p>}
 
             <p class="claim-source">
               <strong>Where to check.</strong>{' '}
               <a href={cl.source_url} rel="noopener">{hostOf(cl.source_url)}</a>{cl.source_locator && <>, {cl.source_locator}</>}.{' '}
-              <span class="dim">How the words were checked: {cl.checked_how}</span>
+              <span class="dim">How the words were checked: {proseDates(cl.checked_how)}</span>
             </p>
-            {cl.ruling && <p class="claim-ruling">{cl.ruling}</p>}
+            {cl.ruling && <p class="claim-ruling">{proseDates(cl.ruling)}</p>}
 
             {cl.paraphrase && (
               <div class="claim-para">
                 <p><strong>{cl.paraphrase.primary_found ? 'A version that circulates.' : 'A version that circulates, with no primary source found.'}</strong></p>
-                <p><span class="k">Repeated as</span> {cl.paraphrase.repeated}</p>
-                <p><span class="k">Seen</span> {cl.paraphrase.seen}</p>
-                <p><span class="k">What differs</span> {cl.paraphrase.differs}</p>
+                <p><span class="k">Repeated as</span> {proseDates(cl.paraphrase.repeated)}</p>
+                <p><span class="k">Seen</span> {proseDates(cl.paraphrase.seen)}</p>
+                <p><span class="k">What differs</span> {proseDates(cl.paraphrase.differs)}</p>
               </div>
             )}
 
@@ -107,23 +109,22 @@ const plural = c.first_human_or_beyond === 1;
                 {cl.bears_on.map((b, i) => (
                   <><a href={b.path} class={b.kind === 'upgrade' ? 'bears-upgrade' : 'bears-branch'}>{b.name}</a>{i < cl.bears_on.length - 1 ? '; ' : ''}</>
                 ))}
-                {cl.bears_on_note && <span class="dim"> ({cl.bears_on_note})</span>}
+                {cl.bears_on_note && <span class="dim"> ({proseDates(cl.bears_on_note)})</span>}
               </p>
             )}
 
             <details class="claim-more">
               <summary>The source in full, the coverage, and the notes</summary>
-              <p><span class="k">Primary source</span> {cl.source}</p>
-              {cl.when_note && <p><span class="k">On the date</span> {cl.when_note}</p>}
+              <p><span class="k">Primary source</span> {proseDates(cl.source)}</p>
+              {cl.when_note && <p><span class="k">On the date</span> {proseDates(cl.when_note)}</p>}
               {cl.coverage.length > 0 && (
-                <p><span class="k">Coverage</span> {cl.coverage.join(' ')}</p>
+                <p><span class="k">Coverage</span> {proseDates(cl.coverage.join(' '))}</p>
               )}
-              {cl.why_here && <p><span class="k">Why it is here</span> {cl.why_here}</p>}
-              {cl.notes && <p><span class="k">Notes</span> {cl.notes}</p>}
+              {cl.why_here && <p><span class="k">Why it is here</span> {proseDates(cl.why_here)}</p>}
+              {cl.notes && <p><span class="k">Notes</span> {proseDates(cl.notes)}</p>}
               {cl.verify.length > 0 && (
-                <p><span class="k">Still to check</span> {cl.verify.join(' ')}</p>
+                <p><span class="k">Still to check</span> {proseDates(cl.verify.join(' '))}</p>
               )}
-              <p class="dim">This entry is <a href={`${REPO}/blob/main/${cl.file}`} rel="noopener">{cl.file}</a> in the public repository.</p>
             </details>
           </li>
         ))}
@@ -168,18 +169,18 @@ const plural = c.first_human_or_beyond === 1;
     <h2>Looked for and not found</h2>
     {claims.not_entered.checked.map((x) => (
       <p>
-        <strong>{x.who}</strong>{x.role && <>, {x.role}</>}. {x.result} What was checked: {x.checked}
+        <strong>{x.who}</strong>{x.role && <>, {x.role}</>}. {proseDates(x.result)} What was checked: {proseDates(x.checked)}
       </p>
     ))}
 
     <h2>Noted, not yet checked</h2>
     <p class="dim" style="font-size: 15px;">Occasions that may belong on this page once the recording or text has been reached. Nothing here is a claim yet.</p>
     <ul class="to-add">
-      {claims.not_entered.to_add.map((x) => <li>{x.lead} <span class="dim">{x.status}</span></li>)}
+      {claims.not_entered.to_add.map((x) => <li>{proseDates(x.lead)} <span class="dim">{proseDates(x.status)}</span></li>)}
     </ul>
 
     <p class="dim" style="font-size: 14px; margin-top: 24px;">
-      The record itself is one file per claim in <a href={`${REPO}/tree/main/data/claims`} rel="noopener">data/claims</a> in the public repository; the rules are in <a href="/about/#method">how the numbers are worked out</a>.
+      The rules for entering a claim are in <a href="/about/#method">how the numbers are worked out</a>.
     </p>
   </section>
 </Base>
