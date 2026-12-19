@@ -1,6 +1,6 @@
 {
-  "computed_on": "2026-12-16",
-  "commit": "1838371",
+  "computed_on": "2026-12-19",
+  "commit": "44981ae",
   "last_reading": "2026-12-12",
   "method": {
     "document": "docs/upgrade-schema.md",
@@ -80,7 +80,7 @@
     "branches": 7,
     "upgrades": 35,
     "long_shots": 2,
-    "claims": 30,
+    "claims": 31,
     "readings": 10,
     "waiting_on_john": 0,
     "siblings": 5

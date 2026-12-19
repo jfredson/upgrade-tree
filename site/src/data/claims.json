@@ -1,5 +1,5 @@
 {
-  "exported_on": "2026-12-16",
+  "exported_on": "2026-12-19",
   "claims": [
     {
       "id": "2000-02-01-warwick-wired-cyborg-essay",
@@ -1607,6 +1607,61 @@
       "file": "data/claims/2026-10-16-neuralink-company-website.toml"
     },
     {
+      "id": "2026-10-17-chhabra-x-what-if-ai-could-read-your-mind",
+      "speaker": "Rahul Chhabra",
+      "role": "Co-founder and chief executive of Sabi, which is building a cap of scalp sensors that reads the brain's electrical activity",
+      "critic": false,
+      "when": "2026-10-17",
+      "when_label": "17 October 2026",
+      "when_note": "The article's own time is 16:01 universal time on 2026-10-17, which is 09:01 Pacific the same day.",
+      "released_on": null,
+      "occasion": "Article on X, \"What if AI could read your mind?\"",
+      "status": "sourced",
+      "ruling": null,
+      "source": "The article at x.com/rahulchhabra07/status/2111487689975587084, dated 2026-10-17 (16:01 universal time by the post's own data), published on X as a long-form article under his own account. Read in full on 2026-12-19 through a public mirror of X's post data (api.fxtwitter.com/rahulchhabra07/status/2111487689975587084), which returns the article's title, its full text, its time and its author; the page on x.com itself was not opened, because no session of this project can open x.com. The 2026-10-30 Musk entries in this log were read the same way.",
+      "source_url": "https://x.com/rahulchhabra07/status/2111487689975587084",
+      "source_locator": null,
+      "checked_how": "Read on 2026-12-19 from a public mirror of X's own data for the post (api.fxtwitter.com), which gave the article's text word for word, its title, the time 2026-10-17 16:01 universal time and the author's account, rahulchhabra07.",
+      "captions_url": null,
+      "transcript_check": null,
+      "also_checked": [],
+      "words": "Building for a Brain-AI Interface lets us merge rapidly growing machine intelligence with biological intelligence",
+      "words_locator": "the article's thirteenth paragraph, the last sentence",
+      "claimed": "That devices worn on the head, like the cap Sabi is building, will let people direct AI models and AI agents by thought, without typing or speaking, and that brain signals can reveal a person's intentions, taste and preferences and predict their next actions. As evidence of the last, it says Sabi has trained a typing model that can help predict the next three to four keystrokes a user is going to type, and that once such models scale up, AI agents could take actions for a user, on screen and in the physical world, before the user has consciously thought of those actions. It calls all of these capabilities ambitious and says they will inevitably reach ordinary consumers as the devices become more wearable and reliable, with the caveat that none of it works unless neural data stays encrypted and private. Its larger argument is the merger one: a brain-AI interface merges machine with biological intelligence, and keeping human and machine minds closely coupled gives humanity \"a shot at long-term alignment\" of AI. No date, no figure for any capability, and no study are given.",
+      "not_in_source": "No measured result for the keystroke prediction (no accuracy, no number of users, no paper). No timeframe for any capability. Nothing about the AI making decisions for a person, running all day, or every human having one.",
+      "bears_on": [
+        {
+          "kind": "branch",
+          "key": "link",
+          "name": "The link to machines",
+          "path": "/branches/link/"
+        },
+        {
+          "kind": "upgrade",
+          "key": "link-scalp-headset-controls-a-device-without-surgery",
+          "name": "A headset worn on the scalp controls a device without surgery",
+          "path": "/branches/link/link-scalp-headset-controls-a-device-without-surgery/",
+          "branch": "link",
+          "stage_label": "In wide use"
+        }
+      ],
+      "bears_on_note": "The headset on the scalp is the only link to a machine on the link branch that anyone can buy, and Sabi's cap is a new attempt at it, with far more sensors than earlier headsets, according to the company. What would settle the article's concrete capability, AI acting on a prediction of what a person is about to do, is a measured result from a device worn on the head, published so that others can check it. The merger idea itself is the kind of claim this log keeps, and nothing on the tree can confirm or refute it.",
+      "coverage": [
+        "Forbes, 2026-10-09, on the company's funding round, reports Chhabra saying people will think of what they want their personal AI agents to do; not opened (the site refused automated reading), read only in a Chinese translation on 36Kr, 2026-10-26.",
+        "Wired, 2026-04-16, reports the company aiming at an initial typing speed of about 30 words a minute."
+      ],
+      "paraphrase": {
+        "repeated": "Sabi's chief executive said that every human will eventually have a personal AI that learns from your brain and makes decisions for you 24/7, and that if it predicts your choices perfectly, it is no longer clear who is deciding.",
+        "seen": "Shown to John on 2026-12-19, quoted in a post in an online discussion forum about consciousness; the question at its end reads as the poster's own.",
+        "differs": "The article says brain signals could let AI learn a person's preferences and act before they consciously decide, once models scale up. It does not say every human will have one, that it makes decisions for people, or that it runs around the clock, and it raises no question of who is deciding.",
+        "primary_found": false
+      },
+      "why_here": "A chief executive building a device in his own words, with a named product and a stated mechanism, arguing for the merger of human and machine intelligence; and a version of it was circulating in words he did not use.",
+      "notes": "The news post of 2026-12-19 (site/src/content/news/) quotes the article beside what Sabi has shown so far; the log keeps one phrase, as its rule says.",
+      "verify": [],
+      "file": "data/claims/2026-10-17-chhabra-x-what-if-ai-could-read-your-mind.toml"
+    },
+    {
       "id": "2026-10-30-musk-x-blindsight-ready",
       "speaker": "Elon Musk",
       "role": "Owner and co-founder of Neuralink",
@@ -1774,13 +1829,13 @@
     ]
   },
   "counts": {
-    "claims": 30,
-    "sourced": 26,
+    "claims": 31,
+    "sourced": 27,
     "unsourced": 4,
     "critics": 7,
-    "speakers": 14,
-    "paraphrases": 12,
-    "no_primary_found": 3,
+    "speakers": 15,
+    "paraphrases": 13,
+    "no_primary_found": 4,
     "to_verify": 0,
     "first_when": "2000-02-01",
     "last_when": "2026-10-30"
