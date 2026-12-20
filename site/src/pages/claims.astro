@@ -173,12 +173,6 @@ const whenLabel = (cl: (typeof list)[number]) => (/^\d{4}-\d{2}-\d{2}$/.test(cl.
       </p>
     ))}
 
-    <h2>Noted, not yet checked</h2>
-    <p class="dim" style="font-size: 15px;">Occasions that may belong on this page once the recording or text has been reached. Nothing here is a claim yet.</p>
-    <ul class="to-add">
-      {claims.not_entered.to_add.map((x) => <li>{proseDates(x.lead)} <span class="dim">{proseDates(x.status)}</span></li>)}
-    </ul>
-
     <p class="dim" style="font-size: 14px; margin-top: 24px;">
       The rules for entering a claim are in <a href="/about/#method">how the numbers are worked out</a>.
     </p>

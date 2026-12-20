@@ -9,8 +9,8 @@ import { tree, REPO } from '../lib/tree';
     <h2 class="about-h">How the numbers are worked out</h2>
     <p class="lede">
       Every number on this site is a count of upgrades by stage, so this page is mostly about how
-      a stage is decided. The rules grow as the list does, and every change to them is dated on
-      <a href="#story">the story so far</a>.
+      a stage is decided. The rules grow as the list does, and every change to them is dated in the project's change log,
+      <a href={`${REPO}/blob/main/CHANGELOG.md`} rel="noopener">in the public repository</a>.
     </p>
   </section>
 
@@ -86,11 +86,10 @@ import { tree, REPO } from '../lib/tree';
 
     <h2>Who does what</h2>
     <p>
-      I rule on what goes on the tree and on every stage. Claude, an AI assistant,
-      drafts entries, proposes stages and checks records, and built this site. An entry written by
-      Claude from memory carries a list of the claims not yet checked against a source, shown on the
-      entry's page under "Still to check", and the entry is not treated as settled until that list is
-      empty.
+      I rule on what goes on the tree and on every stage. An AI assistant
+      drafts entries, proposes stages and checks records, and built this site. An entry that holds
+      a claim not yet checked against a source lists it on the entry's page under "Still to check",
+      and the entry is not treated as settled until that list is empty.
     </p>
 
     <h2>The claims and the second number</h2>

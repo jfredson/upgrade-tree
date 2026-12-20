@@ -17,6 +17,8 @@ STOPPED = [
     "which John opened by signing in with his own subscription",
     "the full article, which John downloaded through the library",
     "flagged for John",
+    "An entry written from memory carries a list of the claims not yet checked.",
+    "The transcript was made on this Mac.",
     "(John's ruling of the same day)",
 ]
 ALLOWED = [

@@ -2,7 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import StageBadge from '../../../components/StageBadge.astro';
 import { tree, branchByKey, stageByKey, statusLabel, longDate, proseDates, hostOf, issueUrl, type Upgrade, type StageKey } from '../../../lib/tree';
-import { readingsFor, verdictLabel } from '../../../lib/readings';
+import { readingsFor, verdictLabel, shownFound } from '../../../lib/readings';
 import { postsAbout, postPath } from '../../../lib/news';
 
 export function getStaticPaths() {
@@ -160,7 +160,7 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
                     {r.test && <span class="badge v-test">Test record</span>}
                   </summary>
                   <div class="check-body">
-                    <p>{proseDates(r.found)}</p>
+                    <p>{proseDates(shownFound(r.date, u.id, r.found))}</p>
                     {r.for_john && <p><strong>For me:</strong> {proseDates(r.for_john)}</p>}
                     {r.picked_up && <p class="dim">Taken off my list on {longDate(r.picked_up.on)}, by {r.picked_up.how}.</p>}
                     {r.sources.length > 0 && (
