@@ -178,3 +178,27 @@ export function readingCountLine(reading: Reading): string {
   }
   return parts.join(' · ');
 }
+
+// The first reading (2026-10-16) wrote, inside five upgrades' notes, where the record's own checking
+// of a claim then stood ("On the claim still to check ..."). Those were working notes about the
+// record, not news about the upgrade, and they had gone stale. A reading's record is never edited,
+// so the page hides that part instead (decided by a session on 2026-12-20, carrying out the question
+// John was asked on 2026-12-13; the record in data/readings/2026-10-16.toml keeps every word). Each
+// entry names the text the shown note ends before; the rest of the note is not printed.
+const HIDDEN_FROM: Record<string, string> = {
+  '2026-10-16|mood-psychedelic-therapy-approved-for-prescription': 'On the claim still to check',
+  '2026-10-16|inheritance-baby-born-with-donor-mitochondria': 'On the claim still to check',
+  '2026-10-16|inheritance-embryos-chosen-by-a-genetic-score-for-traits': 'On the claim still to check',
+  '2026-10-16|link-brain-implant-gives-a-person-touch-from-a-robotic-hand': 'On the claim still to check',
+  '2026-10-16|link-scalp-headset-controls-a-device-without-surgery': '; market reports give revenue',
+};
+
+/** The part of a reading's note the page shows: all of it, except for the five notes above. */
+export function shownFound(date: string, upgrade: string, found: string): string {
+  const cut = HIDDEN_FROM[`${date}|${upgrade}`];
+  if (!cut) return found;
+  const at = found.indexOf(cut);
+  if (at < 0) throw new Error(`readings: the hidden part of ${upgrade}'s note of ${date} was not found`);
+  const kept = found.slice(0, at).trim();
+  return /[.!?]$/.test(kept) ? kept : `${kept}.`;
+}

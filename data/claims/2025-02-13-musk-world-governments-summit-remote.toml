@@ -12,7 +12,7 @@ Governments Summit", Reuters channel, 2025-02-13, 35 min). The relevant passage 
 to 24:57."""
 source_url = "https://www.youtube.com/watch?v=eV396ioBs3g"
 source_locator = "about 22:26 to 24:57"
-checked_how = "Two automatic transcripts agree. On 2026-10-17 the quoted words were found in both YouTube's automatic captions (a machine-made track; searched across the whole file on 2026-10-16) and a transcription of the audio made by OpenAI's Whisper (model large-v3-turbo): the captions place them at 23:06 and Whisper at 23:05, inside the range given. An earlier pass the same day, over the whole recording, also agreed on the 99 percent remark and found none of the words listed as absent from the talk anywhere in it. No person has listened to the recording; the project's rule does not need one."
+checked_how = "Two automatic transcripts agree. On 2026-10-17 the quoted words were found in both YouTube's automatic captions (a machine-made track; searched across the whole file on 2026-10-16) and a second automatic transcript made from the audio: the captions place them at 23:06 and the second transcript at 23:05, inside the range given. An earlier pass the same day, over the whole recording, also agreed on the 99 percent remark and found none of the words listed as absent from the talk anywhere in it. No person has listened to the recording; the project's rule does not need one."
 words = "human intelligence I think will be dwarfed by machine intelligence"
 words_locator = "at 23:03 to 23:09"
 claimed = """

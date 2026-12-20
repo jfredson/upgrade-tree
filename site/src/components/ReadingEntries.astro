@@ -8,7 +8,7 @@
 // with a keyboard and a screen reader. The latest reading and the earlier ones both use it.
 import { tree, longDate, proseDates, hostOf } from '../lib/tree';
 import { datedPosts, postPath } from '../lib/news';
-import { verdictLabel, splitFirstSentence, opensByDefault, type Reading } from '../lib/readings';
+import { verdictLabel, splitFirstSentence, opensByDefault, shownFound, type Reading } from '../lib/readings';
 
 interface Props { reading: Reading }
 const { reading } = Astro.props;
@@ -38,10 +38,12 @@ for (const i of reading.items) {
 const shared = [...windowCounts.entries()].sort((a, b) => b[1] - a[1])[0];
 const sharedWindow = shared && shared[1] >= 2 ? shared[0] : null;
 const [windowFrom, windowTo] = sharedWindow ? sharedWindow.split('|') : ['', ''];
-const noteFor = (item: (typeof reading.items)[number]) =>
-  item.verdict === 'quiet' && sharedWindow && windowOf(item.found) === sharedWindow
-    ? item.found.trim().replace(WINDOW, '')
-    : item.found;
+const noteFor = (item: (typeof reading.items)[number]) => {
+  const found = shownFound(reading.date, item.upgrade, item.found);
+  return item.verdict === 'quiet' && sharedWindow && windowOf(found) === sharedWindow
+    ? found.trim().replace(WINDOW, '')
+    : found;
+};
 ---
 
 {sharedWindow && (
