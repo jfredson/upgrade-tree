@@ -1,6 +1,6 @@
 ---
 title: "The year in review: changing the human body with technology in 2026, and what to watch in 2027"
-date: 2026-12-28
+date: 2026-12-20
 kind: year-in-review
 summary: In 2026 the United States approved the first gene therapy for a kind of deafness children are born with, China approved a wireless brain implant that lets paralyzed people grasp by thought, and a woman went a year without dialysis on a kidney from a gene-edited pig. Here is the year on The Upgrade Tree, where I follow 35 ways of changing a human being with technology. Of the 35, 28 have now been tried in at least one living person, the same as when the site opened in October, and the post says why two upgrades moved up a stage without changing that number. Ahead are a United States decision on psilocybin therapy for depression and the first results of several trials.
 records: [senses-gene-therapy-restores-hearing-in-a-child-born-deaf, link-wireless-brain-implant-controls-a-computer, link-brain-implant-turns-intended-speech-into-text, lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive, lifespan-partially-resetting-cells-reverses-ageing-in-an-animal, link-scalp-headset-controls-a-device-without-surgery, mind-ai-assistant-used-daily-by-most-adults-in-a-country, 2026-10-30-musk-x-telepathy-bandwidth]

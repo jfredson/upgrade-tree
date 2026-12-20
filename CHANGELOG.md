@@ -2,7 +2,7 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. The Story page on the site renders this file.
 
-## 2026-12-28
+## 2026-12-20
 
 - **A look back at 2026 and ahead to 2027, in the news.** The post sets out what happened this year to the changes I follow, what I found after the site opened in October, and dated events in 2027 that could move a stage or the count. It needed a new kind of news post, "the year in review": one a year, and every upgrade or claim it names must show a dated change in that year, so it cannot announce what the record does not show. No stage, count or record changed.
 
