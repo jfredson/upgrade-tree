@@ -226,12 +226,86 @@ export const statusLabel: Record<Upgrade['status'], string> = {
   superseded: 'Replaced by another entry',
 };
 
-/** "16 October 2026" from "2026-10-16". */
-export function longDate(iso: string | null): string {
+// Dates written out for the pages: "October 16th, 2026" from "2026-10-16", the family's way of
+// writing a date in prose a stranger reads (month name, day with its ending, comma, year) and
+// the form The Belt Equation uses. Until 2026-12-19 this site wrote "16 October 2026". Formatted
+// from the date's own digits, so a date never shifts by a day with the machine's time zone. Data
+// files, ids and file names keep year-month-day; only what is read on a page is spelled out.
+const MONTHS = [
+  'January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December',
+];
+const ordinal = (d: number): string => {
+  const rem100 = d % 100;
+  if (rem100 >= 11 && rem100 <= 13) return `${d}th`;
+  switch (d % 10) {
+    case 1: return `${d}st`;
+    case 2: return `${d}nd`;
+    case 3: return `${d}rd`;
+    default: return `${d}th`;
+  }
+};
+
+export function longDate(iso: string | null | undefined): string {
   if (!iso) return '';
   const [y, m, d] = iso.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  if (!y || !m || !d || m < 1 || m > 12) return iso;
+  return `${MONTHS[m - 1]} ${ordinal(d)}, ${y}`;
 }
+
+// A pointer to one of the project's own files (docs/weekly-reading.md, data/link.toml, site/src/…) means
+// nothing to a reader and leads nowhere they can use. Added 2026-12-19, when the site was cleared
+// of the project's working notes (the same change as The Belt Equation's that day): a bracketed
+// pointer is dropped, and a sentence that rests on one is dropped whole. A web address that
+// happens to contain "data/" is not a pointer and is left alone. The files keep their pointers.
+const FILE_REF = /(?:(?<![\w/.:-])(?:docs|data|scripts|site|design|tools)\/[\w./-]*\w|(?<![\w/.:-])[\w-]+\.(?:md|toml|py)\b)/;
+export const withoutFileRefs = (text: string): string => {
+  if (!FILE_REF.test(text)) return text;
+  const unbracketed = text.replace(new RegExp(`\\s*\\([^()]*${FILE_REF.source}[^()]*\\)`, 'g'), '');
+  return unbracketed
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"“])/)
+    .filter((sentence) => !FILE_REF.test(sentence))
+    .join(' ')
+    .trim();
+};
+
+/**
+ * Prose from the record, as a reader should see it: pointers to the project's files dropped
+ * (above), and every year-month-day date spelled out, so "decided 2026-11-09" reads "decided
+ * November 9th, 2026". A date that is part of something else (a web address, a file name, an id)
+ * is left alone. Never used on quoted words, which stay exactly as the source has them.
+ */
+export const spellDates = (text: string | null | undefined): string => {
+  if (!text) return '';
+  return text.replace(
+    /(^|[^\w/.-])(\d{4}-\d{2}-\d{2})(?![\w/-]|\.[A-Za-z])/g,
+    (_m, before: string, iso: string) => before + longDate(iso),
+  );
+};
+// A record id in brackets, "(2026-10-17-chhabra-x-what-if-ai-could-read-your-mind)", is the project's
+// own label for a claim or a check; the sentence around it already names the thing in words.
+const BRACKETED_ID = /\s*\(`?\d{4}(?:-\d{2}){0,2}-[a-z][a-z0-9-]*`?\)/g;
+const withoutIds = (text: string): string => text.replace(BRACKETED_ID, '');
+export const proseDates = (text: string | null | undefined): string => spellDates(withoutIds(withoutFileRefs(text ?? '')));
+
+/**
+ * The changelog, which the About page shows as the story so far, is a dated record and keeps the
+ * words it was written with, so it is cleaned more gently than the record's notes (2026-12-19): a
+ * bracketed pointer to a project file and a "record at <file>" clause come off, a sentence whose
+ * only point is where a file sits ("The audit is docs/….md.") comes off, and the dates are spelled
+ * out. A sentence that says something more and mentions a file on the way keeps it.
+ */
+export const changelogProse = (text: string): string => {
+  const ref = `\`?${FILE_REF.source}\`?`;
+  const cleaned = text
+    .replace(new RegExp(`;\\s*record at\\s+${ref}`, 'g'), '')
+    .replace(new RegExp(`\\s*\\([^()]*${FILE_REF.source}[^()]*\\)`, 'g'), '')
+    .split(/(?<=[.!?](?:\*\*)?)\s+(?=[A-Z0-9"“*(])/)
+    .filter((sentence) => !new RegExp(`^[^.]{0,80}\\b(?:is|are|in)\\s+${ref}\\s*\\.$`).test(sentence.trim()))
+    .join(' ')
+    .trim();
+  return spellDates(withoutIds(cleaned));
+};
 
 export function hostOf(url: string): string {
   try {

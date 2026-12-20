@@ -9,8 +9,7 @@ import { tree, REPO } from '../lib/tree';
     <h2 class="about-h">How the numbers are worked out</h2>
     <p class="lede">
       Every number on this site is a count of upgrades by stage, so this page is mostly about how
-      a stage is decided. Short for now: the rules below are the ones in force on 16 October 2026;
-      they grow as the list does, and every change to them is dated in the project's change log,
+      a stage is decided. The rules grow as the list does, and every change to them is dated in the project's change log,
       <a href={`${REPO}/blob/main/CHANGELOG.md`} rel="noopener">in the public repository</a>.
     </p>
   </section>
@@ -37,7 +36,7 @@ import { tree, REPO } from '../lib/tree';
       than guessing.
     </p>
 
-    <h2>Three rules that surprise people</h2>
+    <h2>Four rules that surprise people</h2>
     <ul>
       <li>
         <strong>A stage never moves down.</strong> If a device is later withdrawn from sale, the entry
@@ -51,8 +50,16 @@ import { tree, REPO } from '../lib/tree';
       </li>
       <li>
         <strong>There are no odds.</strong> The sister project, The Belt Equation, gives every event
-        a probability. This one does not, by a ruling of 16 October 2026: a stage, a date and a record
+        a probability. This one does not, by a ruling of October 16th, 2026: a stage, a date and a record
         say what has happened, and this project does not guess about what will.
+      </li>
+      <li>
+        <strong>An upgrade's own test comes first.</strong> The five stages describe the usual case.
+        Where an upgrade's own test of what would count asks for more, the test decides. A treatment
+        that partly resets cells to reverse aging has been given to people, but its test asks for a
+        peer-reviewed report that a measured sign of aging was turned back, so it stays at
+        <a href="/branches/lifespan/lifespan-partially-resetting-cells-reverses-ageing-in-an-animal/">shown in animals</a>
+        until such a report appears. Being given a treatment does not show that it worked.
       </li>
     </ul>
 
@@ -62,10 +69,24 @@ import { tree, REPO } from '../lib/tree';
       the upgrades on the tree. It is worked out from the record every time the site is built, never
       typed in. The figure beside it shades each branch by the furthest stage reached under it.
     </p>
+    <p>
+      The upgrades on the tree are chosen examples, not every way there is of changing a person. The
+      first list was written in October 2026, and it grows when a missing upgrade is
+      <a href="/disagree/">pointed out</a>. So the count can change because the list grew as well as
+      because something happened to a person, and the story so far says which it was each time.
+    </p>
+
+    <h2>What this site does not do</h2>
+    <p>
+      It takes no side on whether changing ourselves is a good thing, or on whether the idea of
+      joining with machines is right. It does not score the people in <a href="/claims/">the claims</a>
+      for how often they turned out to be right. And it recommends nothing: nothing here is medical
+      advice.
+    </p>
 
     <h2>Who does what</h2>
     <p>
-      I rule on what goes on the tree and on every stage. Claude, an AI assistant,
+      I rule on what goes on the tree and on every stage. An AI assistant
       drafts entries, proposes stages and checks records, and built this site.
     </p>
 
@@ -81,10 +102,17 @@ import { tree, REPO } from '../lib/tree';
       speech.
     </p>
 
-    <h2>What is not here yet</h2>
+    <h2>The weekly reading</h2>
     <p>
-      A regular reading of the news against every upgrade, so that a stage change is caught within
-      days.
+      Every week the news is read against every upgrade's test, so that a stage change is caught
+      within days. Each week's record is on <a href="/reading/">this week's reading</a>.
+    </p>
+    <p>
+      For a reader who wants to check the working: the full rules for an entry are in
+      <a href={`${REPO}/blob/main/docs/upgrade-schema.md`} rel="noopener">the record layout</a>, the weekly
+      reading follows <a href={`${REPO}/blob/main/docs/weekly-reading.md`} rel="noopener">its written procedure</a>,
+      and the record and the code that builds this site are in
+      <a href={REPO} rel="noopener">the project's public repository</a>.
     </p>
   </section>
 

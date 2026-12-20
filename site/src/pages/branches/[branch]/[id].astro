@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import StageBadge from '../../../components/StageBadge.astro';
-import { tree, branchByKey, statusLabel, longDate, hostOf, issueUrl, REPO, type Upgrade } from '../../../lib/tree';
+import { tree, branchByKey, stageByKey, statusLabel, longDate, proseDates, hostOf, issueUrl, type Upgrade, type StageKey } from '../../../lib/tree';
 import { readingsFor, verdictLabel } from '../../../lib/readings';
 import { postsAbout, postPath } from '../../../lib/news';
 
@@ -16,26 +16,40 @@ const disagree = issueUrl(
   `Disagree: ${u.name}`,
   `Upgrade: ${u.id} (${Astro.site}${u.path.slice(1)})\n\nWhat I would change (the stage, the test, the source, or something missing), and why:\n\n`,
 );
-const recordFile = `${REPO}/blob/main/data/${u.branch}.toml`;
-
-// A dated change in plain words (2026-12-13). Until then the line printed the record's field name
-// and raw values ("sibling: none → an id", "stage: first-human → in-clinical-use").
-const stageLabel = (key: unknown) => tree.stages.find((s) => s.key === key)?.label.toLowerCase() ?? String(key);
-const isDay = (v: unknown) => /^\d{4}-\d{2}-\d{2}$/.test(String(v));
-const plainDay = (v: unknown) => (isDay(v) ? longDate(String(v)) : String(v));
-function changeLine(r: { field: string | null; old: unknown; new: unknown }): string {
-  if (r.field === 'stage') return `the stage moved from ${stageLabel(r.old)} to ${stageLabel(r.new)}.`;
-  if (r.field === 'stage_reached_on') return `the date the stage was reached changed from ${plainDay(r.old)} to ${plainDay(r.new)}.`;
+// A dated change to the entry, said in plain words (2026-12-19). The record keeps each change's
+// field name and its raw before and after; a reader gets what changed and why. A stage is given
+// by its name, a date written out, and a before and after that are only ids (the link to the
+// sibling site, the earlier stages) are left to the reason, which says them in words.
+const FIELD_LABEL: Record<string, string> = {
+  stage: 'The stage',
+  stage_reached_on: 'The date the stage was reached',
+  earlier_stages: 'The earlier stages',
+  sibling: 'The link to the same upgrade on Outrunning Ageing',
+  description: 'The description',
+  notes: 'The notes',
+  resolution: 'What would count',
+  source: 'Who settles it',
+  name: 'The name',
+};
+const stageName = (v: unknown) => {
+  try { return stageByKey(String(v) as StageKey)?.label.toLowerCase() ?? String(v); } catch { return String(v); }
+};
+const revisionChange = (r: Upgrade['revisions'][number]): string => {
+  const label = FIELD_LABEL[r.field] ?? 'The entry';
+  if (r.field === 'stage') return `${label} moved from ${stageName(r.old)} to ${stageName(r.new)}.`;
+  if (r.field === 'stage_reached_on') return `${label} changed from ${longDate(String(r.old))} to ${longDate(String(r.new))}.`;
   if (r.field === 'earlier_stages') {
-    const [oldStage, oldDay] = String(r.old).split(',').map((x) => x.trim());
-    const [, newDay] = String(r.new).split(',').map((x) => x.trim());
-    if (isDay(oldDay) && isDay(newDay)) return `the date of the stage “${stageLabel(oldStage)}” changed from ${longDate(oldDay)} to ${longDate(newDay)}.`;
-    return 'the date of an earlier stage changed.';
+    // Written in the record as "first-human, 1988-12-01, <address>": the rung and its date are said; the address is in the reason.
+    const parse = (v: unknown) => /^([a-z-]+),\s*(\d{4}-\d{2}-\d{2})/.exec(String(v));
+    const before = parse(r.old);
+    const after = parse(r.new);
+    if (before && after && before[1] === after[1]) return `The date of the earlier stage ${stageName(after[1])} changed from ${longDate(before[2])} to ${longDate(after[2])}.`;
+    return `${label} changed.`;
   }
-  if (r.field === 'sibling') return `linked to its matching entry on ${tree.sibling_site.name}.`;
-  const what = r.field === 'description' ? 'the description' : r.field === 'notes' ? 'the notes' : r.field === 'resolution' ? 'the test' : 'the entry';
-  return `${what} changed (before: ${String(r.old)}; now: ${String(r.new)}).`;
-}
+  if (r.field === 'sibling') return String(r.old) === 'none' ? `Linked to the same upgrade on ${tree.sibling_site.name}.` : `${label} changed.`;
+  const said = (v: unknown) => proseDates(String(v)).replace(/[.\s]+$/, '');
+  return `${label} changed. Before: ${said(r.old)}. Now: ${said(r.new)}.`;
+};
 // The last three weekly readings of this upgrade (tracker pattern section 5.3; copied from The
 // Belt Equation's node page, "The last checks", on 2026-10-16): the date and the verdict in a
 // line, the sentence the reading wrote when opened.
@@ -66,17 +80,17 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
         <div class="callout">
           <h3>An example entry</h3>
           <p>
-            This entry was seeded on 16 October 2026 to show how the record works while the real
+            This entry was seeded on October 16th, 2026 to show how the record works while the real
             list is written. Its facts were written from memory, and the ones not yet checked are
             listed at the bottom of this page.
           </p>
         </div>
       )}
-      <p>{u.description}</p>
+      <p>{proseDates(u.description)}</p>
 
       <h2>What would count</h2>
       <p>{u.resolution}</p>
-      <p class="dim"><strong>Who settles it:</strong> {u.source}</p>
+      <p class="dim"><strong>Who settles it:</strong> {proseDates(u.source)}</p>
 
       <h2>Where it stands</h2>
       <p>
@@ -106,9 +120,9 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
       {u.long_shot && (
         <>
           <h2>How it could happen</h2>
-          <p>{u.mechanism}</p>
+          <p>{proseDates(u.mechanism)}</p>
           <h2>Where today's science would have to give way</h2>
-          <p>{u.breaking_point}</p>
+          <p>{proseDates(u.breaking_point)}</p>
         </>
       )}
 
@@ -146,8 +160,8 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
                     {r.test && <span class="badge v-test">Test record</span>}
                   </summary>
                   <div class="check-body">
-                    <p>{r.found}</p>
-                    {r.for_john && <p><strong>For me:</strong> {r.for_john}</p>}
+                    <p>{proseDates(r.found)}</p>
+                    {r.for_john && <p><strong>For me:</strong> {proseDates(r.for_john)}</p>}
                     {r.picked_up && <p class="dim">Taken off my list on {longDate(r.picked_up.on)}, by {r.picked_up.how}.</p>}
                     {r.sources.length > 0 && (
                       <p class="dim">
@@ -164,18 +178,12 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
         </>
       )}
 
-      {u.watch.length > 0 && (
-        <p class="dim" style="font-size: 14.5px;">
-          <strong>Extra search terms the weekly reading uses for this entry:</strong> {u.watch.join(', ')}.
-        </p>
-      )}
-
       {u.revisions.length > 0 && (
         <>
           <h2>Changes to this entry</h2>
           <ul class="rev">
             {u.revisions.map((r) => (
-              <li><strong>{r.date ? longDate(r.date) : 'Undated'}</strong>, {changeLine(r)} {r.why}</li>
+              <li><strong>{longDate(r.date)}.</strong> {revisionChange(r)} {proseDates(r.why)}</li>
             ))}
           </ul>
         </>
@@ -184,7 +192,7 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
       {u.notes && (
         <>
           <h2>Notes</h2>
-          <p>{u.notes}</p>
+          <p>{proseDates(u.notes)}</p>
         </>
       )}
 
@@ -223,10 +231,6 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
         <h3>Think this stage is wrong?</h3>
         <p>The stage, the test, the source, or something this entry leaves out. Say what you would change and why.</p>
         <a class="btn ghost" href={disagree} rel="noopener">Here's how to tell me</a>
-      </div>
-      <div class="side-card">
-        <h3>The record itself</h3>
-        <p class="sources">This page is built from <a href={recordFile} rel="noopener">its record</a> in the public repository. Its address never changes once published.</p>
       </div>
     </aside>
   </div>

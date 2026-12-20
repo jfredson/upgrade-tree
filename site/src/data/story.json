@@ -2,6 +2,40 @@
   "sibling_site": "Outrunning Ageing",
   "days": [
     {
+      "date": "2026-12-19",
+      "added": {
+        "upgrades": [],
+        "claims": [
+          {
+            "name": "Rahul Chhabra (2026)",
+            "path": "/claims/#2026-10-17-chhabra-x-what-if-ai-could-read-your-mind"
+          }
+        ],
+        "points": []
+      },
+      "moves": [],
+      "dates": [],
+      "linked": [],
+      "updated": [
+        {
+          "name": "A headset worn on the scalp controls a device without surgery",
+          "path": "/branches/link/link-scalp-headset-controls-a-device-without-surgery/"
+        },
+        {
+          "name": "An always-on AI assistant is used daily by most adults in a country",
+          "path": "/branches/mind/mind-ai-assistant-used-daily-by-most-adults-in-a-country/"
+        }
+      ],
+      "readings": [
+        {
+          "path": "/reading/",
+          "scope": "weekly",
+          "upgrades_read": 33,
+          "moved": 0
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "added": {
         "upgrades": [],

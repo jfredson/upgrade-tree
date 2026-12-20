@@ -93,7 +93,7 @@ const out = fileURLToPath(new URL('../site/public/social-preview-2026-10-21.png'
 import { readdirSync, readFileSync, mkdirSync } from 'node:fs';
 import { basename, join, dirname } from 'node:path';
 
-const KIND_LABEL = { 'start-here': 'start here', 'rung-reached': 'a rung reached', 'estimate-revised': 'an estimate revised', 'flagged-item-ruled': 'a question ruled', 'claim': 'a claim added or settled', 'headline-moved': 'the count moved', 'method-changed': 'the method changed' };
+const KIND_LABEL = { 'start-here': 'start here', 'rung-reached': 'a rung reached', 'estimate-revised': 'an estimate revised', 'flagged-item-ruled': 'a question ruled', 'claim': 'a claim added or settled', 'headline-moved': 'the count moved', 'method-changed': 'the method changed', 'year-in-review': 'the year in review' };
 function fm(text) { const m = text.match(/^---\n([\s\S]*?)\n---/); const d = {}; if (!m) return d; for (const line of m[1].split('\n')) { const k = line.match(/^([a-z_]+):\s*(.*)$/); if (k) d[k[1]] = k[2].trim().replace(/^"|"$/g, ''); } return d; }
 function longDate(iso) { const d = new Date(iso + 'T12:00:00Z'); return `${d.getUTCDate()} ${d.toLocaleString('en-GB', { month: 'long', timeZone: 'UTC' })} ${d.getUTCFullYear()}`; }
 function wrapWords(text, max) { const lines = []; let cur = ''; for (const w of text.split(/\s+/)) { const t = (cur + ' ' + w).trim(); if (t.length <= max) cur = t; else { lines.push(cur); cur = w; } } if (cur) lines.push(cur); return lines; }
@@ -101,7 +101,9 @@ function buildPostCard(post) {
   const bg = '#f3eee3', text = '#1c1a16', soft = '#3a362f', muted = '#6e675b', accent = '#2e5f4b', sepia = '#8a5a2b', lineStrong = 'rgba(28,26,22,0.24)';
   let lines = wrapWords(post.title, 30); let size = 56, lead = 68;
   if (lines.length > 3) { lines = wrapWords(post.title, 38); size = 46; lead = 56; }
-  lines = lines.slice(0, 4);
+  // A title too long for four lines at the smaller size is set smaller again, so that it is never cut off (2026-12-16).
+  if (lines.length > 4) { lines = wrapWords(post.title, 50); size = 36; lead = 46; }
+  lines = lines.slice(0, 5);
   const kicker = `NEWS · ${longDate(post.date).toUpperCase()} · ${(KIND_LABEL[post.kind] || post.kind).toUpperCase()}`;
   const numbersText = post.before && post.after ? `${post.before} to ${post.after}` : (post.after || '');
   const numbers = wrapWords(numbersText, 74).slice(0, 2);
