@@ -79,7 +79,7 @@ millions of people now use such assistants every week. Whether most adults in an
 every day is a question a survey can answer, and that is the bar this entry watches."""
 resolution = """
 For one person: they use a general-purpose AI assistant (a chatbot or voice assistant that answers
-questions in ordinary language) on most days. For the leaf as named: a nationally representative
+questions in ordinary language) on most days. For the upgrade as named: a nationally representative
 survey of adults by a named polling organization, research institute or national statistics office
 finds that more than half of a country's adults use such an assistant on a typical day. Figures from
 the makers count for the rung's "many people", not for this bar."""
@@ -91,7 +91,7 @@ stage = "in-wide-use"
 stage_reached_on = 2026-06-17
 stage_record = "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026/"
 notes = """
-Why it is a leaf: the charter's question is how much of a person we can change with technology, and a
+Why it is an upgrade: the project's question is how much of a person we can change with technology, and a
 mind that routinely thinks with a machine is changed, even if nothing was implanted. The stage is
 in wide use because the technology is sold to the public everywhere and used by a counted
 population in the hundreds of millions, which is what the rung asks. The bar in the name, most
@@ -102,6 +102,9 @@ mid-2025 put weekly use of any such tool at 34 percent; the maker of the most us
 in October 2025 that more than 800 million people used it each week. The entry stays on the tree
 with the gap stated plainly, and the first representative survey to show a daily majority in any
 country will be added to the record when it appears."""
+revisions = [
+  { date = 2026-12-19, field = "resolution", old = "For the leaf as named", new = "For the upgrade as named", why = "Wording only: the site now calls each entry an upgrade rather than a leaf. The test, its bar and the stage are unchanged." },
+]
 
 [[upgrade]]
 id = "mind-electrical-stimulation-improves-learning-in-healthy-adults"

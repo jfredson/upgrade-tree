@@ -8,7 +8,7 @@
 // ink, and the figure is the picture.
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
-import { tree, REPO } from '../lib/tree';
+import { tree, REPO, longDate } from '../lib/tree';
 
 interface Props {
   title?: string;
@@ -47,11 +47,7 @@ const websiteSchema = {
 // The preview picture link cards show (site/public/social-preview-2026-10-21.png, made by scripts/social-image.mjs); an absolute address, as the tags require.
 const socialImage = new URL(image ?? '/social-preview-2026-10-21.png', Astro.site).href;
 const currentYear = new Date().getFullYear();
-// "16 October 2026" for the footer; the design standard writes dates out there.
-const longDate = (iso: string) => {
-  const [y, m, d] = iso.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-};
+// The footer writes its date out, as the design standard asks, with the site's one date helper.
 const c = tree.counts;
 const builtFrom = `a record of ${c.upgrades} upgrade${c.upgrades === 1 ? '' : 's'} across seven branches, ${c.first_human_or_beyond} of them tried in at least one person`;
 // Bump when the icon set changes, so browsers that keep their own copy of the icon (Safari above

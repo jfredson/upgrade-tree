@@ -1,0 +1,332 @@
+# The weekly reading of 2026-12-19, done by the scheduled cloud task. Layout: docs/upgrade-schema.md,
+# "The reading record"; procedure: docs/weekly-reading-prompt.md. Scope is weekly (a reading dated 2026-12-05
+# already exists this month), so the 33 tracked upgrades not at the top of the ladder were read. The window is
+# 2026-12-12 to 2026-12-19. The search tool cannot filter by date, so a quiet item means nothing dated in the
+# window turned up in the results, not that nothing exists. No upgrade has a list of claims to check.
+# The five shared entries were compared with Outrunning Ageing: 5 agree, 0 differ.
+
+[reading]
+date = 2026-12-19
+ran_at = "2026-12-20T02:07:57Z"
+scope = "weekly"
+upgrades_read = 33
+searches = 103
+commit_before = "75ed216"
+by = "scheduled"
+
+[[item]]
+upgrade = "senses-implant-restores-sight-to-a-blind-person"
+verdict = "quiet"
+queries = [
+  "retinal implant blind patients news December 2026",
+  "PRIMA bionic eye FDA decision Science Corporation",
+  "retinal prosthesis PRIMA approval subretinal implant (limited to fda.gov, science.xyz, nejm.org, pubmed.ncbi.nlm.nih.gov)",
+]
+register = ["fda.gov", "science.xyz", "nejm.org", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were the European approval and launch of the PRIMA retinal implant in July 2026, its trial report in the New England Journal of Medicine and the maker's three-year results, all found by earlier readings; the maker still describes its United States approval as pending, and no count of people using such an implant outside a trial turned up."
+
+[[item]]
+upgrade = "senses-gene-therapy-restores-sight-in-an-inherited-blindness"
+verdict = "quiet"
+queries = [
+  "inherited retinal disease gene therapy news December 2026",
+  "bota-vec OR \"X-linked retinitis pigmentosa\" gene therapy approval week",
+  "gene therapy inherited retinal dystrophy approval (limited to fda.gov, ema.europa.eu)",
+]
+register = ["fda.gov", "ema.europa.eu"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were MeiraGTx's request of 2026-12-03 for European approval of bota-vec, noted in the reading of 2026-12-05, and the approval records for Luxturna from 2017 and 2018, which the entry already holds; no new approval and no count of people treated turned up."
+
+[[item]]
+upgrade = "senses-gene-therapy-restores-hearing-in-a-child-born-deaf"
+verdict = "quiet"
+queries = [
+  "Otarmeni OTOF gene therapy news December 2026",
+  "gene therapy deaf children hearing restored study published this week",
+  "Otarmeni lunsotogene parvec Europe CHMP opinion (limited to ema.europa.eu, newsroom.regeneron.com, investor.regeneron.com, fda.gov)",
+]
+register = ["ema.europa.eu", "newsroom.regeneron.com", "investor.regeneron.com", "fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were the United States approval of 2026-04-23, which the entry already holds, a Harvard report from April 2026 on lasting hearing gains, and the minutes of the European Medicines Agency's medicines committee for 2026-09-14 to 2026-09-17, which record only a list of questions to the maker on Otarmeni, not an opinion, so the European review is still open."
+
+[[item]]
+upgrade = "senses-implant-in-the-visual-cortex-gives-sight-without-eyes"
+verdict = "quiet"
+queries = [
+  "visual cortex implant blind phosphenes December 2026",
+  "Neuralink Blindsight first patient implanted",
+  "cortical visual prosthesis blind volunteer intracortical stimulation (limited to pubmed.ncbi.nlm.nih.gov, nature.com, science.org, neuralink.com)",
+]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "science.org", "neuralink.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were November 2026 coverage of the Spanish study in which a computer model shaped the stimulation given to a blind volunteer, already found by earlier readings, a 2026 case report of a blind volunteer whose own sight partly returned during such a trial, and Neuralink's statements that a first Blindsight implant is coming, which are plans and not a record; no regulator has approved a visual-cortex implant."
+
+[[item]]
+upgrade = "senses-device-gives-a-person-a-new-sense"
+verdict = "quiet"
+queries = [
+  "sensory augmentation device humans new sense study December 2026",
+  "wearable lets people feel magnetic north or see infrared experiment 2026",
+  "sensory augmentation humans magnetoreception infrared ultrasound device (limited to pubmed.ncbi.nlm.nih.gov, nature.com, iopscience.iop.org, science.org, cell.com)",
+]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "iopscience.iop.org", "science.org", "cell.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were older studies of compass belts, compass headphones and magnet-sensing skin, and a study in which rats learned to sense infrared light through a brain implant; no regulator has approved such a device for people, and none has a counted group of users."
+
+[[item]]
+upgrade = "movement-prosthetic-arm-moves-by-thought-and-feeds-back-touch"
+verdict = "quiet"
+queries = [
+  "prosthetic hand touch feedback nerve amputee study December 2026",
+  "bionic arm that can feel amputee news this week",
+  "bidirectional prosthesis peripheral nerve sensory feedback amputee (limited to pubmed.ncbi.nlm.nih.gov, science.org, nature.com, ieeexplore.ieee.org, nejm.org, accessdata.fda.gov)",
+]
+register = ["pubmed.ncbi.nlm.nih.gov", "science.org", "nature.com", "ieeexplore.ieee.org", "nejm.org", "accessdata.fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest was the report of 2026-11-26 on the University of Utah volunteer who took home a thought-controlled arm with touch fed back through the nerves, noted in the reading of 2026-12-05, and older trial reports of such hands; no regulator has approved a hand that feeds touch back into the nerves."
+
+[[item]]
+upgrade = "movement-powered-exoskeleton-lets-a-paralysed-person-walk"
+verdict = "quiet"
+queries = [
+  "exoskeleton spinal cord injury FDA clearance December 2026",
+  "Lifeward ReWalk Wandercraft personal exoskeleton news",
+  "powered exoskeleton spinal cord injury clearance home use (limited to fda.gov, accessdata.fda.gov, golifeward.com, ir.rewalk.com, wandercraft.eu)",
+]
+register = ["fda.gov", "accessdata.fda.gov", "golifeward.com", "ir.rewalk.com", "wandercraft.eu"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest were the United States clearance of Wandercraft's self-balancing Eve exoskeleton for home use, reported on 2026-08-11 and already found by earlier readings, and Lifeward's earlier clearances and clinic partnership for ReWalk; neither maker has published a new count of users."
+
+[[item]]
+upgrade = "movement-spinal-implant-lets-a-paralysed-person-walk-again"
+verdict = "quiet"
+queries = ["spinal cord stimulation paralysed walking study December 2026", "spinal implant helps paralyzed patient walk again news", "epidural stimulation spinal cord injury walking 2026 (limited to nature.com, nejm.org, pubmed.ncbi.nlm.nih.gov, fda.gov, onwd.com)"]
+register = ["nature.com", "nejm.org", "pubmed.ncbi.nlm.nih.gov", "fda.gov", "onwd.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were further news reports, around 2026-12-11, of the Kessler Foundation study published on 2026-12-07 and noted in the reading of 2026-12-12 (47 people with complete paralysis moved their legs on command, which is not walking), a March 2026 report in three people of stimulation that gave both leg movement and feeling, and a 12-month study in four people combining an exoskeleton with stimulation. No regulator's approval of an implant for walking turned up."
+
+[[item]]
+upgrade = "movement-bone-anchored-prosthetic-limb-with-nerve-control"
+verdict = "quiet"
+queries = ["osseointegrated prosthesis implanted nerve electrodes amputee December 2026", "bionic arm attached to bone mind-controlled amputee new trial", "osseointegrated neuromusculoskeletal prosthesis implanted electrodes (limited to fda.gov, science.org, pubmed.ncbi.nlm.nih.gov, nejm.org)"]
+register = ["fda.gov", "science.org", "pubmed.ncbi.nlm.nih.gov", "nejm.org"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were a video release on the first person in the United States fitted with a bone-anchored arm controlled through implanted nerve and muscle electrodes, part of a trial due to report in 2030, an April 2026 surgeons' article on implanted electrodes, and the earlier Swedish and Massachusetts reports of fitted volunteers; none is a regulator's approval of the anchor combined with implanted electrodes."
+
+[[item]]
+upgrade = "movement-gene-therapy-builds-stronger-muscle-in-a-healthy-body"
+verdict = "quiet"
+queries = ["follistatin gene therapy healthy adults muscle results December 2026", "myostatin blocking gene therapy muscle growth people news", "follistatin gene therapy healthy volunteers muscle mass (limited to clinicaltrials.gov, pubmed.ncbi.nlm.nih.gov)"]
+register = ["clinicaltrials.gov", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the follistatin gene therapy trials of 2015 and 2017 in people with Becker muscular dystrophy and inclusion body myositis, whose registry entries do not accept healthy volunteers, monkey studies, and a large genetic study showing that people born with weaker myostatin have more muscle; no published measurement in a healthy adult given such a gene therapy."
+
+[[item]]
+upgrade = "mind-brain-implant-improves-memory-recall-in-a-person"
+verdict = "quiet"
+queries = ["deep brain stimulation memory improvement epilepsy patients study December 2026", "brain implant boosts memory new research", "hippocampal stimulation memory enhancement intracranial electrodes 2026 (limited to pubmed.ncbi.nlm.nih.gov, nature.com, nejm.org, cell.com)"]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "nejm.org", "cell.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were a registered trial comparing stimulation sites in the hippocampus of epilepsy patients, still running and last updated on 2026-04-27, a 2026 study of magnetic stimulation from outside the head recorded through electrodes in eight patients, which did not measure memory, and the reports of 2012 to 2018 the entry already holds."
+
+[[item]]
+upgrade = "mind-drug-raises-a-measured-thinking-ability-in-healthy-adults"
+verdict = "quiet"
+queries = ["randomized placebo-controlled trial healthy volunteers drug improves memory reasoning December 2026", "nootropic pill makes healthy people smarter study finds", "cognitive enhancement healthy adults randomized placebo-controlled pharmacological 2026 (limited to pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov, nature.com, jamanetwork.com)"]
+register = ["pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov", "nature.com", "jamanetwork.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were small single trials in 2026 of food supplements and plant extracts (scallop oils, asparagus extract, lion's mane mushroom), mostly in middle-aged adults or people with memory complaints, none repeated by an independent group, a completed trial of a stimulant in 28 healthy adults with no results posted, and a 2026 study in which psilocybin microdosing gave healthy volunteers no gain in thinking."
+
+[[item]]
+upgrade = "mind-ai-assistant-used-daily-by-most-adults-in-a-country"
+verdict = "noted"
+queries = ["survey percentage of adults use AI chatbot every day December 2026", "daily generative AI use poll majority of people new figures", "AI chatbot daily use adults survey December 2026 (limited to pewresearch.org, reutersinstitute.politics.ox.ac.uk, ons.gov.uk, gallup.com)"]
+register = ["pewresearch.org", "reutersinstitute.politics.ox.ac.uk", "ons.gov.uk", "gallup.com"]
+found = "Two American surveys appeared in the week, and neither shows most adults using an assistant daily. An Economist and YouGov poll of 1,574 adult citizens, taken 2026-12-04 to 2026-12-07 and published 2026-12-12, found 22 percent use AI tools daily or more often; it was drawn from an opt-in panel weighted to look like the country rather than a random sample. The Pew Research Center's year-end summary of 2026-12-18 repeats its February 2026 figures already in the record (49 percent of adults use a chatbot, 24 percent daily), with no new count of daily use."
+sources = ["https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society", "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/"]
+opened = ["https://yougov.com/en-us/articles/56157-americans-are-using-ai-more-often-and-are-more-negative-about-its-effects-on-society", "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/"]
+
+[[item]]
+upgrade = "mind-electrical-stimulation-improves-learning-in-healthy-adults"
+verdict = "quiet"
+queries = ["tDCS healthy adults learning sham-controlled randomized study December 2026", "brain zapping electrical stimulation speeds up learning new study", "transcranial stimulation motor skill learning healthy sham 2026 (limited to pubmed.ncbi.nlm.nih.gov, nature.com, brainstimjrnl.com, fda.gov)"]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "brainstimjrnl.com", "fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were 2026 sham-controlled studies in healthy adults of the kind the entry already holds, with mixed results: better one-week retention of a leg skill after five days of stimulation, a gain only at the weakest current in young adults, and a Brain Stimulation report finding no effect of a single session on sequence learning. No regulator has cleared a device to improve learning."
+
+[[item]]
+upgrade = "mood-brain-implant-lifts-severe-depression"
+verdict = "quiet"
+queries = ["deep brain stimulation treatment-resistant depression trial results peer-reviewed December 2026", "brain implant depression news this week Abbott TRANSCEND Motif", "deep brain stimulation depression approval 2026 (limited to fda.gov, abbott.mediaroom.com, abbott.com)"]
+register = ["fda.gov", "abbott.mediaroom.com", "abbott.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were Abbott's sham-controlled TRANSCEND trial of deep brain stimulation for depression, begun on 2024-09-04 and still described as investigational, the mixed controlled trials of 2015 and 2017, and depression devices in the United States approval register that work from outside the skull; none is an approval of a brain implant for depression."
+
+[[item]]
+upgrade = "mood-closed-loop-implant-detects-and-corrects-a-mood-state"
+verdict = "quiet"
+queries = ["closed-loop brain stimulation depression mood biomarker patients new report December 2026", "implant senses depression symptoms and responds automatically new patients study", "closed-loop neurostimulation depression personalized biomarker 2026 (limited to nature.com, pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov)"]
+register = ["nature.com", "pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the 2021 single-patient report the entry already holds, the registered San Francisco trial (NCT04004169) with no results posted, a March 2026 review of closed-loop brain stimulation for psychiatric illness, and a June 2026 preprint on a brain signal that tracked good stimulation settings in eight people with always-on implants."
+
+[[item]]
+upgrade = "mood-psychedelic-therapy-approved-for-prescription"
+verdict = "quiet"
+queries = ["FDA psilocybin COMP360 decision December 2026", "psychedelic therapy approved regulator news mid-December 2026 MDMA psilocybin prescription country", "Compass Pathways news December 2026 FDA approval psilocybin treatment-resistant depression", "psilocybin approval priority review PDUFA (limited to fda.gov, tga.gov.au, ema.europa.eu, ir.compasspathways.com, compasspathways.com)"]
+register = ["fda.gov", "tga.gov.au", "ema.europa.eu", "ir.compasspathways.com", "compasspathways.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were Compass Pathways' completed application of 2026-11-09 to the United States Food and Drug Administration for its psilocybin treatment, which earlier readings already found, the agency's priority voucher for it of April 2026, and reporting that a decision and launch are expected in the first half of 2027; no regulator's decision on a psychedelic treatment turned up for the week."
+
+[[item]]
+upgrade = "mood-treatment-removes-a-specific-fear-memory"
+verdict = "quiet"
+queries = ["propranolol reconsolidation fear memory randomized controlled trial results December 2026", "researchers erase phobia fear memory one session new study news", "reconsolidation blockade fear memory humans placebo 2026 (limited to pubmed.ncbi.nlm.nih.gov, nature.com, sciencedirect.com)"]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "sciencedirect.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the 2026 placebo-controlled trial of propranolol for traumatic memories in the European Journal of Psychiatry, which did not support the drug, the spider-phobia study finding the effect lasted only when people met spiders again within days, and 2026 studies in mice."
+
+[[item]]
+upgrade = "lifespan-a-drug-adds-healthy-years-to-a-life"
+verdict = "quiet"
+queries = ["placebo-controlled trial drug delays age-related disease lifespan humans results December 2026", "longevity pill healthspan human trial news week rapamycin metformin TAME", "randomized placebo trial geroprotector healthspan older adults 2026 (limited to pubmed.ncbi.nlm.nih.gov, nature.com, nejm.org, thelancet.com)"]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "nejm.org", "thelancet.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were a July 2026 analysis of a large aspirin trial in more than 19,000 older people that found no difference from placebo in years lived in good health, the PEARL trial of low-dose rapamycin, the still-unfunded metformin trial known as TAME, and small 2026 trials that measured markers of biological age rather than length of life or time free of age-related disease."
+
+[[item]]
+upgrade = "lifespan-partially-resetting-cells-reverses-ageing-in-an-animal"
+verdict = "quiet"
+queries = ["partial reprogramming rejuvenation in vivo study epigenetic clock December 2026", "Life Biosciences ER-100 results update December 2026", "ER-100 optic neuropathy trial OSK reprogramming 2026 (limited to clinicaltrials.gov, lifebiosciences.com, nature.com, cell.com, pubmed.ncbi.nlm.nih.gov)"]
+register = ["clinicaltrials.gov", "lifebiosciences.com", "nature.com", "cell.com", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest result was still Life Biosciences' early results of 2026-10-08 from three people with glaucoma in its trial of ER-100 (NCT07290244), which the entry already holds; the company's news page lists nothing newer, and no peer-reviewed report measuring a marker of age in treated people turned up."
+
+[[item]]
+upgrade = "lifespan-a-drug-clears-aged-cells-from-a-persons-body"
+verdict = "quiet"
+queries = [
+  "senolytic clinical trial results senescent cells reduced December 2026",
+  "drug removes aging zombie cells people study news",
+  "senolytic dasatinib quercetin fisetin trial senescence burden (limited to pubmed.ncbi.nlm.nih.gov, nature.com, thelancet.com, clinicaltrials.gov)",
+]
+register = ["pubmed.ncbi.nlm.nih.gov", "nature.com", "thelancet.com", "clinicaltrials.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were a commentary on the failed eye trial of the drug foselutoclax in diabetic swelling of the retina, which did not measure aged cells, the 2019 kidney disease report the record already holds, and 2026 studies in mice; no regulator has approved a drug for this use."
+
+[[item]]
+upgrade = "lifespan-organ-from-a-gene-edited-pig-keeps-a-person-alive"
+verdict = "quiet"
+queries = [
+  "pig kidney transplant patient news December 2026",
+  "xenotransplant gene-edited pig heart liver lung recipient hospital announces trial",
+  "xenotransplantation pig kidney transplant December 2026 (limited to massgeneralbrigham.org, massgeneral.org, nyulangone.org, egenesisbio.com, ir.unither.com, fda.gov)",
+]
+register = ["massgeneralbrigham.org", "massgeneral.org", "nyulangone.org", "egenesisbio.com", "ir.unither.com", "fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were reports from 2026-11-23 to 2026-12-03 that a woman given a gene-edited pig kidney at Massachusetts General Hospital on 2025-11-22 has gone a year without dialysis, which the reading of 2026-12-05 noted, and a surgeons' college newsletter of 2026-12-01 on the same milestones; no regulator has approved such an organ for use outside a trial."
+
+[[item]]
+upgrade = "lifespan-lab-grown-organ-works-in-a-person-for-a-year"
+verdict = "quiet"
+queries = [
+  "lab-grown organ implanted patient one year bioengineered bladder trachea esophagus December 2026",
+  "scientists grow organ in laboratory transplant into human first news",
+  "tissue-engineered organ implanted patients follow-up (limited to pubmed.ncbi.nlm.nih.gov, thelancet.com, nature.com, nejm.org, fda.gov)",
+]
+register = ["pubmed.ncbi.nlm.nih.gov", "thelancet.com", "nature.com", "nejm.org", "fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were older follow-up reports: the 2006 engineered bladders the record already holds, windpipe cases of the 2010s (one of them since retracted), and engineered blood vessels and vaginal tissue, which this entry's test leaves out."
+
+[[item]]
+upgrade = "inheritance-child-born-from-a-gene-edited-embryo"
+verdict = "quiet"
+queries = [
+  "gene-edited baby born embryo editing news December 2026",
+  "heritable genome editing startup Manhattan Preventive embryo pregnancy plan announcement",
+  "human embryo editing heritable birth (limited to nature.com, science.org, who.int, nejm.org)",
+]
+register = ["nature.com", "science.org", "who.int", "nejm.org"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were a 2026-11-04 overview of companies racing to edit embryos, reports from 2026-09-29 on a startup testing embryo editing in the laboratory with no pregnancy planned, and mid-2026 embryo-editing research in which no embryo was used for a pregnancy; no new birth has been reported."
+
+[[item]]
+upgrade = "inheritance-baby-born-with-donor-mitochondria"
+verdict = "quiet"
+queries = [
+  "mitochondrial donation babies born HFEA Newcastle December 2026",
+  "\"three-parent\" IVF mitochondrial replacement new births Australia mitoHOPE 2026",
+  "mitochondrial donation licence births (limited to hfea.gov.uk, nejm.org, ncl.ac.uk, newcastle-hospitals.nhs.uk)",
+]
+register = ["hfea.gov.uk", "nejm.org", "ncl.ac.uk", "newcastle-hospitals.nhs.uk"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the July 2025 reports of eight births after treatment in Newcastle, which the record already holds, and Monash University's Australian program, mitoHOPE, whose June 2026 update described training under a pre-clinical licence with no treatment or birth yet."
+
+[[item]]
+upgrade = "inheritance-embryos-chosen-by-a-genetic-score-for-traits"
+verdict = "quiet"
+queries = [
+  "embryo selection polygenic score IQ height December 2026",
+  "Nucleus Genomics Herasight Orchid embryo screening news regulator lawsuit",
+  "embryo screening announcement (limited to mynucleus.com, herasight.com, orchidhealth.com)",
+]
+register = ["mynucleus.com", "herasight.com", "orchidhealth.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the companies' own pages, whose newest dated items are Nucleus Genomics' partner clinic in Hawaii (2026-06-09) and Herasight's announcements of 2026-06-04 and 2026-10-08, National Public Radio's report of 2026-05-06, and older reporting of a trade-secrets suit against Nucleus by a rival screening company; no regulator has acted."
+
+[[item]]
+upgrade = "inheritance-mammal-carried-to-birth-in-an-artificial-womb"
+verdict = "quiet"
+queries = [
+  "artificial womb mammal born entirely outside body ex utero December 2026",
+  "mouse embryos grown outside uterus fertilization organogenesis preprint Hanna STAT",
+  "ex utero mouse embryo culture to birth (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov)",
+]
+register = ["nature.com", "science.org", "cell.com", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were STAT's report of 2026-12-10 on two unreviewed preprints growing mouse embryos outside the womb from fertilization to early organ formation, which the reading of 2026-12-12 noted, Colossal Biosciences' May 2026 claim that its artificial womb is close, still with no paper, and 2026 papers on embryos and embryo models that stop at early organ formation, far short of birth."
+
+[[item]]
+upgrade = "link-wireless-brain-implant-controls-a-computer"
+verdict = "quiet"
+queries = [
+  "Neuralink Telepathy Neuracle NEO news December 2026",
+  "Paradromics Connexus Synchron Stentrode trial update December 2026",
+  "wireless brain implant paralyzed patient controls computer new report this week",
+  "fully implanted wireless brain-computer interface paralysis computer control (limited to nejm.org, nature.com, fda.gov, nmpa.gov.cn, neuralink.com, paradromics.com, synchron.com)",
+]
+register = ["nejm.org", "nature.com", "fda.gov", "nmpa.gov.cn", "neuralink.com", "paradromics.com", "synchron.com"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest items were a trade-press note dated 2026-12-04 repeating that Synchron had paused its implant trial over a problem with its lead and that Neuralink had been cleared for a larger study, both already noted in earlier readings, and Neuralink's own pages on its trial participants. China's approval of Neuracle's NEO, announced on 2026-03-13, is already in the record."
+
+[[item]]
+upgrade = "link-wired-brain-implant-controls-a-cursor"
+verdict = "quiet"
+queries = [
+  "intracortical brain-computer interface cursor control tetraplegia study published December 2026",
+  "Utah array Blackrock Neurotech BrainGate paralysed man moves cursor new research news",
+  "\"Discrete spatial navigation as a complement to point-and-click in brain-computer interfaces\"",
+  "intracortical brain-computer interface cursor paralysis (limited to nature.com, nejm.org, pubmed.ncbi.nlm.nih.gov, fda.gov)",
+]
+register = ["nature.com", "nejm.org", "pubmed.ncbi.nlm.nih.gov", "fda.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the Nature Medicine look back over twenty years of the BrainGate trial, noted in the reading of 2026-12-05, the June 2026 report of one man using such an implant at home for nearly two years, and a PubMed listing of a paper on moving around a screen in steps as well as by pointing and clicking, whose date the results did not give; the stage already stands at first human, and none of these is a regulator's approval."
+
+[[item]]
+upgrade = "link-brain-implant-turns-intended-speech-into-text"
+verdict = "quiet"
+queries = [
+  "speech neuroprosthesis words per minute vocabulary error rate paper December 2026",
+  "brain implant lets man with ALS speak again new study this week",
+  "\"A generalizable speech neuroprosthesis\" Nature published",
+  "speech neuroprosthesis attempted speech decoding implant (limited to nature.com, nejm.org, pubmed.ncbi.nlm.nih.gov)",
+]
+register = ["nature.com", "nejm.org", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the 2023 Stanford and San Francisco reports already in the record, the 2024 New England Journal of Medicine report from the University of California, Davis, and a PubMed listing of a study that trained one speech decoder across six people, whose date the results did not give; none changes the stage."
+
+[[item]]
+upgrade = "link-brain-implant-gives-a-person-touch-from-a-robotic-hand"
+verdict = "quiet"
+queries = [
+  "intracortical microstimulation somatosensory cortex touch robotic hand paper December 2026",
+  "paralysed person feels fingers through brain stimulation bionic arm new research news",
+  "intracortical microstimulation tactile feedback brain-computer interface tetraplegia (limited to nature.com, science.org, pubmed.ncbi.nlm.nih.gov, nejm.org)",
+]
+register = ["nature.com", "science.org", "pubmed.ncbi.nlm.nih.gov", "nejm.org"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the 2016 Pittsburgh report already in the record, the Nature Medicine study of July 2026 that gave a man touch from his own hand, noted in the reading of 2026-12-05, a book chapter dated 2026-09-25 on shaping the touch that stimulation produces, and two 2026 reviews in Nature journals whose dates the results did not give."
+
+[[item]]
+upgrade = "link-uploaded-animal-brain-reproduces-what-it-learned"
+verdict = "quiet"
+queries = [
+  "connectome simulation reproduces learned memory trained fly worm December 2026",
+  "mind uploading whole-brain emulation news Eon Systems fruit fly upload",
+  "connectome-constrained model learned behavior memory readout simulation (limited to nature.com, science.org, cell.com, pubmed.ncbi.nlm.nih.gov, elifesciences.org)",
+]
+register = ["nature.com", "science.org", "cell.com", "pubmed.ncbi.nlm.nih.gov", "elifesciences.org"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were the March 2026 company claim of an \"uploaded\" fly already described on this upgrade, an eLife paper of 2026 that put a worm's wiring map in a simulated fly body and taught it to walk, which its own authors say shows learning by the model rather than by the animal, and a 2026 worm model whose connection strengths were tuned to reproduce crawling, a behavior every worm has."
+
+[[item]]
+upgrade = "link-brain-link-carries-more-information-than-speech"
+verdict = "quiet"
+queries = [
+  "brain-computer interface information transfer rate bits per second record paper December 2026",
+  "fastest brain implant communication ever bitrate faster than speech Neuralink Paradromics claim",
+  "brain-computer interface information rate bits per second human (limited to nature.com, nejm.org, science.org, pubmed.ncbi.nlm.nih.gov)",
+]
+register = ["nature.com", "nejm.org", "science.org", "pubmed.ncbi.nlm.nih.gov"]
+found = "Nothing dated 2026-12-12 to 2026-12-19 turned up in the search results. The nearest results were Paradromics' own figure of over 200 bits a second, measured in sheep and reported in a preprint, earlier peer-reviewed rates of a few bits a second from implants and from caps worn on the scalp, and a 2026 paper on drawing with a brain-computer interface at about 4 bits a second; none is a peer-reviewed report of a person above forty bits a second."
+
