@@ -2,6 +2,55 @@
   "sibling_site": "Outrunning Ageing",
   "days": [
     {
+      "date": "2026-12-20",
+      "added": {
+        "upgrades": [],
+        "claims": [],
+        "points": []
+      },
+      "moves": [],
+      "dates": [
+        {
+          "upgrade": {
+            "name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
+            "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/"
+          },
+          "stage": "First human",
+          "old": "2016-11-12",
+          "new": "2000-06-01"
+        },
+        {
+          "upgrade": {
+            "name": "A wired brain implant lets a paralyzed person control a cursor",
+            "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/"
+          },
+          "stage": "First human",
+          "old": "1998-06-01",
+          "new": "2006-07-13"
+        }
+      ],
+      "linked": [],
+      "updated": [
+        {
+          "name": "A child is born from a gene-edited embryo",
+          "path": "/branches/inheritance/inheritance-child-born-from-a-gene-edited-embryo/"
+        },
+        {
+          "name": "A fully implanted wireless brain chip lets a paralyzed person control a computer",
+          "path": "/branches/link/link-wireless-brain-implant-controls-a-computer/"
+        },
+        {
+          "name": "A wired brain implant lets a paralyzed person control a cursor",
+          "path": "/branches/link/link-wired-brain-implant-controls-a-cursor/"
+        },
+        {
+          "name": "A brain link carries more information per second than speech",
+          "path": "/branches/link/link-brain-link-carries-more-information-than-speech/"
+        }
+      ],
+      "readings": []
+    },
+    {
       "date": "2026-12-19",
       "added": {
         "upgrades": [],

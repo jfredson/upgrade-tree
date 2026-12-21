@@ -9,10 +9,11 @@ added_on = 2026-10-16
 name = "A child is born from a gene-edited embryo"
 branch = "inheritance"
 description = """
-The genes of a human embryo are changed before it is implanted, and a child is born carrying the
-change in every cell, able to pass it on. This happened in China in 2018, against the rules of the
-field and the law: twin girls, then a third child, with a gene disabled in the hope of making them
-resistant to HIV. The scientist responsible announced it himself and went to prison for it. The
+The genes of a human embryo are changed before it is implanted, with the aim that the child carries
+the change in every cell and can pass it on. This happened in China in 2018, against the rules of the
+field and the law: twin girls, then a third child, with a gene edited in the hope of making them
+resistant to HIV. The aim was probably not met in the twins: a geneticist who read the unpublished
+manuscript found that different cells of their embryos carried different changes. The scientist responsible announced it himself and went to prison for it. The
 record keeps the entry at the stage it reached, because the ladder records what has happened, not
 whether it was allowed."""
 resolution = """
@@ -32,7 +33,18 @@ is the state news agency's report of the Shenzhen court's verdict of 30 December
 finding that three gene-edited babies were born, since no scientific paper was ever published. The
 provincial investigation of January 2019 had confirmed the twins and a second pregnancy. Editing
 embryos for birth is prohibited in every country that has ruled on it, so the next rung needs a
-regulator to change its mind; the expected wait is set long for that reason."""
+regulator to change its mind; the expected wait is set long for that reason.
+
+Kiran Musunuru of the University of Pennsylvania, who read the scientist's unpublished manuscript,
+wrote in MIT Technology Review on 3 December 2019
+(https://www.technologyreview.com/2019/12/03/65024/crispr-baby-twins-lulu-and-nana-what-happened/amp/)
+that the editing was uneven in both twins' embryos and in one twin's placenta, which makes it likely
+that the girls themselves carry different changes in different cells, and possibly none in some. He
+reports no test of the girls themselves. The test for this entry asks what the edit was intended to
+do, so the stage stands."""
+revisions = [
+  { date = 2026-12-20, field = "description", old = "a child is born carrying the change in every cell, able to pass it on; a gene disabled", new = "the aim is that the child carries the change in every cell and can pass it on; a gene edited, with different changes found in different cells of the twins' embryos", why = "The description stated the aim as if it had been achieved. Kiran Musunuru, a geneticist who read the unpublished manuscript, wrote in MIT Technology Review on 2019-12-03 (https://www.technologyreview.com/2019/12/03/65024/crispr-baby-twins-lulu-and-nana-what-happened/amp/) that different cells of both twins' embryos showed different changes, making it likely that the same is true of the cells in the twins' own bodies. The test speaks of the intent that the change be carried in every cell, so the stage and the count are unchanged." },
+]
 
 [[upgrade]]
 id = "inheritance-baby-born-with-donor-mitochondria"
