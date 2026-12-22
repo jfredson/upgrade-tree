@@ -5,6 +5,7 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 ## 2026-12-22
 
 - **The About page says who keeps the site and how it fits with the other Sentient Horizons projects.** Asked for by John. Two short parts, placed before the method. No stage, count or date changes.
+- **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No stage, count or date changes.
 
 ## 2026-12-21
 
