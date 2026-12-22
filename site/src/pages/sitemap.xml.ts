@@ -12,6 +12,7 @@
 // and the record keeps no single date for that. News posts were added the same day, matching The
 // Belt Equation's sitemap (belt-equation/site/src/pages/sitemap.xml.ts).
 import type { APIRoute } from 'astro';
+import { getCollection } from 'astro:content';
 import { tree } from '../lib/tree';
 import { allPosts, postPath } from '../lib/news';
 
@@ -19,10 +20,12 @@ const FIXED = ['/', '/branches/', '/claims/', '/news/', '/reading/', '/about/', 
 
 export const GET: APIRoute = async ({ site }) => {
   const posts = await allPosts();
+  const topics = await getCollection('topics');
   const urls: { loc: string; lastmod?: string }[] = [
     ...FIXED.map((p) => ({ loc: p })),
     ...tree.branches.map((b) => ({ loc: b.path })),
     ...tree.upgrades.map((u) => ({ loc: u.path })),
+    ...topics.map((t) => ({ loc: `/topics/${t.id}/`, lastmod: t.data.updated })),
     ...posts.map((p) => ({ loc: postPath(p), lastmod: p.data.date })),
   ];
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

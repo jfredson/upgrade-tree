@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import StageBadge from '../../../components/StageBadge.astro';
 import { tree, branchByKey, stageByKey, statusLabel, longDate, proseDates, hostOf, issueUrl, type Upgrade, type StageKey } from '../../../lib/tree';
@@ -55,6 +56,7 @@ const revisionChange = (r: Upgrade['revisions'][number]): string => {
 // line, the sentence the reading wrote when opened.
 const lastReadings = readingsFor(u.id).slice(0, 3);
 const inTheNews = await postsAbout(u.id); // rule 4.14: computed from the posts, never written into the record
+const topics = (await getCollection('topics')).filter((t) => t.data.upgrades.includes(u.id));
 const description = u.description.length > 200 ? u.description.slice(0, 197) + '…' : u.description;
 ---
 
@@ -87,6 +89,7 @@ const description = u.description.length > 200 ? u.description.slice(0, 197) + '
         </div>
       )}
       <p>{proseDates(u.description)}</p>
+      {topics.map((t) => <p>New to this? <a href={`/topics/${t.id}/`}>{t.data.title}</a> explains it from the start.</p>)}
 
       <h2>What would count</h2>
       <p>{u.resolution}</p>

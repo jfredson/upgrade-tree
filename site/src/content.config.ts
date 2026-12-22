@@ -33,4 +33,19 @@ const news = defineCollection({
   }),
 });
 
-export const collections = { news };
+// Topic pages (drafted 2026-12-22 at John's request): one plain explainer per subject a stranger would
+// search for. The page explains; the stages it lists are read from the record, so they never go stale.
+const topics = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/topics' }),
+  schema: z.object({
+    title: z.string(),
+    name: z.string(),
+    search_title: z.string(),
+    summary: z.string(),
+    updated: isoDate,
+    upgrades: z.array(z.string()).min(1),
+    sources: z.array(z.object({ label: z.string(), url: z.string().url() })).min(1),
+  }),
+});
+
+export const collections = { news, topics };
