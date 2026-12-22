@@ -607,3 +607,6 @@ a.dim:hover { color: var(--accent); }
   .home-first.has-news { grid-template-rows: none; row-gap: 20px; }
   .home-first.has-news .first-main, .home-first.has-news .home-side, .first-explain { grid-column: auto; grid-row: auto; }
 }
+
+/* The line under each home page's first screen that says which larger question this site serves (2026-12-22). */
+.fits-line { margin: 20px 0 0; max-width: 62ch; font-size: 15px; line-height: 1.6; color: var(--muted); }
