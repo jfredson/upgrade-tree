@@ -4,7 +4,7 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 ## 2026-12-21
 
-- **The About page says what the count is for, and links the essay that introduced the project.** The entry on powered exoskeletons gets one sentence on why it is on the tree. Wording only; no stage, count or date changes.
+- **The About page says what the count is for.** The entry on powered exoskeletons gets one sentence on why it is on the tree. Wording only; no stage, count or date changes.
 
 ## 2026-12-20
 
