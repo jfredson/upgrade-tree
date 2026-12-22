@@ -6,6 +6,10 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 - **The About page links the essay that introduced the project.** One link; no stage, count or date changes.
 
+## 2026-12-22
+
+- **The About page says who keeps the site and how it fits with the other Sentient Horizons projects.** Asked for by John. Two short parts, placed before the method. No stage, count or date changes.
+
 ## 2026-12-21
 
 - **The About page says what the count is for.** The entry on powered exoskeletons gets one sentence on why it is on the tree. Wording only; no stage, count or date changes.
