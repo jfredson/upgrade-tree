@@ -1,6 +1,6 @@
 {
-  "exported_on": "2026-12-20",
-  "commit": "28be719",
+  "exported_on": "2026-12-21",
+  "commit": "f886e34",
   "sibling_site": {
     "name": "Outrunning Ageing",
     "url": "https://outrunningageing.com"
@@ -2574,7 +2574,7 @@
       "branch": "movement",
       "branch_name": "Movement and body",
       "path": "/branches/movement/movement-powered-exoskeleton-lets-a-paralysed-person-walk/",
-      "description": "A motorized frame strapped to the legs and trunk that swings the wearer's legs for them, so that a person paralyzed from the waist down can stand and walk with crutches. The first one was cleared for sale in the United States in 2014, and several makers now sell them to clinics and, in some countries, to individuals. It is a machine worn over the body rather than a change to the body, and it is on the tree because it restores something the body lost.",
+      "description": "A motorized frame strapped to the legs and trunk that swings the wearer's legs for them, so that a person paralyzed from the waist down can stand and walk with crutches. The first one was cleared for sale in the United States in 2014, and several makers now sell them to clinics and, in some countries, to individuals. It is a machine worn over the body rather than a change to the body, and it is on the tree because it restores something the body lost. For someone who is paralyzed, standing up and walking again is one plain measure of how far technology can extend what a body can do.",
       "resolution": "A person with a complete spinal cord injury who cannot move their legs stands up and walks a measured distance wearing a powered frame, outside a trial, under a regulator's clearance for home or clinic use.",
       "source": "The regulator's clearance record (the United States Food and Drug Administration or its equivalent) and the maker's own reports",
       "horizon": "leaf",
