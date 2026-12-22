@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. This file is the working record for whoever works on the repository; the site does not show it (since 2026-12-13).
 
+## 2026-12-24
+
+- **The About page links the essay that introduced the project.** One link; no stage, count or date changes.
+
 ## 2026-12-21
 
 - **The About page says what the count is for.** The entry on powered exoskeletons gets one sentence on why it is on the tree. Wording only; no stage, count or date changes.
