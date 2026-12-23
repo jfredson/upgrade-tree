@@ -47,7 +47,7 @@ const movedLine = !checked
   <section class={`home-first${hasNews ? ' has-news' : ''}`}>
     <div class="first-main">
       <p class="eyebrow">A public count, kept in the open</p>
-      <p class="big-number">{c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
+      <p class="big-number"><span class="at-least">At least</span> {c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
       <p class="big-claim">
         {plural ? 'way' : 'ways'} of changing a human being with technology {plural ? 'has' : 'have'} been tried in at least one living person.
       </p>

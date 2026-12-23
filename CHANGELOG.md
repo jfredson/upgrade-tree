@@ -4,6 +4,7 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 ## 2026-12-23
 
+- **The main count now reads "At least 28 of 35".** Approved by John. A change can be in testing in people and still stand at "shown in animals" until a study is published, as resetting cells to a younger state does today, so the bare number said more than the record knows. Changed on the home page, the claims page, the footer, the headline file, and the post and picture of 2026-12-23. Older posts keep their words. No stage, count or record changes.
 - **A news post with one picture of the whole tree.** "The upgraded human at the end of 2026" places all 35 upgrades where they act on a figure, with the stage each has reached, and explains how to read it. Asked for by John on 2026-12-22. It needed a new kind of post, "a picture of the record": it announces no change, it must show a picture, and any record it names must have changed that year. The picture is drawn from the record by `scripts/flagship-picture.mjs`, which also prints the table at the foot of the post. No stage, count or date changes.
 
 ## 2026-12-22

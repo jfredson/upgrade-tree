@@ -134,7 +134,7 @@ const whenLabel = (cl: (typeof list)[number]) => (/^\d{4}-\d{2}-\d{2}$/.test(cl.
     <aside class="claims-side">
       <div class="side-card delivered">
         <h3>The delivery: what has actually been done</h3>
-        <p class="big-number">{c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
+        <p class="big-number"><span class="at-least">At least</span> {c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
         <p class="delivered-claim">
           {plural ? 'way' : 'ways'} of changing a human being with technology {plural ? 'has' : 'have'} been tried in at least one living person, counted from the public record.
         </p>

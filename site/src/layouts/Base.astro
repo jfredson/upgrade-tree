@@ -49,7 +49,7 @@ const socialImage = new URL(image ?? '/social-preview-2026-10-21.png', Astro.sit
 const currentYear = new Date().getFullYear();
 // The footer writes its date out, as the design standard asks, with the site's one date helper.
 const c = tree.counts;
-const builtFrom = `a record of ${c.upgrades} upgrade${c.upgrades === 1 ? '' : 's'} across seven branches, ${c.first_human_or_beyond} of them tried in at least one person`;
+const builtFrom = `a record of ${c.upgrades} upgrade${c.upgrades === 1 ? '' : 's'} across seven branches, at least ${c.first_human_or_beyond} of them tried in at least one person`;
 // Bump when the icon set changes, so browsers that keep their own copy of the icon (Safari above
 // all) fetch the new one (2026-10-23, family-wide on John's word). The same tag is in
 // public/site.webmanifest.
