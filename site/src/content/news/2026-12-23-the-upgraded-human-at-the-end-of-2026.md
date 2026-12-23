@@ -2,9 +2,9 @@
 title: "The upgraded human at the end of 2026: 35 ways to change a person, each drawn where it acts"
 date: 2026-12-23
 kind: picture
-summary: One picture of everything The Upgrade Tree follows, from the cochlear implant to a brain link faster than speech, placed on a human figure and marked with how far each has got. More than half of the 35 act in the head. In all, 28 have been tried in at least one person, and three are in wide use.
+summary: One picture of everything The Upgrade Tree follows, from the cochlear implant to a brain link faster than speech, placed on a human figure and marked with how far each has got. More than half of the 35 act in the head. In all, at least 28 have been tried in at least one person, and three are in wide use.
 records: [senses-gene-therapy-restores-hearing-in-a-child-born-deaf, link-wireless-brain-implant-controls-a-computer]
-after: "28 of 35 tried in a person"
+after: "At least 28 of 35 tried in a person"
 sources:
   - label: The Upgrade Tree, all 35 upgrades, each with its public record
     url: https://theupgradetree.com/branches/
@@ -23,7 +23,7 @@ photos:
     read_on: 2026-12-22
 ---
 
-The Upgrade Tree follows [35 ways of changing a human being with technology](/branches/), and this picture puts all of them on one figure. Each mark sits where the change acts, and the kind of mark shows how far it has got. Of the 35, 28 have been tried in at least one living person.
+The Upgrade Tree follows [35 ways of changing a human being with technology](/branches/), and this picture puts all of them on one figure. Each mark sits where the change acts, and the kind of mark shows how far it has got. Of the 35, at least 28 have been tried in at least one living person.
 
 <figure>
 <a href="/news/2026-12-23-the-upgraded-human-at-the-end-of-2026.png"><img src="/news/2026-12-23-the-upgraded-human-at-the-end-of-2026.png" alt="A plain human figure with its head magnified in a circle above it, and 35 labeled marks showing where each way of changing a person acts and what stage it has reached. Eighteen are in the head, eleven are on the body, four are in a panel called Before birth and two in a panel called Outside the body. Two are in brown because they moved up a stage in 2026: a wireless brain chip and a gene therapy for inherited deafness. The table at the end of this post gives the same information in words." width="2160" height="2700"></a>

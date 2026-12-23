@@ -1,6 +1,6 @@
 {
   "computed_on": "2026-12-22",
-  "commit": "97af7a0",
+  "commit": "9080f1b",
   "last_reading": "2026-12-19",
   "method": {
     "document": "docs/upgrade-schema.md",
@@ -13,7 +13,7 @@
     "count": 28,
     "total": 35,
     "stage": "first-human",
-    "words": "28 of 35 ways of changing a human being with technology have been tried in at least one living person"
+    "words": "At least 28 of 35 ways of changing a human being with technology have been tried in at least one living person"
   },
   "by_stage": [
     {

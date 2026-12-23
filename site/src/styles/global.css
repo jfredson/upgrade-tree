@@ -317,6 +317,9 @@ a.dim:hover { color: var(--accent); }
 .first-main .eyebrow { margin-bottom: 10px; }
 .first-main .big-number { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: clamp(80px, 10vw, 136px); font-weight: 500; line-height: 0.92; letter-spacing: -0.045em; color: var(--text); margin: 0 0 10px; }
 .first-main .big-number small { font-size: 0.38em; color: var(--muted); letter-spacing: -0.01em; margin-left: 0.18em; }
+/* "At least", above the number: a change being tested in people can sit below first human until a study is published (2026-12-23). */
+.big-number .at-least { display: block; font-family: var(--sans); font-size: clamp(21px, 2.3vw, 29px); font-weight: 500; line-height: 1.22; letter-spacing: -0.012em; }
+.delivered .big-number .at-least { font-size: 14.5px; line-height: 1.45; letter-spacing: 0; }
 .first-main .big-claim { font-family: var(--sans); font-size: clamp(21px, 2.3vw, 29px); font-weight: 500; line-height: 1.22; letter-spacing: -0.012em; margin: 0 0 12px; max-width: 600px; }
 .first-main .stage-row { margin: 0 0 20px; padding-top: 12px; border-top: 1px solid var(--line); max-width: 600px; }
 .first-main .stage-row .stat { font-size: 20px; }
