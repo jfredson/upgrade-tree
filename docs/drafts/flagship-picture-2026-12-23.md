@@ -1,6 +1,6 @@
 # One flagship picture for The Upgrade Tree: concepts and a first draft
 
-Written 2026-12-22 for the picture dated 2026-12-23. This is a draft for John to look at. Nothing here is published, and no stage, count or test on the tree was changed.
+Written 2026-12-22 for the picture dated 2026-12-23. The picture was published in the news post of 2026-12-23. No stage, count or test on the tree was changed.
 
 - The picture: `docs/drafts/flagship-picture-2026-12-23.png` (2160 by 2700)
 - The script that draws it: `scripts/flagship-picture.mjs` (run `npm ci` in `site/` once, then `node scripts/flagship-picture.mjs`)
