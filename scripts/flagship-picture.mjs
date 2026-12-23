@@ -1,6 +1,7 @@
 // Draws the flagship picture, "The upgraded human at the end of 2026": every upgrade on the tree, placed
 // where on (or off) a person it acts, with the stage it has reached.
 //   node scripts/flagship-picture.mjs [out.png]     default docs/drafts/flagship-picture-2026-12-23.png (2160 by 2700)
+//   node scripts/flagship-picture.mjs --table       prints the same 35 as a Markdown table, for a post that shows the picture
 // Stages, years, counts and the headline sentence come from the record (site/src/data/tree.json and
 // data/headline.json; run scripts/export.py first). This file supplies only the drawing: a short name, a
 // place and, for some, a plain line taken from the entry's own description. It stops if an upgrade on the
@@ -92,6 +93,17 @@ function mark(rank, x, y, r = 5.4) {
 }
 const stageLine = (i) => i.u.stage_label + (isNew(i.u) ? `, new in ${YEAR}` : year(i.u) ? (i.u.stage === 'in-wide-use' ? ` by ${year(i.u)}` : `, ${year(i.u)}`) : '') + (i.after || '');
 const stageText = (i, x, y, size, halo) => T(x, y, stageLine(i), { size, w: isNew(i.u) ? 700 : 400, fill: isNew(i.u) ? C.sepia : C.muted, halo });
+
+if (process.argv[2] === '--table') {
+  const WHERE = { headL: 'In the head', headR: 'In the head', bodyL: 'On the body', bodyR: 'On the body', birth: 'Before birth', outside: 'Outside the body' };
+  let last = '';
+  console.log('| On the picture | The upgrade | Stage |\n|---|---|---|');
+  for (const i of items) {
+    if (WHERE[i.in] !== last) console.log(`| **${(last = WHERE[i.in])}** | | |`);
+    console.log(`| ${i.name} | [${i.u.name}](${i.u.path}) | ${stageLine(i)} |`);
+  }
+  process.exit(0);
+}
 
 // ---- the magnified head: a plain profile, facing left ----
 const g = (o, s) => `<g transform="translate(${o.x} ${o.y})">${s}</g>`;

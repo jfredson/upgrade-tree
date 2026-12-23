@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. This file is the working record for whoever works on the repository; the site does not show it (since 2026-12-13).
 
+## 2026-12-23
+
+- **A news post with one picture of the whole tree.** "The upgraded human at the end of 2026" places all 35 upgrades where they act on a figure, with the stage each has reached, and explains how to read it. Asked for by John on 2026-12-22. It needed a new kind of post, "a picture of the record": it announces no change, it must show a picture, and any record it names must have changed that year. The picture is drawn from the record by `scripts/flagship-picture.mjs`, which also prints the table at the foot of the post. No stage, count or date changes.
+
 ## 2026-12-22
 
 - **Elon Musk's post of 2026-12-22 on Blindsight, Neuralink's implant for the blind, is in the claims log.** He says it is ready for a first person and waiting only on the Food and Drug Administration, and has worked in monkeys for five years. The trial registry lists no study for sight. No news post, because it mostly repeats the claim of 2026-10-30. No stage or count changes.

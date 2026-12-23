@@ -566,6 +566,10 @@ a.dim:hover { color: var(--accent); }
 .post p { font-size: 17px; line-height: 1.6; }
 .post table { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 14.5px; border-top: 3px double var(--line-strong); border-bottom: 3px double var(--line-strong); margin: 18px 0 22px; }
 .post td, .post th { text-align: left; padding: 8px 10px 8px 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+/* Pictures in a post (tracker pattern, rule 4.23), as on The Belt Equation; this site's first is of 2026-12-23. */
+.post figure { margin: 22px 0; }
+.post figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.post figcaption { font-family: var(--sans); font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
 .post th { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
 .post .stand-in { border: 1px dashed var(--line-strong); padding: 8px 12px; font-family: var(--sans); font-size: 13px; color: var(--muted); margin: 0 0 18px; }
 .post-record { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 12px; }
