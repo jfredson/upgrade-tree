@@ -2,6 +2,24 @@
   "sibling_site": "Outrunning Ageing",
   "days": [
     {
+      "date": "2026-12-22",
+      "added": {
+        "upgrades": [],
+        "claims": [
+          {
+            "name": "Elon Musk (2026)",
+            "path": "/claims/#2026-12-22-musk-x-blindsight-first-human-implant"
+          }
+        ],
+        "points": []
+      },
+      "moves": [],
+      "dates": [],
+      "linked": [],
+      "updated": [],
+      "readings": []
+    },
+    {
       "date": "2026-12-20",
       "added": {
         "upgrades": [],

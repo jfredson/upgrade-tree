@@ -4,6 +4,8 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 ## 2026-12-22
 
+- **Elon Musk's post of 2026-12-22 on Blindsight, Neuralink's implant for the blind, is in the claims log.** He says it is ready for a first person and waiting only on the Food and Drug Administration, and has worked in monkeys for five years. The trial registry lists no study for sight. No news post, because it mostly repeats the claim of 2026-10-30. No stage or count changes.
+- **Two news posts corrected on Neuralink's final trial (the LINK Pivotal Study).** The year in review (2026-12-20) said the company had given no start date or size, and it and the post of 2026-12-10 called the trial large. The registry entry (https://clinicaltrials.gov/study/NCT07990801, public since 2026-12-14) gives up to 20 people, an estimated start of November 2026 and main results estimated for December 2028. Each post carries a dated correction.
 - **The About page says who keeps the site and how it fits with the other Sentient Horizons projects.** Asked for by John. Two short parts, placed before the method. No stage, count or date changes.
 - **The home page and every news post have an email signup.** News from this site goes out in the Sentient Horizons newsletter, along with new essays and news from the sister sites. No stage, count or date changes.
 
