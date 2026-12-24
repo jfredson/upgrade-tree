@@ -4,6 +4,7 @@ Every change to the record, the stage ladder or the site, with absolute dates. N
 
 ## 2026-12-24
 
+- The home page and the About page now say the projects work on three questions, where they said one question and then asked three. Wording only; no stage, count or date changes.
 - **The About page links the essay that introduced the project.** One link; no stage, count or date changes.
 
 ## 2026-12-23
