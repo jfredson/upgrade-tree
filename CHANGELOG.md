@@ -2,6 +2,10 @@
 
 Every change to the record, the stage ladder or the site, with absolute dates. Newest first. This file is the working record for whoever works on the repository; the site does not show it (since 2026-12-13).
 
+## 2026-12-24
+
+- **The About page links the essay that introduced the project.** One link; no stage, count or date changes.
+
 ## 2026-12-23
 
 - **The main count now reads "At least 28 of 35".** Approved by John. A change can be in testing in people and still stand at "shown in animals" until a study is published, as resetting cells to a younger state does today, so the bare number said more than the record knows. Changed on the home page, the claims page, the footer, the headline file, and the post and picture of 2026-12-23. Older posts keep their words. No stage, count or record changes.
