@@ -1,5 +1,5 @@
 {
-  "exported_on": "2026-12-21",
+  "exported_on": "2026-12-22",
   "claims": [
     {
       "id": "2000-02-01-warwick-wired-cyborg-essay",
@@ -1789,6 +1789,57 @@
       "notes": "The news post of 2026-10-31 (site/src/content/news/) quotes this post in full beside the record; the log keeps one phrase, as its rule says.",
       "verify": [],
       "file": "data/claims/2026-10-30-musk-x-telepathy-bandwidth.toml"
+    },
+    {
+      "id": "2026-12-22-musk-x-blindsight-first-human-implant",
+      "added_on": "2026-12-22",
+      "speaker": "Elon Musk",
+      "role": "Owner and co-founder of Neuralink",
+      "critic": false,
+      "when": "2026-12-22",
+      "when_label": "22 December 2026",
+      "when_note": "The post's own time is 19:06 universal time on 2026-12-22. It quotes his post of four minutes earlier, which says Neuralink is far ahead of any other brain interface technology.",
+      "released_on": null,
+      "occasion": "Post on X",
+      "status": "sourced",
+      "ruling": null,
+      "source": "The post at x.com/elonmusk/status/2135451845967634938, dated 2026-12-22. Read on 2026-12-22 on x.com, and compared with a public mirror of X's post data (api.fxtwitter.com/elonmusk/status/2135451845967634938), which gives the same text, the time and the post it quotes.",
+      "source_url": "https://x.com/elonmusk/status/2135451845967634938",
+      "source_locator": null,
+      "checked_how": "Read on 2026-12-22 on x.com, where the text matches, word for word, a public mirror of X's own data for the post (api.fxtwitter.com).",
+      "captions_url": null,
+      "transcript_check": null,
+      "also_checked": [],
+      "words": "Neuralink Blindsight is ready for the first human implant, just awaiting FDA approval.",
+      "words_locator": "the post's first sentence; the whole post is two sentences",
+      "claimed": "The post says Blindsight, Neuralink's implant for the part of the brain that sees, is ready to be put into a first person and is waiting only on the United States Food and Drug Administration. Its second sentence says the device can restore sight to people who are completely blind and has already been working in monkeys for five years. The public record at the time of the post: the United States trial registry listed nine Neuralink studies, all for people with paralysis and none for sight; Neuralink's own list of updates said nothing of an application for Blindsight; and no person is known to have the device, so what it can do for a blind person is untested. The published account of the monkeys is a news report of a conference talk in June 2025, in which a Neuralink engineer said that a monkey looked toward a spot that was not there at least two-thirds of the time. Musk had said the same month that one monkey had had the implant for three years, which is broadly in line with the five years he gives now. He had also said then that the first implants in people would come within six to twelve months, a period that ended in June 2026.",
+      "not_in_source": "Whether an application has been made, which kind of approval is meant (permission to run a trial in people, or permission to sell), any trial or date, and what a person with the device would see. Nothing about artificial intelligence or merging.",
+      "bears_on": [
+        {
+          "kind": "branch",
+          "key": "link",
+          "name": "The link to machines",
+          "path": "/branches/link/"
+        },
+        {
+          "kind": "upgrade",
+          "key": "senses-implant-in-the-visual-cortex-gives-sight-without-eyes",
+          "name": "An implant in the visual cortex gives sight with no working eyes",
+          "path": "/branches/senses/senses-implant-in-the-visual-cortex-gives-sight-without-eyes/",
+          "branch": "senses",
+          "stage_label": "First human"
+        }
+      ],
+      "bears_on_note": "The upgrade an implant in the visual cortex gives sight with no working eyes, at first human since 1968, and the link branch, where the log keeps the Musk and Neuralink entries. What would settle this claim comes in two parts. The Food and Drug Administration's permission for a trial of Blindsight in people, or an entry for one in the trial registry, would show that the wait is over. A peer-reviewed report of what the first patients see would show whether the device restores sight. Neither permission for a trial nor a first implant would move the upgrade: its next stage, in clinical use, asks for a regulator's approval for use outside a trial.",
+      "coverage": [
+        "Bloomberg's report of the June 2025 conference talk, carried by The Star: https://www.thestar.com.my/tech/tech-news/2025/06/16/neuralink-device-helps-monkey-see-something-thats-not-there",
+        "MobiHealthNews, 2025-06-23, on Musk's earlier date for the first implants and the monkey with three years' use: https://www.mobihealthnews.com/news/elon-musk-provides-update-blindsight-implant-trials"
+      ],
+      "paraphrase": null,
+      "why_here": "It repeats the claim of 2026-10-30 in a form that is easier to check: it names the regulator, says the next step is a first person, and gives a number of years for the monkeys.",
+      "notes": "The post it quotes, that Neuralink is many leagues ahead of any other brain interface technology, is not entered as a claim, because it names no measure that could be checked.",
+      "verify": [],
+      "file": "data/claims/2026-12-22-musk-x-blindsight-first-human-implant.toml"
     }
   ],
   "not_entered": {
@@ -1803,8 +1854,8 @@
   },
   "leads_not_yet_checked": 14,
   "counts": {
-    "claims": 31,
-    "sourced": 27,
+    "claims": 32,
+    "sourced": 28,
     "unsourced": 4,
     "critics": 7,
     "speakers": 15,
@@ -1812,6 +1863,6 @@
     "no_primary_found": 4,
     "to_verify": 0,
     "first_when": "2000-02-01",
-    "last_when": "2026-10-30"
+    "last_when": "2026-12-22"
   }
 }

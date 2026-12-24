@@ -7,6 +7,7 @@
 // asked for the first screen to land the answer to the reader's question before anything else.
 // Every number comes from tree.json (scripts/export.py).
 import Base from '../layouts/Base.astro';
+import Follow from '../components/Follow.astro';
 import Figure from '../components/Figure.astro';
 import { tree, longDate } from '../lib/tree';
 import { datedPosts, opener, postPath, KIND_LABEL } from '../lib/news';
@@ -46,7 +47,7 @@ const movedLine = !checked
   <section class={`home-first${hasNews ? ' has-news' : ''}`}>
     <div class="first-main">
       <p class="eyebrow">A public count, kept in the open</p>
-      <p class="big-number">{c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
+      <p class="big-number"><span class="at-least">At least</span> {c.first_human_or_beyond}<small>of {c.upgrades}</small></p>
       <p class="big-claim">
         {plural ? 'way' : 'ways'} of changing a human being with technology {plural ? 'has' : 'have'} been tried in at least one living person.
       </p>
@@ -79,6 +80,8 @@ const movedLine = !checked
         <a class="btn" href="/branches/">What has been tried?</a>
         <a class="btn ghost" href="/about/">Who is counting</a>
       </p>
+      <div class="first-signup"><Follow /></div>
+      <p class="fits-line">One of several projects by John Andrew Fredrickson on one question: which minds exist in the universe today, how far can they go, and how should we act as new ones appear? This one counts the ways technology has already changed what a person's body and brain can do. <a href="/about/#fits">See how the projects fit together.</a></p>
     </div>
 
     <div class="home-side">

@@ -76,6 +76,14 @@ class NewsPosts(unittest.TestCase):
             d = Path(tmp); (d / "2026-12-28-the-year.md").write_text(self.REVIEW, encoding="utf-8")
             self.assertTrue(any("no dated change in 2026" in p for p in check_news.check(d, old)[0]))
 
+    # A picture of the record (2026-12-23): no fourteen-day window, but it must show a picture, and every record
+    # it names must have changed that year.
+    def test_a_picture_post_must_show_a_picture(self):
+        post = self.REVIEW.replace("kind: year-in-review", "kind: picture")
+        problems = self.run_check(post, name="2026-12-28-the-year.md")
+        self.assertEqual(len(problems), 1)
+        self.assertIn("shows no picture", problems[0])
+
     def test_there_is_one_year_in_review_a_year(self):
         import check_news
         with tempfile.TemporaryDirectory() as tmp:

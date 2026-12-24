@@ -24,6 +24,11 @@ for a post at the end of each year on the year's findings and what to watch next
 every record it names must show a dated change in the post's own calendar year, so it still cannot
 announce what the record does not show, and there is at most one such post per year.
 
+A picture of the record (2026-12-23, for the picture John asked to share the day before). A post of kind
+"picture" shows a picture drawn from the whole record and explains it, so it announces no change and the
+fourteen-day window does not fit it either. It must show a picture, and, as in a year in review, every
+record it names must show a dated change in the post's own calendar year.
+
 Pictures (tracker pattern, rule 4.23, in force since 2026-11-14). A post may show real photographs
 of its event. The check refuses a post whose picture: is not written as a <figure> with an <img> and
 a <figcaption>; is loaded from another site and not from /news/ here; has no description (alt); has
@@ -43,7 +48,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "year-in-review"}
+KINDS = {"start-here", "rung-reached", "estimate-revised", "flagged-item-ruled", "claim", "headline-moved", "method-changed", "year-in-review", "picture"}
 WINDOW_DAYS = 14
 NAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
 
@@ -253,6 +258,12 @@ def check(posts_dir: Path, records: dict, pictures_dir: Path | None = None) -> t
             for rid in recs:
                 if rid in by_id and not record_changed_in_year(by_id[rid], when.year, readings):
                     problems.append(f"{name}: {rid} shows no dated change in {when.year}; a year in review names only what changed that year")
+        elif when and kind == "picture":
+            if not fm.get("photos"):
+                problems.append(f"{name}: a post of kind picture shows no picture (photos)")
+            for rid in recs:
+                if rid in by_id and not record_changed_in_year(by_id[rid], when.year, readings):
+                    problems.append(f"{name}: {rid} shows no dated change in {when.year}; a picture post names only what changed that year")
         elif when and kind != "start-here":
             for rid in recs:
                 if rid in by_id and not record_changed_near(by_id[rid], when, readings):

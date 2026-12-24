@@ -13,6 +13,8 @@ sources:
     url: https://news.cgtn.com/news/2026-03-13/China-approves-world-s-first-invasive-BCI-medical-device-1LtPFyBn4Zi/share_amp.html
   - label: Neuralink, "Neuralink Receives FDA Approval to Launch LINK Pivotal Study", November 25th, 2026
     url: https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/
+  - label: The LINK Pivotal Study's entry in the United States trial registry, first posted December 14th, 2026
+    url: https://clinicaltrials.gov/study/NCT07990801
   - label: The upgrade's own page, with its dated changes
     url: https://theupgradetree.com/branches/link/link-wireless-brain-implant-controls-a-computer/
 ---
@@ -31,6 +33,8 @@ The [monthly reading of the news on December 5th, 2026](/reading/) found the app
 
 The main number on the tree counts how many of the 35 changes I follow have been tried in at least one living person. The wireless implant was already among them, so the number stays at 28 of 35 ([the branches](/branches/)). Within the 28, first human goes from 18 changes to 17, and in clinical use goes from 7 to 8.
 
-The approval is for one use, grasping, in one country. In the United States no brain implant of this kind is approved yet. On November 25th, 2026, [Neuralink was cleared by the United States regulator](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/) to start the large final trial that comes before an approval, for people paralyzed by ALS. The company says more than 30 people have had its implant so far. A trial that is open is not an approval, so China's is still the only approval of its kind on the tree's record.
+The approval is for one use, grasping, in one country. In the United States no brain implant of this kind is approved yet. On November 25th, 2026, [Neuralink was cleared by the United States regulator](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/) to start the final trial that comes before an approval, for up to 20 people paralyzed by ALS ([the registry entry](https://clinicaltrials.gov/study/NCT07990801)). The company says more than 30 people have had its implant so far. A trial that is open is not an approval, so China's is still the only approval of its kind on the tree's record.
 
 **Correction, December 20th, 2026.** This post says the wireless implant had stood at first human since a woman in Utrecht typed with one in 2016. The first person came earlier: a paralyzed man in Atlanta, whose implant sent its signals out by radio from under his scalp, moved a cursor with it in work [published in June 2000](https://doi.org/10.1109/86.847815). [The upgrade's page](/branches/link/link-wireless-brain-implant-controls-a-computer/) now gives that date. The move to in clinical use and the count of 28 of 35 are not affected.
+
+**Correction, December 22nd, 2026.** This post first called Neuralink's final trial large. [The trial's registry entry](https://clinicaltrials.gov/study/NCT07990801), public since December 14th, 2026, says it will enroll up to 20 people, so the word is gone and the number is in its place.
